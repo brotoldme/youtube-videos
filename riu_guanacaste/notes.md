@@ -22,3 +22,6 @@ Parc aquatique un peu loin et ouvert 6 jours sur 7 ; variété de nourriture jug
 
 ## Rétention (longue)
 Hook : Costa Rica + parc aquatique + soirées néon dès la 1re phrase, 1re image = vue aérienne la plus forte (006). Boucle principale : enchaînement « First, the rooms… Now, the water park… the nights… the food » avec puces rouges. Rafraîchissement du milieu : eau → nuits → nourriture. Payoff : le parc aquatique et les soirées néon. Fin : avis des clients puis lien. CTA : lien affilié.
+
+## Décision du 6 déc. 16 h 15 (utilisateur)
+Short : ouverture « miniature 1,5 s » RETIRÉE à sa demande ; le Short commence directement sur la scène 1 (photo 121, show néon). La longue garde l'ouverture miniature. La miniature YouTube du Short se pose quand même.
