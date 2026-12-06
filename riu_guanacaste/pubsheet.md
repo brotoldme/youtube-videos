@@ -5,11 +5,14 @@ Fichiers (dépôt brotoldme/youtube-videos, dossier `riu_guanacaste/`) : rg_agen
 Publication : Make 6970975 (connexion 12243762), catégorie 19, SRT connexion 12424435, miniature posée après ≥ 2 min.
 Règle de l'utilisateur (6 déc.) : descriptions et tags sans le mot « review » (on dit visite / tour) ; aucune note ni « avis honnête » nulle part, puisqu'on n'y a pas séjourné.
 
+À LA PUBLICATION (6 déc., décision de l'utilisateur) : cocher « My video contains paid promotion » (longue ET Short) ; phrase de commission dans la description juste avant le lien. Pas de mention dite ni affichée dans la vidéo (essai sur cette vidéo seulement, pour voir l'étiquette).
+
 ## LONGUE
 Titre : Riu Guanacaste Costa Rica: Swim-Up Rooms and a Free Water Park
 Description :
 A visit to Hotel Riu Guanacaste, a big all-inclusive resort on Matapalo Beach in Guanacaste, Costa Rica, with a free water park, swim-up bars, a spa and a nightclub with neon shows. Come along for a tour of the rooms, the water, the beach, the nights, the food and the spa, plus a few tips for your own trip.
 
+I may earn a commission if you book through this link.
 Check dates and prices here:
 https://expedia.com/affiliate/MZgOx1m
 
@@ -32,6 +35,7 @@ Titre : Costa Rica Resort With Its Own Nightclub #Shorts
 Description :
 A visit to Hotel Riu Guanacaste, Costa Rica: neon shows, a wide beach, swim-up bars and a free water park, all inclusive. Full tour on my channel.
 
+I may earn a commission if you book through this link.
 Check dates and prices here:
 https://expedia.com/affiliate/MZgOx1m
 
