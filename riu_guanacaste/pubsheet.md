@@ -6,7 +6,7 @@ Publication : Make 6970975 (connexion 12243762), catégorie 19, SRT connexion 12
 Règle de l'utilisateur (6 déc.) : descriptions et tags sans le mot « review » (on dit visite / tour) ; aucune note ni « avis honnête » nulle part, puisqu'on n'y a pas séjourné.
 
 ## LONGUE
-Titre : Inside Riu Guanacaste Costa Rica: Free Water Park and Pools
+Titre : Riu Guanacaste Costa Rica: Swim-Up Rooms and a Free Water Park
 Description :
 A visit to Hotel Riu Guanacaste, a big all-inclusive resort on Matapalo Beach in Guanacaste, Costa Rica, with a free water park, swim-up bars, a spa and a nightclub with neon shows. Come along for a tour of the rooms, the water, the beach, the nights, the food and the spa, plus a few tips for your own trip.
 
@@ -41,3 +41,6 @@ Vidéo connexe : la longue (à lier à la main dans Studio une fois publiée).
 
 ## Miniatures (v2, 6 déc. 15 h 45)
 Longue : style 4 « étiquette », photo 035 (vue aérienne : bâtiment des chambres, piscines et parc aquatique devant), texte « RIU GUANACASTE / FREE WATER PARK », drapeau Costa Rica. Short : style 3 « panneau », photo 062 (boîte de nuit), SANS le nom de l'hôtel : seulement « OWN NIGHTCLUB » plus bas, drapeau.
+
+## Miniatures (v3, 6 déc. 15 h 55)
+Longue : style 4 « étiquette », photo 019 (chambres swim-up : petite piscine devant les portes patio ; source Riu : « Double Room Swim-Up », adultes seulement, piscine privée), texte « RIU GUANACASTE / SWIM-UP ROOMS ». Short : style 3 « panneau », photo 121 (show néon, adultes), « OWN NIGHTCLUB » sans nom d'hôtel ; la 1re scène du Short utilise la même photo. Photos 124 et 022 (enfants dans la foule) retirées de toutes les vidéos.

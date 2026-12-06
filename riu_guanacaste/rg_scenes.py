@@ -18,7 +18,7 @@ spec=[
 ('b','MATAPALO BEACH',BE,[68,73,74,72],dict(per=2.0)),
 ('b','BEACH VOLLEYBALL · SNORKELING · WINDSURFING',BE,[14,30],dict(per=2.0)),
 ('b','NOW, THE NIGHTS',NI,[62],dict(per=9)),
-('b','RIU PARTY · NEON SHOWS · LIVE MUSIC · NIGHTCLUB',NI,[120,124,126,121],dict(big=True,per=1.9)),
+('b','RIU PARTY · NEON SHOWS · LIVE MUSIC · NIGHTCLUB',NI,[120,122,126,121],dict(big=True,per=1.9)),
 ('b','A THEATER · A SPORTS BAR · COCKTAILS',NI,[10,64,11,8],dict(per=1.5)),
 ('b','NOW, THE FOOD',FD,[90],dict(per=9)),
 ('b','SEVERAL RESTAURANTS · A BIG BUFFET',FD,[86,87,88,89],dict(per=2.0)),
@@ -45,13 +45,13 @@ assert len(allp)==len(set(allp)),[p for p in set(allp) if allp.count(p)>1]
 L=[(sp[0],P[i],sp[1],sp[2],sp[3],sp[4]) for i,sp in enumerate(spec)]
 SP_=[l.strip() for l in open(A+'voice/short_phrases.txt') if l.strip()]
 S=[
-(SP_[0],'A COSTA RICA RESORT WITH ITS OWN NIGHTCLUB?',[65],dict(big=True,title=TT,flag=True,per=9)),
-(SP_[1],'NEON SHOWS · LIVE MUSIC AFTER SUNSET',[124,126,120],dict(per=2.0)),
+(SP_[0],'A COSTA RICA RESORT WITH ITS OWN NIGHTCLUB?',[121],dict(big=True,title=TT,flag=True,per=9)),
+(SP_[1],'NEON SHOWS · LIVE MUSIC AFTER SUNSET',[122,126,120],dict(per=2.0)),
 (SP_[2],'A WIDE BEACH · GREEN HILLS',[72,9],dict(per=2.0)),
 (SP_[3],'SWIM-UP BARS · A FREE WATER PARK',[84,78,76],dict(per=1.8)),
 (SP_[4],'BALCONY OR PATIO · DRINKS IN THE ROOM',[56,2],dict(per=2.2)),
 (SP_[5],'8.4 / 10 · 1,196 REVIEWS',[1],dict(per=9)),
 (SP_[6],'FULL TOUR ON MY CHANNEL',[6],dict(per=9)),
 ]
-FX={65:.5,124:.5,126:.5,120:.5,72:.5,9:.5,84:.5,78:.5,76:.4,56:.5,2:.5,1:.5,6:.5}
+FX={121:.5,122:.5,65:.5,126:.5,120:.5,72:.5,9:.5,84:.5,78:.5,76:.4,56:.5,2:.5,1:.5,6:.5}
 print('unused photos:',len(set(range(1,129))-set(allp)))
