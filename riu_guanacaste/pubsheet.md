@@ -6,7 +6,7 @@ Publication : Make 6970975 (connexion 12243762), catégorie 19, SRT connexion 12
 Règle de l'utilisateur (6 déc.) : descriptions et tags sans le mot « review » (on dit visite / tour) ; aucune note ni « avis honnête » nulle part, puisqu'on n'y a pas séjourné.
 
 ## LONGUE
-Titre : Inside Riu Guanacaste Costa Rica: Water Park and Neon Nights
+Titre : Inside Riu Guanacaste Costa Rica: Free Water Park and Pools
 Description :
 A visit to Hotel Riu Guanacaste, a big all-inclusive resort on Matapalo Beach in Guanacaste, Costa Rica, with a free water park, swim-up bars, a spa and a nightclub with neon shows. Come along for a tour of the rooms, the water, the beach, the nights, the food and the spa, plus a few tips for your own trip.
 
@@ -38,3 +38,6 @@ https://expedia.com/affiliate/MZgOx1m
 #RiuGuanacaste #CostaRica #AllInclusive #Shorts
 Tags : Riu Guanacaste, Costa Rica resort, Costa Rica all inclusive, Guanacaste, resort nightclub, water park resort, all inclusive, Bro Is All Over
 Vidéo connexe : la longue (à lier à la main dans Studio une fois publiée).
+
+## Miniatures (v2, 6 déc. 15 h 45)
+Longue : style 4 « étiquette », photo 035 (vue aérienne : bâtiment des chambres, piscines et parc aquatique devant), texte « RIU GUANACASTE / FREE WATER PARK », drapeau Costa Rica. Short : style 3 « panneau », photo 062 (boîte de nuit), SANS le nom de l'hôtel : seulement « OWN NIGHTCLUB » plus bas, drapeau.

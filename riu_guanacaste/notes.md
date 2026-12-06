@@ -18,7 +18,7 @@ Parc aquatique un peu loin et ouvert 6 jours sur 7 ; variété de nourriture jug
 - Découpe sur vrais silences : 0 « NO SILENCE » (longue 6+12+13, Short 6). LUFS −21,5 (longue), Short −21,3.
 - Tremblement : longue 57 plans, bruit max 0,12 px rms ; un plan à 0,838 px (neon, photo 126) refait avec zoom 5 % → 0,575 px ; Short 12 plans, bruit max 0,107 px, écart max 0,514 px. Aucun plan à refaire.
 - Ouverture : miniature 1,5 s ✓. Zéro « Expedia » (voix, écran, SRT). Descriptions et tags sans « review ».
-- Miniatures : longue style 4 « étiquette » (photo 078), Short style 2 « pile » (photo 062).
+- Miniatures : longue style 4 « étiquette » (photo 035, bâtiment + piscines + parc aquatique, choix de l'utilisateur), Short style 3 « panneau » (photo 062) sans nom d'hôtel, « OWN NIGHTCLUB » seulement.
 
 ## Rétention (longue)
 Hook : Costa Rica + parc aquatique + soirées néon dès la 1re phrase, 1re image = vue aérienne la plus forte (006). Boucle principale : enchaînement « First, the rooms… Now, the water park… the nights… the food » avec puces rouges. Rafraîchissement du milieu : eau → nuits → nourriture. Payoff : le parc aquatique et les soirées néon. Fin : avis des clients puis lien. CTA : lien affilié.
