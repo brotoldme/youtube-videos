@@ -1,7 +1,7 @@
 # Riu Guanacaste — mode Agent voyage — notes de production (6 déc. 2026)
-Voix : Brian (tirée au hasard, eleven_v4, même voix longue et Short) · 2 790 caractères (longue 2 337 en 3 appels ; Short 453, 1 appel).
+Voix : **Will** (v2, tirée entre Will et Sarah à la demande « prends une des nouvelles voix », eleven_v4, même voix longue et Short). Première version Brian conservée dans `v1_brian/`. Texte v2 : parties 1 et 3 refaites sans « honest score » (1 422 car.), partie 2 et Short refaits avec Will (2 790 car. au 1er passage).
 Sources : `test/collecte_riu_guanacaste_expedia.md` (fiche + site officiel Riu + recoupements). Lien affilié : https://expedia.com/affiliate/MZgOx1m
-Durées : longue 2 min 39 s (159,1 s, 51,8 Mo, 36 scènes, 62 photos uniques) ; Short 30,1 s (7 scènes). Longue < 5 min : téléversement normal.
+Durées : longue 2 min 35 s (154,6 s, 50 Mo, 34 scènes, 58 photos uniques) ; Short 30,2 s (7 scènes). Longue < 5 min : téléversement normal.
 Scripts (Project) : `bro_is_all_over/demo_agent_voyage/rg_scenes.py`, `rg_render.py`, `rg_ids.txt` ; sorties dans le dépôt `riu_guanacaste/`.
 
 ## Angles (positifs d'abord, règle d'or)
@@ -10,15 +10,15 @@ Scripts (Project) : `bro_is_all_over/demo_agent_voyage/rg_scenes.py`, `rg_render
 - Hooks récents évités : Hyatt Ziva, Excellence Punta Cana, Grand Palladium Jamaica ; pas de hook « N piscines ».
 - Aucun prix, aucune étoile, aucun nombre de piscines ou de restaurants (sources en désaccord) ; aucune photo d'enfant ; « Expedia » absent de la voix, de l'écran et des SRT (vérifié : 0 occurrence).
 
-## Points faibles (courts, vers la fin, « A few tips »)
-Parc aquatique un peu loin et ouvert 6 jours sur 7 (Riu + avis) ; variété de nourriture jugée limitée par quelques clients ; soins du spa sur réservation ; pas d'ascenseur. Note honnête : 8/10 (clients : 8,4/10, 1 196 avis).
+## Points faibles (courts, « A few tips »)
+Parc aquatique un peu loin et ouvert 6 jours sur 7 ; variété de nourriture jugée limitée par quelques clients ; soins du spa sur réservation ; pas d'ascenseur.
+**Aucune note personnelle ni « avis honnête »** (décision de l'utilisateur, 6 déc. 15 h 15 : on n'y est pas allé). La vidéo finit sur les avis des clients, la description de Riu (famille + soirée) et le lien.
 
-## Contrôles
-- Découpe voix sur vrais silences : 56/56 coupes avec silence trouvé (longue 7+12+14, Short 6), aucune « NO SILENCE ». Pauses naturelles ≤ 0,6 s entre phrases ; 0,7 s entre parties ; fin 1,3 s (longue) / 1,0 s (Short, pour atteindre 30 s). LUFS −21,2 (longue), −21,3 (Short).
-- Tremblement des photos (`mesure_tremblement.py`) : longue 60 plans, bruit max 0,11 px rms, écart max 0,784 px, 0 à refaire ; Short 12 plans, bruit max 0,127 px rms, écart max 0,597 px, 0 à refaire. Aucune petite source (toutes ≥ 2000 px).
-- Ouverture : miniature 1,5 s ✓ (longue et Short, planche de contrôle vue à 0/1,2/1,4/1,7 s).
-- Miniatures : longue style 4 « étiquette » (photo 078, parc aquatique), Short style 2 « pile » (photo 062, boîte de nuit) ; drapeau du Costa Rica ; texte rouge #FF2E3B ; photos Expedia seulement ; l'image du Short n'est pas celle de la longue.
-- Écart connu : mon exemplaire de `miniature_styles.py` n'a que les styles 1 à 6 (le style 9 « revue » n'est pas dans le tirage).
+## Contrôles (v2, voix Will)
+- Découpe sur vrais silences : 0 « NO SILENCE » (longue 6+12+13, Short 6). LUFS −21,5 (longue), Short −21,3.
+- Tremblement : longue 57 plans, bruit max 0,12 px rms ; un plan à 0,838 px (neon, photo 126) refait avec zoom 5 % → 0,575 px ; Short 12 plans, bruit max 0,107 px, écart max 0,514 px. Aucun plan à refaire.
+- Ouverture : miniature 1,5 s ✓. Zéro « Expedia » (voix, écran, SRT). Descriptions et tags sans « review ».
+- Miniatures : longue style 4 « étiquette » (photo 078), Short style 2 « pile » (photo 062).
 
 ## Rétention (longue)
-Hook : phrase 1 (Costa Rica + parc aquatique + soirées néon) et 1re image = photo aérienne la plus spectaculaire (006). Boucle principale : « stay to the end for my honest score » à 0:12. Rafraîchissement du milieu : passage eau → nuits → nourriture avec changement de puce (chip) toutes les 10–20 s. Payoff : « my honest score » à 2:30. Fin : lien en description. CTA : lien affilié.
+Hook : Costa Rica + parc aquatique + soirées néon dès la 1re phrase, 1re image = vue aérienne la plus forte (006). Boucle principale : enchaînement « First, the rooms… Now, the water park… the nights… the food » avec puces rouges. Rafraîchissement du milieu : eau → nuits → nourriture. Payoff : le parc aquatique et les soirées néon. Fin : avis des clients puis lien. CTA : lien affilié.

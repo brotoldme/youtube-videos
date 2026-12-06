@@ -2,11 +2,10 @@ A='/home/claude/work/rg/'
 TT=['RIU GUANACASTE','COSTA RICA']
 P=[]
 for k in 'abc': P+=[l.strip() for l in open(A+f'voice/{k}_phrases.txt') if l.strip()]
-R='THE RESORT';RO='THE ROOMS';WA='WATER PARK';NI='THE NIGHTS';FD='FOOD & DRINKS';SP='SPA & ACTIVITIES';LO='THE LOCATION';TP='A FEW TIPS';VE='VERDICT';BE='THE BEACH'
+R='THE RESORT';RO='THE ROOMS';WA='WATER PARK';NI='THE NIGHTS';FD='FOOD & DRINKS';SP='SPA & ACTIVITIES';LO='THE LOCATION';TP='A FEW TIPS';VE='GUEST REVIEWS';BE='THE BEACH'
 spec=[
 ('a','ALL-INCLUSIVE · FREE WATER PARK · NEON NIGHTS',None,[6],dict(big=True,title=TT,flag=True,per=9)),
 ('a','8.4 / 10 · 1,196 REVIEWS',R,[9],dict(per=9)),
-('a','STAY TO THE END FOR MY HONEST SCORE',R,[4],dict(per=9)),
 ('a','FIRST, THE ROOMS',RO,[60],dict(per=9)),
 ('a','OVER 1,000 ROOMS',RO,[2,18,27],dict(per=3.0)),
 ('a','A/C · MINIBAR · SAFE · FREE WI-FI · BALCONY OR PATIO',RO,[56,57,58],dict(per=2.6)),
@@ -35,10 +34,9 @@ spec=[
 ('c','FOOD VARIETY: TRY THE DIFFERENT RESTAURANTS',TP,[42],dict(per=9)),
 ('c','SPA TREATMENTS: BOOK BEFORE YOU ARRIVE',TP,[92],dict(per=9)),
 ('c','NO ELEVATORS · ASK FOR A GROUND-FLOOR ROOM',TP,[19],dict(per=9)),
-('c','IS IT WORTH IT?',VE,[37],dict(per=9)),
+('c','WHAT DO GUESTS SAY?',VE,[37],dict(per=9)),
 ('c','CLEAN · FRIENDLY STAFF · 1,196 REVIEWS',VE,[25,38],dict(per=2.5)),
-('c','FAMILIES · FRIENDS · A PARTY AFTER THE BEACH',VE,[12,28],dict(per=2.5)),
-('c','MY HONEST SCORE: 8 / 10',VE,[1],dict(big=True,per=9)),
+('c','A RESORT FOR THE WHOLE FAMILY · A PARTY AFTER THE BEACH',VE,[1,12,28],dict(per=2.5)),
 ('c','CHECK DATES & PRICES IN THE LINK BELOW',VE,[118],dict(per=9)),
 ]
 assert len(spec)==len(P),(len(spec),len(P))

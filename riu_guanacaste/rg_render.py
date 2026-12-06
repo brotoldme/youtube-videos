@@ -74,7 +74,7 @@ def seg_job(args):
          '-c:v','libx264','-preset','veryfast','-crf','19','-an',out]
     p=subprocess.Popen(cmd,stdin=subprocess.PIPE);metas=[]
     for i,(ph,nf) in enumerate(zip(photos,fr)):
-        dz=0.08 if nf>=60 else round(nf*0.0007,4);zm=(1.0,1+dz) if i%2==0 else (1+dz,1.0)
+        dz=(0.05 if k=='l14' else 0.08) if nf>=60 else round(nf*0.0007,4);zm=(1.0,1+dz) if i%2==0 else (1+dz,1.0)
         pan=(0.5,0.5,0.5,0.5)
         if mode=='long' and n==1 and nf>=150:
             zz=1+min(0.2,nf/30*0.024);zm=(1.0,zz) if (int(k[1:])%2==0) else (zz,1.0)
@@ -89,7 +89,7 @@ def seg_job(args):
 B=json.load(open(A+'bounds.json'))
 L=SC.L;S=SC.S
 PARTS=['a','b','c'];SRC={p:(p,B[p],0) for p in PARTS};SRC['short']=('short',B['short'],0)
-RAWF={'a':'rg_long_a_01','b':'rg_long_b_01','c':'rg_long_c_01','short':'rg_short_01'}
+RAWF={'a':'rg_long_a_03','b':'rg_long_b_02','c':'rg_long_c_03','short':'rg_short_02'}
 SR_=16000
 def take(res,n,used):
     out=[]
