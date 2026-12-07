@@ -11,15 +11,15 @@ thousand dollars, a two-year low.
 And nobody hacked it.
 
 4
-00:00:07,340 --> 00:00:09,680
+00:00:07,340 --> 00:00:09,650
 Wednesday, the NSA, the cyber
 
 5
-00:00:09,660 --> 00:00:11,920
+00:00:09,660 --> 00:00:11,890
 agency CISA and the White
 
 6
-00:00:11,900 --> 00:00:14,400
+00:00:11,900 --> 00:00:14,370
 House said AI discoveries affect
 
 7
@@ -27,7 +27,7 @@ House said AI discoveries affect
 some cryptography in use.
 
 8
-00:00:16,460 --> 00:00:18,000
+00:00:16,460 --> 00:00:17,970
 Not an immediate threat, they
 
 9
@@ -35,7 +35,7 @@ Not an immediate threat, they
 said.
 
 10
-00:00:18,700 --> 00:00:20,320
+00:00:18,700 --> 00:00:20,250
 But eight tech giants backed
 
 11
@@ -63,7 +63,7 @@ So, is Bitcoin broken?
 No attack has been shown.
 
 17
-00:00:29,820 --> 00:00:31,360
+00:00:29,820 --> 00:00:31,330
 Analysts say the price is
 
 18
@@ -71,7 +71,7 @@ Analysts say the price is
 now a bet:
 
 19
-00:00:32,580 --> 00:00:34,800
+00:00:32,580 --> 00:00:34,770
 will Bitcoin upgrade to quantum-safe
 
 20
