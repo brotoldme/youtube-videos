@@ -1,0 +1,161 @@
+1
+00:00:00,000 --> 00:00:05,200
+Mice with brain implants.
+China's wireless experiment in orbit.
+
+2
+00:00:05,450 --> 00:00:09,420
+On December second, China launched four mice into orbit.
+
+3
+00:00:09,850 --> 00:00:14,380
+Two of them carry a brain implant that is described as fully wireless.
+
+4
+00:00:14,570 --> 00:00:18,380
+It sits under the skin and records their brain signals while they float.
+
+5
+00:00:18,810 --> 00:00:20,460
+The question is simple:
+
+6
+00:00:20,490 --> 00:00:23,100
+what does weightlessness do to sleep and stress?
+
+7
+00:00:23,610 --> 00:00:27,500
+China wants that answer before it sends crews on longer missions.
+
+8
+00:00:27,690 --> 00:00:32,060
+But the most telling part of this story is what China has not said yet.
+
+9
+00:00:32,264 --> 00:00:34,554
+The launch came at 7:56 p.m.
+
+10
+00:00:34,664 --> 00:00:39,834
+Beijing time, from Jiuquan, in the Gobi Desert, on a Kuaizhou-11 rocket.
+
+11
+00:00:40,184 --> 00:00:45,714
+Reports say the mice ride in an unmanned capsule called AITEM-2S,
+
+12
+00:00:45,784 --> 00:00:48,314
+from Northwestern Polytechnical University.
+
+13
+00:00:48,744 --> 00:00:51,114
+The implant is called Shaoyao-1.
+
+14
+00:00:51,464 --> 00:00:56,874
+It is minimally invasive, said to be light and flexible, and it charges wirelessly.
+
+15
+00:00:57,304 --> 00:01:01,194
+It records EEG, the electrical activity of the brain,
+
+16
+00:01:01,224 --> 00:01:03,194
+while cameras watch the animals.
+
+17
+00:01:03,544 --> 00:01:06,474
+Artificial intelligence helps analyze both.
+
+18
+00:01:06,664 --> 00:01:09,034
+Only two of the four mice get the implant.
+
+19
+00:01:09,224 --> 00:01:10,954
+The other two fly with nothing.
+
+20
+00:01:11,384 --> 00:01:13,034
+They are the control group,
+
+21
+00:01:13,104 --> 00:01:18,914
+so any change can be compared against animals that went through the same launch and the same weightlessness.
+
+22
+00:01:19,144 --> 00:01:22,834
+All four went through ground training and selection before launch.
+
+23
+00:01:22,984 --> 00:01:26,074
+And this implant has already been in orbit once.
+
+24
+00:01:26,264 --> 00:01:32,714
+Last year its hardware flew with no animal at all, sealed in salt water, to measure background noise,
+
+25
+00:01:32,824 --> 00:01:37,754
+radiation and microgravity, and to test how stable it stays over time.
+
+26
+00:01:37,975 --> 00:01:39,785
+So what do we actually know?
+
+27
+00:01:39,815 --> 00:01:41,732
+The launch is confirmed.
+
+28
+00:01:41,753 --> 00:01:45,325
+The split between implanted mice and controls is reported.
+
+29
+00:01:45,345 --> 00:01:49,065
+And the experiment is described as a world first.
+
+30
+00:01:49,575 --> 00:01:52,665
+What we do not know is just as striking.
+
+31
+00:01:52,855 --> 00:01:55,865
+China has not said how long the mice will stay up,
+
+32
+00:01:55,895 --> 00:01:59,545
+whether the capsule comes back, or what the brain signals show.
+
+33
+00:01:59,975 --> 00:02:01,625
+No results have been released.
+
+34
+00:02:02,135 --> 00:02:04,065
+China has flown mice before.
+
+35
+00:02:04,215 --> 00:02:09,065
+Four of them rode to the Tiangong space station in October twenty twenty-five.
+
+36
+00:02:09,095 --> 00:02:13,905
+Those four were picked from three hundred candidates after sixty days of training.
+
+37
+00:02:14,135 --> 00:02:17,785
+This time, the recording device goes with the mouse itself.
+
+38
+00:02:17,975 --> 00:02:22,745
+If it works, it could shape how future crews are monitored on long missions.
+
+39
+00:02:23,544 --> 00:02:26,444
+Would you wear a brain implant in space?
+
+40
+00:02:26,544 --> 00:02:28,544
+Tell me in the comments.
+
