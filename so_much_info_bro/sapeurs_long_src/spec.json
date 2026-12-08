@@ -1,0 +1,306 @@
+[
+ {
+  "n": 1,
+  "text": "A man steps onto a dusty street in Brazzaville. Orange suit. Green tie. Yellow socks.",
+  "vs": 0.35,
+  "ve": 7.07,
+  "start": 0.0,
+  "end": 7.09
+ },
+ {
+  "n": 2,
+  "text": "Shoes that can cost thousands of dollars. He is not a banker. He might be a taxi driver. A policeman.",
+  "vs": 7.11,
+  "ve": 13.95,
+  "start": 7.09,
+  "end": 13.97
+ },
+ {
+  "n": 3,
+  "text": "A miner. Yet he dresses like a millionaire. Why?",
+  "vs": 13.99,
+  "ve": 18.51,
+  "start": 13.97,
+  "end": 18.55
+ },
+ {
+  "n": 4,
+  "text": "The answer starts with a dictator, a banned suit, and a strict secret code. And the ending is something that dictator never saw coming.",
+  "vs": 18.59,
+  "ve": 27.07,
+  "start": 18.55,
+  "end": 27.11
+ },
+ {
+  "n": 5,
+  "text": "They are called sapurrs. The name comes from the letters S, A, P, E: the Society of Ambiance-Makers and Elegant People.",
+  "vs": 27.15,
+  "ve": 36.27,
+  "start": 27.11,
+  "end": 36.31
+ },
+ {
+  "n": 6,
+  "text": "It sounds like a joke. It is not. Two capitals sit face to face across the Congo River: Brazzaville and Kinshasa.",
+  "vs": 36.35,
+  "ve": 44.27,
+  "start": 36.31,
+  "end": 44.31
+ },
+ {
+  "n": 7,
+  "text": "Both have sapurrs. Most are not rich. They are tailors, electricians, shopkeepers, taxi drivers.",
+  "vs": 44.35,
+  "ve": 51.67,
+  "start": 44.31,
+  "end": 51.69
+ },
+ {
+  "n": 8,
+  "text": "Some save for years, then travel to Paris just to shop. A pair of crocodile shoes can cost between nine hundred and thirty-five hundred euros.",
+  "vs": 51.71,
+  "ve": 60.457,
+  "start": 51.69,
+  "end": 60.47
+ },
+ {
+  "n": 9,
+  "text": "But the clothes are only half of it. The other half is the rules. Rule one: never wear more than three colors at once.",
+  "vs": 60.483,
+  "ve": 68.8,
+  "start": 60.47,
+  "end": 68.84
+ },
+ {
+  "n": 10,
+  "text": "White does not count. Orange, green and blue? Perfect. Add a fourth, and you have broken the code.",
+  "vs": 68.88,
+  "ve": 76.0,
+  "start": 68.84,
+  "end": 76.08
+ },
+ {
+  "n": 11,
+  "text": "Rule two: the brand matters, but it is not everything. Fit, confidence and flair count just as much.",
+  "vs": 76.16,
+  "ve": 83.76,
+  "start": 76.08,
+  "end": 83.82
+ },
+ {
+  "n": 12,
+  "text": "On Sunday afternoons, they parade. Whole neighborhoods come out to watch. And there is even a dance for it.",
+  "vs": 83.88,
+  "ve": 90.32,
+  "start": 83.82,
+  "end": 90.34
+ },
+ {
+  "n": 13,
+  "text": "A sapurr opens his jacket and shows the label inside, so everyone can see. Women do it too.",
+  "vs": 90.36,
+  "ve": 96.64,
+  "start": 90.34,
+  "end": 96.66
+ },
+ {
+  "n": 14,
+  "text": "They are called sapurrz. So where did all this come from? Even the sapurrs tell it more than one way.",
+  "vs": 96.68,
+  "ve": 103.4,
+  "start": 96.66,
+  "end": 103.42
+ },
+ {
+  "n": 15,
+  "text": "But the most famous story starts in nineteen twenty-two. A man named André Matswa comes home to Brazzaville from Paris.",
+  "vs": 103.44,
+  "ve": 110.6,
+  "start": 103.42,
+  "end": 110.62
+ },
+ {
+  "n": 16,
+  "text": "He is dressed in full French elegance. People nickname him the Grand Sapurr. He had served as a soldier for France.",
+  "vs": 110.64,
+  "ve": 118.16,
+  "start": 110.62,
+  "end": 118.18
+ },
+ {
+  "n": 17,
+  "text": "In nineteen twenty-six, he founded a group in Paris to defend the rights of people from French Equatorial Africa.",
+  "vs": 118.2,
+  "ve": 124.44,
+  "start": 118.18,
+  "end": 124.46
+ },
+ {
+  "n": 18,
+  "text": "The colonial authorities arrested him, and he was convicted in Brazzaville. He died in nineteen forty-two, after being sentenced to forced labor.",
+  "vs": 124.48,
+  "ve": 132.8,
+  "start": 124.46,
+  "end": 132.84
+ },
+ {
+  "n": 19,
+  "text": "Now think about that suit. The colonizers wore suits to look important.",
+  "vs": 132.88,
+  "ve": 137.64,
+  "start": 132.84,
+  "end": 137.66
+ },
+ {
+  "n": 20,
+  "text": "Many historians see a Congolese man wearing one, and wearing it better, as a quiet protest. The idea stuck.",
+  "vs": 137.68,
+  "ve": 144.84,
+  "start": 137.66,
+  "end": 144.86
+ },
+ {
+  "n": 21,
+  "text": "In Brazzaville, young men kept it alive in clubs, with music and dance. Then, in the nineteen seventies, the story crosses the river.",
+  "vs": 144.88,
+  "ve": 153.4,
+  "start": 144.86,
+  "end": 153.42
+ },
+ {
+  "n": 22,
+  "text": "And the suit becomes dangerous. Kinshasa. Nineteen seventy-three.",
+  "vs": 153.44,
+  "ve": 159.01,
+  "start": 153.42,
+  "end": 159.05
+ },
+ {
+  "n": 23,
+  "text": "Mobutu Sese Seko rules the country he has renamed Zaire. He returns from a trip to China with a new idea for what every man should wear.",
+  "vs": 159.09,
+  "ve": 167.49,
+  "start": 159.05,
+  "end": 167.61
+ },
+ {
+  "n": 24,
+  "text": "A closed-collar jacket. No tie. He calls it the abakost. Short for a French phrase that means: down with the suit.",
+  "vs": 167.73,
+  "ve": 175.73,
+  "start": 167.61,
+  "end": 176.01
+ },
+ {
+  "n": 25,
+  "text": "Western suits and ties are now officially forbidden. Some sapurrs were beaten up for wearing them. So what do you do?",
+  "vs": 176.29,
+  "ve": 183.45,
+  "start": 176.01,
+  "end": 183.59
+ },
+ {
+  "n": 26,
+  "text": "You wear the suit anyway. Even brighter. Rumba star Papa Wemba did exactly that.",
+  "vs": 183.73,
+  "ve": 189.33,
+  "start": 183.59,
+  "end": 189.53
+ },
+ {
+  "n": 27,
+  "text": "He showed up in the loudest outfits he could find, and a whole generation of young men followed. A piece of clothing had become a way to say no to a ruler.",
+  "vs": 189.73,
+  "ve": 198.85,
+  "start": 189.53,
+  "end": 199.01
+ },
+ {
+  "n": 28,
+  "text": "Here is what most people miss. The sapurrs were never really about money.",
+  "vs": 199.17,
+  "ve": 203.85,
+  "start": 199.01,
+  "end": 203.99
+ },
+ {
+  "n": 29,
+  "text": "They describe it as a way of being somebody in a country that gives them few chances. Today, they insist they are men of peace.",
+  "vs": 204.13,
+  "ve": 211.49,
+  "start": 203.99,
+  "end": 211.61
+ },
+ {
+  "n": 30,
+  "text": "Their only fights are style battles, in a city once split by militias. The world noticed.",
+  "vs": 211.73,
+  "ve": 217.81,
+  "start": 211.61,
+  "end": 217.93
+ },
+ {
+  "n": 31,
+  "text": "Designer Paul Smith made a sapurr-inspired collection in twenty ten.",
+  "vs": 218.05,
+  "ve": 222.13,
+  "start": 217.93,
+  "end": 222.17
+ },
+ {
+  "n": 32,
+  "text": "Christian Louboutan followed in twenty sixteen, with shoes named after a Lingala word for clothing.",
+  "vs": 222.21,
+  "ve": 227.49,
+  "start": 222.17,
+  "end": 227.77
+ },
+ {
+  "n": 33,
+  "text": "Solange, Kendrick Lamar and SZA put sapurrs in their music videos. But here is the twist.",
+  "vs": 228.05,
+  "ve": 234.93,
+  "start": 227.77,
+  "end": 235.05
+ },
+ {
+  "n": 34,
+  "text": "In Kinshasa, the abakost, the jacket meant to replace the suit, is now back in fashion. Cheap versions sell for about fifty dollars.",
+  "vs": 235.17,
+  "ve": 244.05,
+  "start": 235.05,
+  "end": 244.17
+ },
+ {
+  "n": 35,
+  "text": "Ministers, generals and executives order up to fifteen at a time, at around a thousand dollars each.",
+  "vs": 244.29,
+  "ve": 250.77,
+  "start": 244.17,
+  "end": 250.81
+ },
+ {
+  "n": 36,
+  "text": "The ban became a trend. So go back to that man on the dusty street. Orange suit. Green tie.",
+  "vs": 250.85,
+  "ve": 257.73,
+  "start": 250.81,
+  "end": 257.75
+ },
+ {
+  "n": 37,
+  "text": "It was never about being rich. For many sapurrs, it is about refusing to be treated as poor.",
+  "vs": 257.77,
+  "ve": 263.89,
+  "start": 257.75,
+  "end": 263.97
+ },
+ {
+  "n": 38,
+  "text": "Would you spend a month of pay on one outfit? Tell me in the comments.",
+  "vs": 264.05,
+  "ve": 267.89,
+  "start": 263.97,
+  "end": 268.26
+ }
+]
