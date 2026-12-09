@@ -3,304 +3,304 @@
   "n": 1,
   "text": "A man steps onto a dusty street in Brazzaville. Orange suit. Green tie. Yellow socks.",
   "vs": 0.35,
-  "ve": 7.07,
+  "ve": 6.67,
   "start": 0.0,
-  "end": 7.09
+  "end": 6.79
  },
  {
   "n": 2,
   "text": "Shoes that can cost thousands of dollars. He is not a banker. He might be a taxi driver. A policeman.",
-  "vs": 7.11,
-  "ve": 13.95,
-  "start": 7.09,
-  "end": 13.97
+  "vs": 6.91,
+  "ve": 13.59,
+  "start": 6.79,
+  "end": 13.69
  },
  {
   "n": 3,
   "text": "A miner. Yet he dresses like a millionaire. Why?",
-  "vs": 13.99,
-  "ve": 18.51,
-  "start": 13.97,
-  "end": 18.55
+  "vs": 13.79,
+  "ve": 17.71,
+  "start": 13.69,
+  "end": 17.99
  },
  {
   "n": 4,
   "text": "The answer starts with a dictator, a banned suit, and a strict secret code. And the ending is something that dictator never saw coming.",
-  "vs": 18.59,
-  "ve": 27.07,
-  "start": 18.55,
-  "end": 27.11
+  "vs": 18.27,
+  "ve": 26.47,
+  "start": 17.99,
+  "end": 26.57
  },
  {
   "n": 5,
-  "text": "They are called sapeurs. The name comes from the letters S, A, P, E: the Society of Ambiance-Makers and Elegant People.",
-  "vs": 27.15,
-  "ve": 36.299,
-  "start": 27.11,
-  "end": 36.34
+  "text": "They are called sa·pœʁ. The name comes from the letters S, A, P, E: the Society of Ambiance-Makers and Elegant People.",
+  "vs": 26.67,
+  "ve": 34.91,
+  "start": 26.57,
+  "end": 35.15
  },
  {
   "n": 6,
   "text": "It sounds like a joke. It is not. Two capitals sit face to face across the Congo River: Brazzaville and Kinshasa.",
-  "vs": 36.379,
-  "ve": 44.299,
-  "start": 36.34,
-  "end": 44.34
+  "vs": 35.39,
+  "ve": 43.19,
+  "start": 35.15,
+  "end": 43.33
  },
  {
   "n": 7,
-  "text": "Both have sapeurs. Most are not rich. They are tailors, electricians, shopkeepers, taxi drivers.",
-  "vs": 44.379,
-  "ve": 51.527,
-  "start": 44.34,
-  "end": 51.55
+  "text": "Both have sa·pœʁ. Most are not rich. They are tailors, electricians, shopkeepers, taxi drivers.",
+  "vs": 43.47,
+  "ve": 50.27,
+  "start": 43.33,
+  "end": 50.51
  },
  {
   "n": 8,
   "text": "Some save for years, then travel to Paris just to shop. A pair of crocodile shoes can cost between nine hundred and thirty-five hundred euros.",
-  "vs": 51.567,
-  "ve": 60.314,
-  "start": 51.55,
-  "end": 60.33
+  "vs": 50.75,
+  "ve": 59.31,
+  "start": 50.51,
+  "end": 59.43
  },
  {
   "n": 9,
   "text": "But the clothes are only half of it. The other half is the rules. Rule one: never wear more than three colors at once.",
-  "vs": 60.34,
-  "ve": 68.657,
-  "start": 60.33,
-  "end": 68.7
+  "vs": 59.55,
+  "ve": 67.92,
+  "start": 59.43,
+  "end": 67.96
  },
  {
   "n": 10,
   "text": "White does not count. Orange, green and blue? Perfect. Add a fourth, and you have broken the code.",
-  "vs": 68.737,
-  "ve": 75.857,
-  "start": 68.7,
-  "end": 75.94
+  "vs": 68.0,
+  "ve": 75.2,
+  "start": 67.96,
+  "end": 75.24
  },
  {
   "n": 11,
   "text": "Rule two: the brand matters, but it is not everything. Fit, confidence and flair count just as much.",
-  "vs": 76.017,
-  "ve": 83.617,
-  "start": 75.94,
-  "end": 83.68
+  "vs": 75.28,
+  "ve": 83.04,
+  "start": 75.24,
+  "end": 83.08
  },
  {
   "n": 12,
   "text": "On Sunday afternoons, they parade. Whole neighborhoods come out to watch. And there is even a dance for it.",
-  "vs": 83.737,
-  "ve": 90.177,
-  "start": 83.68,
-  "end": 90.2
+  "vs": 83.12,
+  "ve": 89.653,
+  "start": 83.08,
+  "end": 89.68
  },
  {
   "n": 13,
-  "text": "A sapeur opens his jacket and shows the label inside, so everyone can see. Women do it too.",
-  "vs": 90.217,
-  "ve": 96.742,
-  "start": 90.2,
-  "end": 96.76
+  "text": "A sa·pœʁ opens his jacket and shows the label inside, so everyone can see. Women do it too.",
+  "vs": 89.707,
+  "ve": 95.88,
+  "start": 89.68,
+  "end": 95.9
  },
  {
   "n": 14,
-  "text": "They are called sapeuze. So where did all this come from? Even the sapeurs tell it more than one way.",
-  "vs": 96.782,
-  "ve": 103.772,
-  "start": 96.76,
-  "end": 103.79
+  "text": "They are called sa·pøz. So where did all this come from? Even the sa·pœʁ tell it more than one way.",
+  "vs": 95.92,
+  "ve": 102.6,
+  "start": 95.9,
+  "end": 102.62
  },
  {
   "n": 15,
   "text": "But the most famous story starts in nineteen twenty-two. A man named André Matswa comes home to Brazzaville from Paris.",
-  "vs": 103.812,
-  "ve": 110.972,
-  "start": 103.79,
-  "end": 110.99
+  "vs": 102.64,
+  "ve": 109.96,
+  "start": 102.62,
+  "end": 109.98
  },
  {
   "n": 16,
-  "text": "He is dressed in full French elegance. People nickname him the Grand Sapeur. He had served as a soldier for France.",
-  "vs": 111.012,
-  "ve": 118.257,
-  "start": 110.99,
-  "end": 118.28
+  "text": "He is dressed in full French elegance. People nickname him the Grand sa·pœʁ. He had served as a soldier for France.",
+  "vs": 110.0,
+  "ve": 117.72,
+  "start": 109.98,
+  "end": 117.74
  },
  {
   "n": 17,
   "text": "In nineteen twenty-six, he founded a group in Paris to defend the rights of people from French Equatorial Africa.",
-  "vs": 118.297,
-  "ve": 124.537,
-  "start": 118.28,
-  "end": 124.56
+  "vs": 117.76,
+  "ve": 124.187,
+  "start": 117.74,
+  "end": 124.2
  },
  {
   "n": 18,
   "text": "The colonial authorities arrested him, and he was convicted in Brazzaville. He died in nineteen forty-two, after being sentenced to forced labor.",
-  "vs": 124.577,
-  "ve": 132.897,
-  "start": 124.56,
-  "end": 132.94
+  "vs": 124.213,
+  "ve": 132.84,
+  "start": 124.2,
+  "end": 132.86
  },
  {
   "n": 19,
   "text": "Now think about that suit. The colonizers wore suits to look important.",
-  "vs": 132.977,
-  "ve": 137.737,
-  "start": 132.94,
-  "end": 137.76
+  "vs": 132.88,
+  "ve": 137.76,
+  "start": 132.86,
+  "end": 137.82
  },
  {
   "n": 20,
   "text": "Many historians see a Congolese man wearing one, and wearing it better, as a quiet protest. The idea stuck.",
-  "vs": 137.777,
-  "ve": 144.937,
-  "start": 137.76,
-  "end": 144.96
+  "vs": 137.88,
+  "ve": 145.08,
+  "start": 137.82,
+  "end": 145.1
  },
  {
   "n": 21,
   "text": "In Brazzaville, young men kept it alive in clubs, with music and dance. Then, in the nineteen seventies, the story crosses the river.",
-  "vs": 144.977,
-  "ve": 153.497,
-  "start": 144.96,
-  "end": 153.52
+  "vs": 145.12,
+  "ve": 153.56,
+  "start": 145.1,
+  "end": 153.58
  },
  {
   "n": 22,
   "text": "And the suit becomes dangerous. Kinshasa. Nineteen seventy-three.",
-  "vs": 153.537,
-  "ve": 159.107,
-  "start": 153.52,
-  "end": 159.15
+  "vs": 153.6,
+  "ve": 158.93,
+  "start": 153.58,
+  "end": 158.99
  },
  {
   "n": 23,
   "text": "Mobutu Sese Seko rules the country he has renamed Zaire. He returns from a trip to China with a new idea for what every man should wear.",
-  "vs": 159.187,
-  "ve": 167.587,
-  "start": 159.15,
-  "end": 167.71
+  "vs": 159.05,
+  "ve": 167.41,
+  "start": 158.99,
+  "end": 167.53
  },
  {
   "n": 24,
   "text": "A closed-collar jacket. No tie. He calls it the abakost. Short for a French phrase that means: down with the suit.",
-  "vs": 167.827,
-  "ve": 175.827,
-  "start": 167.71,
-  "end": 176.11
+  "vs": 167.65,
+  "ve": 175.49,
+  "start": 167.53,
+  "end": 175.73
  },
  {
   "n": 25,
-  "text": "Western suits and ties are now officially forbidden. Some sapeurs were beaten up for wearing them. So what do you do?",
-  "vs": 176.387,
-  "ve": 183.816,
-  "start": 176.11,
-  "end": 183.96
+  "text": "Western suits and ties are now officially forbidden. Some sa·pœʁ were beaten up for wearing them. So what do you do?",
+  "vs": 175.97,
+  "ve": 182.69,
+  "start": 175.73,
+  "end": 182.93
  },
  {
   "n": 26,
   "text": "You wear the suit anyway. Even brighter. Rumba star Papa Wemba did exactly that.",
-  "vs": 184.096,
-  "ve": 189.696,
-  "start": 183.96,
-  "end": 189.9
+  "vs": 183.17,
+  "ve": 188.45,
+  "start": 182.93,
+  "end": 188.65
  },
  {
   "n": 27,
   "text": "He showed up in the loudest outfits he could find, and a whole generation of young men followed. A piece of clothing had become a way to say no to a ruler.",
-  "vs": 190.096,
-  "ve": 199.216,
-  "start": 189.9,
-  "end": 199.38
+  "vs": 188.85,
+  "ve": 197.41,
+  "start": 188.65,
+  "end": 197.65
  },
  {
   "n": 28,
-  "text": "Here is what most people miss. The sapeurs were never really about money.",
-  "vs": 199.536,
-  "ve": 204.444,
-  "start": 199.38,
-  "end": 204.58
+  "text": "Here is what most people miss. The sa·pœʁ were never really about money.",
+  "vs": 197.89,
+  "ve": 202.33,
+  "start": 197.65,
+  "end": 202.47
  },
  {
   "n": 29,
   "text": "They describe it as a way of being somebody in a country that gives them few chances. Today, they insist they are men of peace.",
-  "vs": 204.724,
-  "ve": 212.084,
-  "start": 204.58,
-  "end": 212.2
+  "vs": 202.61,
+  "ve": 209.81,
+  "start": 202.47,
+  "end": 209.93
  },
  {
   "n": 30,
   "text": "Their only fights are style battles, in a city once split by militias. The world noticed.",
-  "vs": 212.324,
-  "ve": 218.404,
-  "start": 212.2,
-  "end": 218.52
+  "vs": 210.05,
+  "ve": 216.01,
+  "start": 209.93,
+  "end": 216.11
  },
  {
   "n": 31,
-  "text": "Designer Paul Smith made a sapeur-inspired collection in twenty ten.",
-  "vs": 218.644,
-  "ve": 223.169,
-  "start": 218.52,
-  "end": 223.21
+  "text": "Designer Paul Smith made a sa·pœʁ-inspired collection in twenty ten.",
+  "vs": 216.21,
+  "ve": 220.37,
+  "start": 216.11,
+  "end": 220.41
  },
  {
   "n": 32,
   "text": "Christian Louboutan followed in twenty sixteen, with shoes named after a Lingala word for clothing.",
-  "vs": 223.249,
-  "ve": 228.529,
-  "start": 223.21,
-  "end": 228.81
+  "vs": 220.45,
+  "ve": 225.65,
+  "start": 220.41,
+  "end": 225.89
  },
  {
   "n": 33,
-  "text": "Solange, Kendrick Lamar and SZA put sapeurs in their music videos. But here is the twist.",
-  "vs": 229.089,
-  "ve": 236.238,
-  "start": 228.81,
-  "end": 236.36
+  "text": "Solange, Kendrick Lamar and SZA put sa·pœʁ in their music videos. But here is the twist.",
+  "vs": 226.13,
+  "ve": 232.49,
+  "start": 225.89,
+  "end": 232.59
  },
  {
   "n": 34,
   "text": "In Kinshasa, the abakost, the jacket meant to replace the suit, is now back in fashion. Cheap versions sell for about fifty dollars.",
-  "vs": 236.478,
-  "ve": 245.358,
-  "start": 236.36,
-  "end": 245.48
+  "vs": 232.69,
+  "ve": 241.09,
+  "start": 232.59,
+  "end": 241.21
  },
  {
   "n": 35,
   "text": "Ministers, generals and executives order up to fifteen at a time, at around a thousand dollars each.",
-  "vs": 245.598,
-  "ve": 252.078,
-  "start": 245.48,
-  "end": 252.12
+  "vs": 241.33,
+  "ve": 247.73,
+  "start": 241.21,
+  "end": 247.77
  },
  {
   "n": 36,
   "text": "The ban became a trend. So go back to that man on the dusty street. Orange suit. Green tie.",
-  "vs": 252.158,
-  "ve": 259.038,
-  "start": 252.12,
-  "end": 259.06
+  "vs": 247.81,
+  "ve": 254.61,
+  "start": 247.77,
+  "end": 254.63
  },
  {
   "n": 37,
-  "text": "It was never about being rich. For many sapeurs, it is about refusing to be treated as poor.",
-  "vs": 259.078,
-  "ve": 265.386,
-  "start": 259.06,
-  "end": 265.47
+  "text": "It was never about being rich. For many sa·pœʁ, it is about refusing to be treated as poor.",
+  "vs": 254.65,
+  "ve": 260.61,
+  "start": 254.63,
+  "end": 260.65
  },
  {
   "n": 38,
   "text": "Would you spend a month of pay on one outfit? Tell me in the comments.",
-  "vs": 265.546,
-  "ve": 269.386,
-  "start": 265.47,
-  "end": 269.76
+  "vs": 260.69,
+  "ve": 264.61,
+  "start": 260.65,
+  "end": 264.98
  }
 ]
