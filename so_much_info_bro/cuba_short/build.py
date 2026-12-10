@@ -3,7 +3,9 @@ SR=44100;LEAD=0.25
 S='/home/claude/work/sapeurs/claude_old/'
 I='/home/claude/work/cuba/img/'
 subprocess.run(['ffmpeg','-y','-loglevel','error','-i','cuba_short_voice.mp3','-ac','1','-ar',str(SR),'v.wav'],check=True)
-v,_=sf.read('v.wav'); vo,_=sf.read(S+'sapeurs_claude.wav'); mo,_=sf.read(S+'sapeurs_mix.wav'); n=min(len(vo),len(mo))
+v,_=sf.read('v.wav')
+subprocess.run(['ffmpeg','-y','-loglevel','error','-i','cuba_short_outro.mp3','-ac','1','-ar',str(SR),'o.wav'],check=True)
+o,_=sf.read('o.wav'); OS=len(v)/SR+0.7; v=np.concatenate([v,np.zeros(int(0.7*SR)),o]); vo,_=sf.read(S+'sapeurs_claude.wav'); mo,_=sf.read(S+'sapeurs_mix.wav'); n=min(len(vo),len(mo))
 g=(vo[:n]@mo[:n])/(vo[:n]@vo[:n]); pad=mo[:n]-g*vo[:n]
 TOT=len(v)/SR+LEAD+0.5
 m=np.zeros(int(TOT*SR)); m[int(LEAD*SR):int(LEAD*SR)+len(v)]+=v*g; m+=pad[:len(m)]
@@ -22,7 +24,8 @@ for i,(c,c0,c1,_) in enumerate(C):
 prev='c0'
 for k in range(1,len(C)):
     fc.append(f'[{prev}][c{k}]xfade=transition=circleopen:duration=0.5:offset={st[k]}[x{k}]'); prev=f'x{k}'
-fc.append(f'[{prev}]format=yuv420p[v]')
+fc.append(f'[{prev}]format=yuv420p[vb]')
+fc.append(f'[vb][{len(C)+1}:v]overlay=0:0:enable=gte(t\\,{OS+LEAD-0.1:.2f})[v]')
 open('cmd.txt','w').write(';\n'.join(fc))
 def meas(w):
     r=subprocess.run(['ffmpeg','-nostats','-i',w,'-af','ebur128=peak=true','-f','null','-'],capture_output=True,text=True).stderr
@@ -34,5 +37,5 @@ for it in range(4):
     if abs(I2+16)<=0.3 and tp<=-1.3: break
     g2+=-16-I2
     if tp>-1.3: g2-=0.3
-r=subprocess.run(['ffmpeg','-v','error','-y']+args+['-i','mix_final.wav','-filter_complex_script','cmd.txt','-map','[v]','-map',f'{len(C)}:a','-t',f'{TOT:.2f}','-c:v','libx264','-crf','20','-preset','veryfast','-c:a','aac','-b:a','192k','cuba_short.mp4'])
+r=subprocess.run(['ffmpeg','-v','error','-y']+args+['-i','mix_final.wav','-loop','1','-i','outro_text.png','-filter_complex_script','cmd.txt','-map','[v]','-map',f'{len(C)}:a','-t',f'{TOT:.2f}','-c:v','libx264','-crf','20','-preset','veryfast','-c:a','aac','-b:a','192k','cuba_short.mp4'])
 print('rc',r.returncode)
