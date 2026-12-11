@@ -44,7 +44,7 @@ allp=[p for s in spec for p in s[3]]
 assert len(allp)==len(set(allp)),[p for p in set(allp) if allp.count(p)>1]
 L=[(sp[0],P[i],sp[1],sp[2],sp[3],sp[4]) for i,sp in enumerate(spec)]
 S=[
-(PS[0],'HAMMOCKS IN THE SEA?',[13],dict(big=True,title=TT,flag=True,per=9)),
+(PS[0],None,[14],dict(per=9)),
 (PS[1],'THE HOTEL ZONE · CANCUN',[7],dict(per=9)),
 (PS[2],'CALM, CLEAR WATER · LITTLE SEAWEED',[31,6],dict(per=1.8)),
 (PS[3],'KAYAKING & VOLLEYBALL',[41,32],dict(per=1.5)),
