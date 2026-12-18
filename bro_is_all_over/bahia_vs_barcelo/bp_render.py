@@ -1,0 +1,194 @@
+import json,os,sys,subprocess,glob,random,hashlib
+import concurrent.futures as cf
+from PIL import Image,ImageDraw,ImageFont,ImageFilter
+import bp_scenes as SC
+from bp_texts import LONG,SHORT,CALLS,VFILE
+A='/home/claude/work/bp/';FONT=A+'assets/Anton.ttf'
+YEL=(255,210,63);DARK=(30,26,34);WHITE=(255,255,255);RED=(217,30,30);RED2=(255,46,59)
+EXC={26,21,63,30,41,9,31,115,125,130,136,153,199,202,203,218,220,221,222,223,225,232,260,277}
+THEMES=dict(
+ aer=[0,5,36,3,8,68,59,65,66,38,70,105,117,131,110,114,128,116],
+ pool=[0,5,38,59,65,66,70,71,61,39,60,62,57,236,237,210,239,155,234,134,205],
+ beach=[3,8,67,69,100,212,213,211,214,108],
+ food=[40,46,20,28,73,42,43,74,11,121,242,107,152,154,135,241,263,264,265,271,149,141,179],
+ night=[39,72,12,15,23,129,250,270,180],
+ spa=[4,25,191,195,124],
+ room=[1,19,27,2,52,54,45,47,33,34,29,35,143,142,106,158,168,181,145,156,157,159,161,162,146,148],
+ loc=[18,56,55,64,6,114,128,230,36],
+ any=[0,5,36,3,8,68,59,65,66,38,70,105,117,131,110]+list(range(0,83)))
+def photo(n):
+    f=glob.glob(A+'all/g%03d_*.jpg'%n);assert f,n;return f[0]
+HASH={}
+def h(n):
+    if n not in HASH: HASH[n]=hashlib.md5(Image.open(photo(n)).convert('L').resize((16,16)).tobytes()).hexdigest()
+    return HASH[n]
+def font(sz): return ImageFont.truetype(FONT,sz)
+def fit(d,text,maxw,sz,minsz=34):
+    while sz>minsz and d.textlength(text,font=font(sz))>maxw: sz-=2
+    return sz
+def rrect(d,xy,r,fill): d.rounded_rectangle(xy,r,fill=fill)
+def flag_img(w):
+    im=Image.open(A+'assets/flag_do.png').convert('RGBA').resize((w,int(w*0.75)),Image.LANCZOS)
+    pad=6;bg=Image.new('RGBA',(w+2*pad,im.height+2*pad),(255,255,255,255));bg.paste(im,(pad,pad),im)
+    sh=Image.new('RGBA',(bg.width+30,bg.height+30),(0,0,0,0));sh.paste((0,0,0,140),(15,18,15+bg.width,18+bg.height));sh=sh.filter(ImageFilter.GaussianBlur(7))
+    sh.alpha_composite(bg,(10,8));return sh.rotate(3,expand=True,resample=Image.BICUBIC)
+STYLE=None;STRICT=False;SEGS=[]
+def overlay(W,Hh,cap,chip=None,big=False,mode='long',title=None,flag=False):
+    im=Image.new('RGBA',(W,Hh),(0,0,0,0));d=ImageDraw.Draw(im);s=W/1920 if mode=='long' else W/1080
+    if chip:
+        sz=int(44*s) if mode=='long' else 52;f=font(sz);tw=d.textlength(chip,font=f);px=int(28*s) if mode=='long' else 30
+        x0=int(60*s) if mode=='long' else 50;y0=int(54*s) if mode=='long' else 70
+        rrect(d,(x0,y0,x0+tw+2*px,y0+sz+30),14,RED+(255,));d.text((x0+px,y0+10),chip,font=f,fill=WHITE)
+    if title:
+        f1=font(int(84*s) if mode=='long' else 110);lines=title
+        y=int(54*s) if mode=='long' else 160;x=int(60*s) if mode=='long' else 50
+        bw=max(d.textlength(l,font=f1) for l in lines);lh=int(98*s) if mode=='long' else 120
+        rrect(d,(x-16,y-10,x+bw+40,y+lh*len(lines)+12),18,DARK+(225,))
+        for i,l in enumerate(lines): d.text((x+10,y+i*lh),l,font=f1,fill=RED2 if i==0 else WHITE)
+    if flag:
+        fl=flag_img(250 if mode=='long' else 200);im.alpha_composite(fl,(W-fl.width-40,30))
+    if cap:
+        if mode=='long':
+            maxw=1500;sz=fit(d,cap,maxw,110 if big else 84);f=font(sz);tw=d.textlength(cap,font=f)
+            y1=Hh-70;bh=sz+56;y0=y1-bh
+            if STYLE=='A':
+                x0=60;rrect(d,(x0,y0,x0+tw+110,y1),20,DARK+(228,));rrect(d,(x0,y0,x0+16,y1),8,RED+(255,));d.text((x0+50,y0+22),cap,font=f,fill=YEL if big else WHITE)
+            elif STYLE=='B':
+                d.rectangle((0,y0-10,W,Hh-40),fill=DARK+(215,));d.rectangle((0,y0-10,W,y0-2),fill=RED+(255,));d.text((60,y0+16),cap,font=f,fill=YEL if big else WHITE)
+            else:
+                x0=(W-tw-120)/2;rrect(d,(x0,y0,x0+tw+120,y1),bh//2,RED+(240,));d.text((x0+60,y0+20),cap,font=f,fill=WHITE)
+        else:
+            maxw=900;words=cap.split();sz=104 if big else 90
+            while True:
+                f=font(sz);lines=[cap]
+                if d.textlength(cap,font=f)>maxw:
+                    best=None;toks=cap.split(' · ')
+                    seq=toks if len(toks)>1 else words;j=' · ' if len(toks)>1 else ' '
+                    for k in range(1,len(seq)):
+                        a=j.join(seq[:k]);b=j.join(seq[k:]);m=max(d.textlength(a,font=f),d.textlength(b,font=f))
+                        if best is None or m<best[0]: best=(m,[a,b])
+                    lines=best[1] if best else [cap]
+                if max(d.textlength(l,font=f) for l in lines)<=maxw or sz<=44: break
+                sz-=2
+            lh=sz+14;bw=max(d.textlength(l,font=f) for l in lines)+100;bh=lh*len(lines)+50
+            x0=(W-bw)/2;y1=Hh-300;y0=y1-bh
+            rrect(d,(x0,y0,x0+bw,y1),24,DARK+(228,));rrect(d,(x0,y0,x0+14,y1),7,RED+(255,))
+            for i,l in enumerate(lines): d.text((x0+52,y0+22+i*lh),l,font=f,fill=YEL if big else WHITE)
+    return im
+
+def add_tag(im,pn,mode,flag):
+    d=ImageDraw.Draw(im);name='BAHIA PRINCIPE EXPLORE' if pn<100 else 'BARCELÓ BÁVARO PALACE'
+    col=(40,170,255) if pn<100 else (255,110,0)
+    long_=mode=='long';sz=40 if long_ else 50;f=font(sz);tw=d.textlength(name,font=f);px=24
+    W=im.width;x1=W-(60 if long_ else 40);x0=x1-tw-2*px-16
+    y0=(54 if long_ else 70)+((250 if long_ else 440) if flag else 0)
+    rrect(d,(x0,y0,x1,y0+sz+26),14,DARK+(232,));rrect(d,(x0,y0,x0+12,y0+sz+26),6,col+(255,))
+    d.text((x0+px+6,y0+9),name,font=f,fill=WHITE)
+def seg_cmd(photos,T,ovpng,out,W,Hh,mode,nofade=False,flip=False):
+    n=len(photos);per=T/n;fc=[];ins=[]
+    for i,p in enumerate(photos):
+        ins+=['-i',p];fr=max(2,int(per*30)+3)
+        if mode=='long': pre="scale=4800:2700:force_original_aspect_ratio=increase,crop=4800:2700"
+        else: pre="scale=-2:5760,crop=3240:5760:x=(iw-3240)/2:y=0"
+        z="min(1+0.0006*on,1.08)" if (i%2==0)!=flip else "max(1.08-0.0006*on,1)"  # <=8%
+        fc.append(f"[{i}:v]{pre},zoompan=z='{z}':x='iw/2-(iw/zoom/2)':y='ih/2-(ih/zoom/2)':d={fr}:s={W}x{Hh}:fps=30,setsar=1[v{i}]")
+    cat=''.join(f'[v{i}]' for i in range(n))+f'concat=n={n}:v=1:a=0[vv]'
+    ins+=['-loop','1','-t',f'{T:.3f}','-i',ovpng]
+    ovf="format=rgba" if nofade else "format=rgba,fade=in:st=0.12:d=0.3:alpha=1"
+    fc+=[cat,f"[{n}:v]{ovf}[ov]","[vv][ov]overlay=0:0:shortest=1,format=yuv420p[vo]"]
+    return ['ffmpeg','-loglevel','error','-y']+ins+['-filter_complex',';'.join(fc),'-map','[vo]','-t',f'{T:.3f}','-r','30','-c:v','libx264','-preset','veryfast','-crf','20','-an',out]
+P=json.load(open(A+'pieces.json'))
+def take(res,theme,n,used,usedh):
+    out=[]
+    cand=[p for p in res]+([] if STRICT else [p for p in THEMES[theme] if p not in res])
+    for p in cand:
+        if p in used or p in EXC or h(p) in usedh: continue
+        out.append(p);used.add(p);usedh.add(h(p))
+        if len(out)==n: break
+    if not out: raise SystemExit(f'pas de photo pour {res} {theme}')
+    return out
+def build(tag,mode,W,Hh,padpart,padlast):
+    used=set();usedh=set()
+    for dd in (f'segB_{tag}',f'ovB_{tag}',f'aud_{tag}'): os.makedirs(A+dd,exist_ok=True)
+    plan=[];jobs=[];alist=[];t=0.0;si=0
+    if mode=='long':
+        parts=[];[parts.append(l[0]) for l in LONG if l[0] not in parts]
+        groups=[(p,[i for i,l in enumerate(LONG) if l[0]==p]) for p in parts]
+        # map part -> call + piece index
+        seq=[]
+        for ck,ps in CALLS.items():
+            idx=[i for i,l in enumerate(LONG) if l[0] in ps]
+            for j,i in enumerate(idx): seq.append((i,ck,j))
+        pm={i:(ck,j) for i,ck,j in seq}
+    else:
+        groups=[('short',list(range(len(SHORT))))];pm={i:('short',i) for i in range(len(SHORT))}
+    tm=0
+    for gi,(part,ids) in enumerate(groups):
+        pad=padlast if gi==len(groups)-1 else padpart
+        pieces=[]
+        # all ids in one group are in same call
+        ck=pm[ids[0]][0]
+        fcs=[];wav=A+f'aud_{tag}/{part}.wav'
+        for q,i in enumerate(ids):
+            c,j=pm[i];assert c==ck
+            st,en,gap=P[ck][j];pieces.append((st,en,gap))
+            fcs.append(f"[0:a]atrim={st:.3f}:{en:.3f},asetpts=PTS-STARTPTS,afade=t=in:st=0:d=0.012,afade=t=out:st={max(en-st-0.02,0):.3f}:d=0.02,apad=pad_dur={gap:.3f}[a{q}]")
+        fcs.append(''.join(f'[a{q}]' for q in range(len(ids)))+f"concat=n={len(ids)}:v=0:a=1,apad=pad_dur={pad:.3f}[out]")
+        subprocess.run(['ffmpeg','-loglevel','error','-y','-i',A+'voice/'+VFILE[ck]+'.mp3','-filter_complex',';'.join(fcs),'-map','[out]','-ar','48000','-ac','2',wav],check=True)
+        alist.append(wav)
+        for q,i in enumerate(ids):
+            if mode=='long': s=SC.L[i];cap,chip,res,theme,ex=s[2],s[3],s[4],s[5],dict(s[6])
+            else: s=SC.S[i];cap,res,theme,ex=s[0],s[1],s[2],dict(s[3]);chip=None
+            pp=ex.pop('per')
+            d=(pieces[q][1]-pieces[q][0])+pieces[q][2]+(pad if q==len(ids)-1 else 0)
+            dq=round((t+d)*30)/30-round(t*30)/30;t=round(t*30)/30;d=dq
+            n=max(1,round(d/pp))
+            
+            phs=take(res,theme,(min(n,len(res)) if mode=='short' else min(n,len(res)+4)),used,usedh)
+            if mode=='short' and i==len(ids)-1: phs=phs[:1]
+            k=f'{tag}{si:02d}';si+=1
+            tot=round(d*30);base=tot//len(phs);rem=tot-base*len(phs)
+            for q2,pn in enumerate(phs):
+                fr2=base+(1 if q2<rem else 0)
+                kk=f'{k}_{q2}'
+                ovp=A+f'ovB_{tag}/{kk}.png';im2=overlay(W,Hh,cap,chip=chip,mode=mode,**ex)
+                add_tag(im2,pn,mode,bool(ex.get('flag')))
+                im2.save(ovp)
+                out=A+f'segB_{tag}/{kk}.mp4'
+                jobs.append((kk,seg_cmd([photo(pn)],fr2/30,ovp,out,W,Hh,mode,nofade=(i==0 or q2>0),flip=(q2%2==1)),out))
+                SEGS.append(f'segB_{tag}/{kk}.mp4')
+            plan.append(dict(k=k,part=part,idx=i,start=round(t,3),dur=round(d,3),photos=phs,caption=cap));t+=d
+    return plan,jobs,alist,t
+def run(j):
+    k,cmd,out=j
+    if os.path.exists(out) and os.path.getsize(out)>1000: return k,0,''
+    r=subprocess.run(cmd,capture_output=True,text=True);return k,r.returncode,r.stderr[-300:]
+def finish(plan,jobs,alist,tag,name,workers):
+    with cf.ThreadPoolExecutor(workers) as ex:
+        for k,rc,err in ex.map(run,jobs):
+            if rc: print(k,'FAIL',err,flush=True)
+    open(A+f'list_{tag}.txt','w').write(''.join(f"file '{s}'\n" for s in SEGS))
+    open(A+f'alist_{tag}.txt','w').write(''.join(f"file '{a}'\n" for a in alist))
+    subprocess.run(['ffmpeg','-loglevel','error','-y','-f','concat','-safe','0','-i',A+f'list_{tag}.txt','-c','copy',A+f'v_{tag}.mp4'],check=True)
+    subprocess.run(['ffmpeg','-loglevel','error','-y','-f','concat','-safe','0','-i',A+f'alist_{tag}.txt','-c:a','pcm_s16le',A+f'araw_{tag}.wav'],check=True)
+    r=subprocess.run(['ffmpeg','-hide_banner','-nostats','-i',A+f'araw_{tag}.wav','-af','loudnorm=I=-15:TP=-1.6:LRA=7:print_format=json','-f','null','-'],capture_output=True,text=True).stderr
+    import re as _re;js=json.loads(r[r.rfind('{'):r.rfind('}')+1])
+    flt=f"loudnorm=I=-15:TP=-1.6:LRA=7:measured_I={js['input_i']}:measured_TP={js['input_tp']}:measured_LRA={js['input_lra']}:measured_thresh={js['input_thresh']}:offset={js['target_offset']}:linear=true"
+    subprocess.run(['ffmpeg','-loglevel','error','-y','-i',A+f'araw_{tag}.wav','-af',flt,'-ar','48000','-c:a','pcm_s16le',A+f'a_{tag}.wav'],check=True)
+    subprocess.run(['ffmpeg','-loglevel','error','-y','-i',A+f'v_{tag}.mp4','-i',A+f'a_{tag}.wav','-c:v','copy','-c:a','aac','-b:a','160k','-shortest',A+name],check=True)
+    print('DONE',name,flush=True)
+if __name__=='__main__':
+    which=sys.argv[1]
+    if which=='short':
+        STYLE='A';STRICT=True
+        plan,jobs,al,t=build('s','short',1080,1920,0,2.3)
+        json.dump(plan,open(A+'plan_short.json','w'),indent=1);print('short',round(t,1),flush=True)
+        if len(sys.argv)>2 and sys.argv[2]=='plan': sys.exit()
+        finish(plan,jobs,al,'s','bp_short_v3.mp4',2)
+    else:
+        random.seed(os.environ.get('SEED','1217'));STYLE=random.choice('ABC');print('caption style',STYLE)
+        plan,jobs,al,t=build('l','long',1920,1080,0.3,1.3)
+        allp=[p for x in plan for p in x['photos']];assert len(allp)==len(set(allp)),'doublon'
+        json.dump(plan,open(A+'plan_long.json','w'),indent=1);print('long',round(t,1),len(allp),flush=True)
+        if len(sys.argv)>2 and sys.argv[2]=='plan': sys.exit()
+        finish(plan,jobs,al,'l','bp_long_v3.mp4',2)
