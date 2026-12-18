@@ -1,0 +1,814 @@
+[
+ {
+  "t0": 0.04,
+  "t1": 4.2,
+  "img": "w01",
+  "text": "November, nineteen thirty. The middle of the Greenland ice sheet."
+ },
+ {
+  "t0": 4.2,
+  "t1": 9.31,
+  "img": "n01",
+  "text": "A man turns fifty. He celebrates with a little dried fruit and some chocolate.",
+  "new": true
+ },
+ {
+  "t0": 9.31,
+  "t1": 14.13,
+  "img": "n02",
+  "text": "Then, a few hours later, he sets out across the ice with a single companion,",
+  "new": true
+ },
+ {
+  "t0": 14.13,
+  "t1": 17.85,
+  "img": "n03",
+  "text": "to bring food and fuel to scientists who are running out.",
+  "new": true
+ },
+ {
+  "t0": 17.85,
+  "t1": 19.77,
+  "img": "n04",
+  "text": "He never arrives.",
+  "new": true
+ },
+ {
+  "t0": 19.77,
+  "t1": 24.15,
+  "img": "w02",
+  "text": "Six months later, a search party sees a pair of skis standing upright in the snow."
+ },
+ {
+  "t0": 24.15,
+  "t1": 29.33,
+  "img": "n05_v2",
+  "text": "Under them, sewn into sleeping bags, lies the body of Alfred Wegener.",
+  "new": true
+ },
+ {
+  "t0": 29.33,
+  "t1": 35.24,
+  "img": "n06",
+  "text": "His face is calm. And almost every geologist in the world still believes he was wrong.",
+  "new": true
+ },
+ {
+  "t0": 35.24,
+  "t1": 37.68,
+  "img": "w03",
+  "text": "To understand why, we have to go back."
+ },
+ {
+  "t0": 37.68,
+  "t1": 41.12,
+  "img": "n07",
+  "text": "Wegener is born in Berlin, in eighteen eighty.",
+  "new": true
+ },
+ {
+  "t0": 41.12,
+  "t1": 46.33,
+  "img": "w04",
+  "text": "He studies astronomy, but what pulls him is the sky, the weather, and the cold."
+ },
+ {
+  "t0": 46.33,
+  "t1": 50.36,
+  "img": "n08",
+  "text": "He becomes a meteorologist, and not the kind who stays in an office.",
+  "new": true
+ },
+ {
+  "t0": 50.36,
+  "t1": 53.4,
+  "img": "w05",
+  "text": "In nineteen oh six, he and his brother Kurt climb into"
+ },
+ {
+  "t0": 53.4,
+  "t1": 56.83,
+  "img": "n69",
+  "text": "a balloon and stay in the air for more than fifty-two hours."
+ },
+ {
+  "t0": 56.83,
+  "t1": 58.36,
+  "img": "n09",
+  "text": "It's a world record.",
+  "new": true
+ },
+ {
+  "t0": 58.36,
+  "t1": 63.38,
+  "img": "w06",
+  "text": "The same year, he joins a Danish expedition to the unmapped northeast coast of Greenland."
+ },
+ {
+  "t0": 63.38,
+  "t1": 68.22,
+  "img": "w07",
+  "text": "He is the first to use kites and tethered balloons to study the air over the Arctic."
+ },
+ {
+  "t0": 68.22,
+  "t1": 72.1,
+  "img": "n10",
+  "text": "Greenland changes him. He comes back with a taste for hard places,",
+  "new": true
+ },
+ {
+  "t0": 72.1,
+  "t1": 74.39,
+  "img": "n70",
+  "text": "and for questions nobody has answered."
+ },
+ {
+  "t0": 74.39,
+  "t1": 77.91,
+  "img": "w08",
+  "text": "And one day, he asks a different kind of question."
+ },
+ {
+  "t0": 77.91,
+  "t1": 79.79,
+  "img": "n11",
+  "text": "He looks at a map of the world.",
+  "new": true
+ },
+ {
+  "t0": 79.79,
+  "t1": 83.98,
+  "img": "n71",
+  "text": "And he can't stop looking at the coasts of South America and Africa."
+ },
+ {
+  "t0": 83.98,
+  "t1": 88.52,
+  "img": "w09",
+  "text": "They fit, like two pieces of a puzzle. He isn't the first to notice."
+ },
+ {
+  "t0": 88.52,
+  "t1": 92.63,
+  "img": "n12",
+  "text": "But he is the first to take it seriously. What if it isn't a coincidence?",
+  "new": true
+ },
+ {
+  "t0": 92.63,
+  "t1": 96.16,
+  "img": "n13",
+  "text": "Wegener knows a map is not proof.",
+  "new": true
+ },
+ {
+  "t0": 96.16,
+  "t1": 99.35,
+  "img": "n14",
+  "text": "The proof, he says, has to come from geology.",
+  "new": true
+ },
+ {
+  "t0": 99.35,
+  "t1": 101.54,
+  "img": "n15",
+  "text": "And geology isn't his field.",
+  "new": true
+ },
+ {
+  "t0": 101.54,
+  "t1": 104.55,
+  "img": "w10",
+  "text": "At the time, geologists already had answers."
+ },
+ {
+  "t0": 104.55,
+  "t1": 108.85,
+  "img": "n16",
+  "text": "The same fossils on both sides of an ocean? Land bridges, they said.",
+  "new": true
+ },
+ {
+  "t0": 108.85,
+  "t1": 113.08,
+  "img": "n17",
+  "text": "Giant strips of land that once connected the continents, and then sank into the sea.",
+  "new": true
+ },
+ {
+  "t0": 113.08,
+  "t1": 116.27,
+  "img": "w11",
+  "text": "And the mountains? The Earth was cooling and shrinking,"
+ },
+ {
+  "t0": 116.27,
+  "t1": 120.04,
+  "img": "n72",
+  "text": "like an apple drying out, and the wrinkles were mountain ranges."
+ },
+ {
+  "t0": 120.04,
+  "t1": 122.86,
+  "img": "w12",
+  "text": "Wegener takes the land bridges apart."
+ },
+ {
+  "t0": 122.86,
+  "t1": 126.04,
+  "img": "n18",
+  "text": "A continent is made of lighter rock than the ocean floor.",
+  "new": true
+ },
+ {
+  "t0": 126.04,
+  "t1": 130.56,
+  "img": "n19",
+  "text": "A strip of land that big could not simply sink. It would float back up.",
+  "new": true
+ },
+ {
+  "t0": 130.56,
+  "t1": 134.77,
+  "img": "w13",
+  "text": "So he starts gathering clues. He didn't dig most of them up himself."
+ },
+ {
+  "t0": 134.77,
+  "t1": 138.68,
+  "img": "n20",
+  "text": "He collects what others have found, and puts it all on one table.",
+  "new": true
+ },
+ {
+  "t0": 138.68,
+  "t1": 143.56,
+  "img": "w14",
+  "text": "A small freshwater reptile called Mesosaurus, found in Africa and South America,"
+ },
+ {
+  "t0": 143.56,
+  "t1": 146.82,
+  "img": "n21",
+  "text": "and nowhere else. It could not have swum across an ocean.",
+  "new": true
+ },
+ {
+  "t0": 146.82,
+  "t1": 151.07,
+  "img": "w15",
+  "text": "A fern called Glossopteris, found on every southern continent."
+ },
+ {
+  "t0": 151.07,
+  "t1": 155.77,
+  "img": "w16",
+  "text": "Mountains in the northern Appalachians that match mountains in northwestern Europe,"
+ },
+ {
+  "t0": 155.77,
+  "t1": 159.0,
+  "img": "n22",
+  "text": "built at the same time, as if a chain had been cut in two.",
+  "new": true
+ },
+ {
+  "t0": 159.0,
+  "t1": 162.85,
+  "img": "w17",
+  "text": "And traces of ancient ice, in places that are now hot."
+ },
+ {
+  "t0": 162.85,
+  "t1": 167.01,
+  "img": "w18",
+  "text": "With his future father-in-law, the climate scientist Wladimir Koppen,"
+ },
+ {
+  "t0": 167.01,
+  "t1": 170.49,
+  "img": "n23",
+  "text": "he even draws maps of old deserts, jungles, and ice sheets.",
+  "new": true
+ },
+ {
+  "t0": 170.49,
+  "t1": 174.02,
+  "img": "n24",
+  "text": "On a map with the continents joined, they finally make sense.",
+  "new": true
+ },
+ {
+  "t0": 174.02,
+  "t1": 179.23,
+  "img": "w19",
+  "text": "His answer is bold. Long ago, the continents were joined in a single landmass."
+ },
+ {
+  "t0": 179.23,
+  "t1": 182.27,
+  "img": "n25",
+  "text": "He will name it Pangaea. All lands.",
+  "new": true
+ },
+ {
+  "t0": 182.27,
+  "t1": 185.13,
+  "img": "n26",
+  "text": "Then it broke apart, and the pieces drifted.",
+  "new": true
+ },
+ {
+  "t0": 185.13,
+  "t1": 189.93,
+  "img": "w20",
+  "text": "On January sixth, nineteen twelve, he presents the idea to geologists in Frankfurt."
+ },
+ {
+  "t0": 189.93,
+  "t1": 193.31,
+  "img": "w21",
+  "text": "Then he leaves for Greenland again. This time, his small team is"
+ },
+ {
+  "t0": 193.31,
+  "t1": 196.11,
+  "img": "n73",
+  "text": "the first to spend a winter on top of the ice sheet."
+ },
+ {
+  "t0": 196.11,
+  "t1": 200.89,
+  "img": "w22",
+  "text": "The next spring, they barely survive the longest crossing of the ice anyone has made."
+ },
+ {
+  "t0": 200.89,
+  "t1": 204.25,
+  "img": "w23",
+  "text": "When he gets back, he marries Else, the daughter of Koppen."
+ },
+ {
+  "t0": 204.25,
+  "t1": 207.87,
+  "img": "n27",
+  "text": "Then comes the First World War. Wegener is wounded twice.",
+  "new": true
+ },
+ {
+  "t0": 207.87,
+  "t1": 213.29,
+  "img": "w24",
+  "text": "And during his long recovery, he turns his idea into a book, published in nineteen fifteen."
+ },
+ {
+  "t0": 213.29,
+  "t1": 216.55,
+  "img": "n28",
+  "text": "He keeps rewriting it for years. By nineteen twenty-two,",
+  "new": true
+ },
+ {
+  "t0": 216.55,
+  "t1": 221.11,
+  "img": "n29",
+  "text": "it's translated into several languages, and the whole world of geology is arguing about it.",
+  "new": true
+ },
+ {
+  "t0": 221.11,
+  "t1": 226.68,
+  "img": "w25_v2",
+  "text": "And the reaction is brutal. To most geologists, he's a weatherman walking into their field."
+ },
+ {
+  "t0": 226.68,
+  "t1": 230.52,
+  "img": "w26",
+  "text": "In nineteen twenty-six, scientists gather in New York to discuss his theory."
+ },
+ {
+  "t0": 230.52,
+  "t1": 235.16,
+  "img": "n30",
+  "text": "Several speakers are openly sarcastic. One of them says that to believe Wegener,",
+  "new": true
+ },
+ {
+  "t0": 235.16,
+  "t1": 238.72,
+  "img": "n31",
+  "text": "they would have to forget everything learned in the past seventy years.",
+  "new": true
+ },
+ {
+  "t0": 238.72,
+  "t1": 241.83,
+  "img": "n32",
+  "text": "But here's the twist, and it's why this story belongs here.",
+  "new": true
+ },
+ {
+  "t0": 241.83,
+  "t1": 246.28,
+  "img": "n33",
+  "text": "The critics weren't wrong about everything. Wegener was missing something big.",
+  "new": true
+ },
+ {
+  "t0": 246.28,
+  "t1": 248.83,
+  "img": "w27",
+  "text": "He couldn't explain how a continent could move."
+ },
+ {
+  "t0": 248.83,
+  "t1": 252.6,
+  "img": "n34",
+  "text": "He suggested the spin of the Earth, and the pull of the Moon and the Sun.",
+  "new": true
+ },
+ {
+  "t0": 252.6,
+  "t1": 257.05,
+  "img": "n35",
+  "text": "Physicists showed those forces were far too weak. And Wegener knew it.",
+  "new": true
+ },
+ {
+  "t0": 257.05,
+  "t1": 260.26,
+  "img": "n36",
+  "text": "He admitted the full answer could take a long time to find.",
+  "new": true
+ },
+ {
+  "t0": 260.26,
+  "t1": 262.76,
+  "img": "n37",
+  "text": "So the experts had something real to point to.",
+  "new": true
+ },
+ {
+  "t0": 262.76,
+  "t1": 265.41,
+  "img": "n38",
+  "text": "And they used it to throw out everything else.",
+  "new": true
+ },
+ {
+  "t0": 265.41,
+  "t1": 266.6,
+  "img": "w09",
+  "text": "The matching coasts."
+ },
+ {
+  "t0": 266.6,
+  "t1": 267.47,
+  "img": "w14",
+  "text": "The fossils."
+ },
+ {
+  "t0": 267.47,
+  "t1": 268.29,
+  "img": "w16",
+  "text": "The mountains."
+ },
+ {
+  "t0": 268.29,
+  "t1": 269.25,
+  "img": "w17",
+  "text": "The ice."
+ },
+ {
+  "t0": 269.25,
+  "t1": 274.14,
+  "img": "w28",
+  "text": "One missing piece, and they decided the whole puzzle was wrong. And here's the part that stings."
+ },
+ {
+  "t0": 274.14,
+  "t1": 276.6,
+  "img": "n39",
+  "text": "An answer already existed.",
+  "new": true
+ },
+ {
+  "t0": 276.6,
+  "t1": 280.71,
+  "img": "w29",
+  "text": "In the late nineteen twenties, a British geologist named Arthur Holmes suggested"
+ },
+ {
+  "t0": 280.71,
+  "t1": 283.95,
+  "img": "n74",
+  "text": "that the rock deep inside the Earth is slowly stirred by heat,"
+ },
+ {
+  "t0": 283.95,
+  "t1": 287.32,
+  "img": "n40",
+  "text": "like a pot on a stove, and that this could carry continents along.",
+  "new": true
+ },
+ {
+  "t0": 287.32,
+  "t1": 291.64,
+  "img": "n41",
+  "text": "It was almost exactly right. And almost nobody listened.",
+  "new": true
+ },
+ {
+  "t0": 291.64,
+  "t1": 295.24,
+  "img": "w30",
+  "text": "Wegener kept going. Which brings us back to the ice."
+ },
+ {
+  "t0": 295.24,
+  "t1": 299.03,
+  "img": "n42",
+  "text": "In nineteen thirty, he leads his fourth expedition to Greenland.",
+  "new": true
+ },
+ {
+  "t0": 299.03,
+  "t1": 302.01,
+  "img": "n43",
+  "text": "Supplies run low at the station in the middle of the ice.",
+  "new": true
+ },
+ {
+  "t0": 302.01,
+  "t1": 306.28,
+  "img": "w31",
+  "text": "So on his fiftieth birthday, he leaves, to bring them what they need."
+ },
+ {
+  "t0": 306.28,
+  "t1": 311.31,
+  "img": "n44",
+  "text": "He probably dies on the way, most likely from heart failure, worn out by the effort.",
+  "new": true
+ },
+ {
+  "t0": 311.31,
+  "t1": 316.36,
+  "img": "w32",
+  "text": "His companion, Rasmus Villumsen, buries him with care, then disappears into the white."
+ },
+ {
+  "t0": 316.36,
+  "t1": 318.3,
+  "img": "n45",
+  "text": "He is never found.",
+  "new": true
+ },
+ {
+  "t0": 318.3,
+  "t1": 321.58,
+  "img": "w33",
+  "text": "The German government wants to bring Wegener home for a state funeral."
+ },
+ {
+  "t0": 321.58,
+  "t1": 326.36,
+  "img": "n46",
+  "text": "His wife Else refuses. She knows how much he loved the Arctic.",
+  "new": true
+ },
+ {
+  "t0": 326.36,
+  "t1": 328.79,
+  "img": "n47",
+  "text": "So he stays there, under the ice.",
+  "new": true
+ },
+ {
+  "t0": 328.79,
+  "t1": 332.56,
+  "img": "n48",
+  "text": "Alfred Wegener died without seeing the world agree with him.",
+  "new": true
+ },
+ {
+  "t0": 332.56,
+  "t1": 337.11,
+  "img": "w34",
+  "text": "For more than twenty years, the idea sits on the shelf, with only a few believers."
+ },
+ {
+  "t0": 337.11,
+  "t1": 340.19,
+  "img": "n49",
+  "text": "Then the oceans change everything.",
+  "new": true
+ },
+ {
+  "t0": 340.19,
+  "t1": 346.14,
+  "img": "w35",
+  "text": "In the nineteen fifties, a young woman named Marie Tharp sits at a drafting table at Columbia University,"
+ },
+ {
+  "t0": 346.14,
+  "t1": 349.23,
+  "img": "n50",
+  "text": "turning measurements of the Atlantic seabed into maps.",
+  "new": true
+ },
+ {
+  "t0": 349.23,
+  "t1": 354.01,
+  "img": "n51",
+  "text": "She notices a deep valley running down the middle of a huge underwater mountain range.",
+  "new": true
+ },
+ {
+  "t0": 354.01,
+  "t1": 358.04,
+  "img": "w36",
+  "text": "If it's what she thinks it is, it means the seafloor is splitting apart."
+ },
+ {
+  "t0": 358.04,
+  "t1": 362.96,
+  "img": "n52",
+  "text": "Her colleague, Bruce Heezen, doesn't believe in drifting continents, and he doesn't believe her.",
+  "new": true
+ },
+ {
+  "t0": 362.96,
+  "t1": 364.77,
+  "img": "n53",
+  "text": "He calls it girl talk.",
+  "new": true
+ },
+ {
+  "t0": 364.77,
+  "t1": 369.45,
+  "img": "w37",
+  "text": "Then he plots the earthquakes of the Atlantic. They fall right inside her valley."
+ },
+ {
+  "t0": 369.45,
+  "t1": 371.44,
+  "img": "n54",
+  "text": "Heezen changes his mind.",
+  "new": true
+ },
+ {
+  "t0": 371.44,
+  "t1": 375.3,
+  "img": "w38",
+  "text": "Even the famous explorer Jacques Cousteau doubts the valley exists,"
+ },
+ {
+  "t0": 375.3,
+  "t1": 378.03,
+  "img": "n55",
+  "text": "so he tows a camera across it. It's there.",
+  "new": true
+ },
+ {
+  "t0": 378.03,
+  "t1": 383.13,
+  "img": "w39",
+  "text": "At the same time, other scientists are measuring the magnetism frozen inside old rocks."
+ },
+ {
+  "t0": 383.13,
+  "t1": 385.35,
+  "img": "n56",
+  "text": "It works like a compass from the past.",
+  "new": true
+ },
+ {
+  "t0": 385.35,
+  "t1": 389.79,
+  "img": "n75",
+  "text": "And it shows that the continents really did move, just as Wegener had said."
+ },
+ {
+  "t0": 389.79,
+  "t1": 394.01,
+  "img": "w40",
+  "text": "In nineteen sixty-two, the geologist Harry Hess puts the pieces together."
+ },
+ {
+  "t0": 394.01,
+  "t1": 398.37,
+  "img": "n57",
+  "text": "New seafloor is born along those underwater mountain chains, and spreads outward,",
+  "new": true
+ },
+ {
+  "t0": 398.37,
+  "t1": 400.11,
+  "img": "n58",
+  "text": "carrying the continents with it.",
+  "new": true
+ },
+ {
+  "t0": 400.11,
+  "t1": 404.68,
+  "img": "w41",
+  "text": "In nineteen sixty-three, two British scientists, Fred Vine and Drummond Matthews,"
+ },
+ {
+  "t0": 404.68,
+  "t1": 408.9,
+  "img": "n59",
+  "text": "read stripes of magnetism in the seabed as a recording of that spreading.",
+  "new": true
+ },
+ {
+  "t0": 408.9,
+  "t1": 411.72,
+  "img": "n60",
+  "text": "Within a few years, the proof piles up.",
+  "new": true
+ },
+ {
+  "t0": 411.72,
+  "t1": 416.76,
+  "img": "n61",
+  "text": "The missing piece had been found. Wegener had the right picture, and the wrong engine.",
+  "new": true
+ },
+ {
+  "t0": 416.76,
+  "t1": 420.25,
+  "img": "n62",
+  "text": "The geologists were right to ask how. They were wrong to decide,",
+  "new": true
+ },
+ {
+  "t0": 420.25,
+  "t1": 423.14,
+  "img": "n76",
+  "text": "before anyone could answer, that it couldn't happen."
+ },
+ {
+  "t0": 423.14,
+  "t1": 425.75,
+  "img": "w42",
+  "text": "Today we call it plate tectonics."
+ },
+ {
+  "t0": 425.75,
+  "t1": 429.42,
+  "img": "w43",
+  "text": "The continents are still moving, at roughly the speed your fingernails grow."
+ },
+ {
+  "t0": 429.42,
+  "t1": 434.07,
+  "img": "n63",
+  "text": "And the name Wegener gave to the lost supercontinent is in every textbook.",
+  "new": true
+ },
+ {
+  "t0": 434.07,
+  "t1": 439.22,
+  "img": "n64",
+  "text": "And that's the lesson I can't shake. A good idea with a missing piece isn't a bad idea.",
+  "new": true
+ },
+ {
+  "t0": 439.22,
+  "t1": 440.95,
+  "img": "n65",
+  "text": "It's an unfinished one.",
+  "new": true
+ },
+ {
+  "t0": 440.95,
+  "t1": 446.36,
+  "img": "w44",
+  "text": "The hardest thing is to keep an open mind when someone is right, but can't yet prove how."
+ },
+ {
+  "t0": 446.36,
+  "t1": 450.37,
+  "img": "n66",
+  "text": "It took more than thirty years after his death for the world to say it.",
+  "new": true
+ },
+ {
+  "t0": 450.37,
+  "t1": 453.04,
+  "img": "n67",
+  "text": "Wegener was right. So tell me.",
+  "new": true
+ },
+ {
+  "t0": 453.04,
+  "t1": 456.7,
+  "img": "n68",
+  "text": "What did you used to believe, that turned out to be wrong?",
+  "new": true
+ }
+]
