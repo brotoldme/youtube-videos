@@ -1,0 +1,303 @@
+1
+00:00:00,000 --> 00:00:02,480
+Vienna, eighteen forty-six.
+
+2
+00:00:02,480 --> 00:00:07,000
+The biggest maternity hospital in the world has two wards, side by side.
+
+3
+00:00:07,000 --> 00:00:08,000
+Same building.
+
+4
+00:00:08,000 --> 00:00:09,280
+Same kind of women.
+
+5
+00:00:09,280 --> 00:00:10,560
+Same poverty.
+
+6
+00:00:10,560 --> 00:00:14,600
+In the first ward, about one mother in ten dies after giving birth.
+
+7
+00:00:14,600 --> 00:00:17,360
+In the second, it's about three times fewer.
+
+8
+00:00:17,360 --> 00:00:19,240
+Nobody can explain why.
+
+9
+00:00:19,240 --> 00:00:23,080
+The young doctor who can't stop thinking about it is Ignaz Semmelweis.
+
+10
+00:00:23,080 --> 00:00:24,180
+He's Hungarian.
+
+11
+00:00:24,220 --> 00:00:26,420
+In Vienna, that makes him an outsider.
+
+12
+00:00:26,420 --> 00:00:32,780
+But he's just been named assistant in the first ward, and every week, he watches women die of the same fever.
+
+13
+00:00:32,780 --> 00:00:34,060
+Here's what he knows.
+
+14
+00:00:34,060 --> 00:00:37,820
+The first ward is run by doctors, and it's where medical students train.
+
+15
+00:00:37,820 --> 00:00:40,030
+The second ward is run by midwives.
+
+16
+00:00:40,030 --> 00:00:43,660
+And the explanation everyone accepts is something called miasma.
+
+17
+00:00:43,660 --> 00:00:44,780
+Bad air.
+
+18
+00:00:44,780 --> 00:00:48,110
+Something invisible and unlucky, floating in the rooms.
+
+19
+00:00:48,110 --> 00:00:50,060
+Semmelweis starts to doubt it.
+
+20
+00:00:50,060 --> 00:00:54,940
+Then, in eighteen forty-seven, his friend and colleague, Jakob Kolletschka, dies.
+
+21
+00:00:54,940 --> 00:00:57,900
+During an autopsy, a student's scalpel cut his hand.
+
+22
+00:00:57,900 --> 00:00:59,230
+He got sick fast.
+
+23
+00:00:59,230 --> 00:01:03,950
+And when Semmelweis reads the autopsy report, he sees something that stops him cold.
+
+24
+00:01:03,950 --> 00:01:07,100
+Kolletschka's body shows the same damage as the mothers.
+
+25
+00:01:07,100 --> 00:01:08,270
+Same disease.
+
+26
+00:01:08,270 --> 00:01:09,210
+Different victim.
+
+27
+00:01:09,210 --> 00:01:10,540
+And one thing in common:
+
+28
+00:01:10,540 --> 00:01:11,820
+the dead bodies.
+
+29
+00:01:11,820 --> 00:01:17,580
+Because in the first ward, the doctors and students often walked straight from the autopsy room to the delivery room.
+
+30
+00:01:17,580 --> 00:01:18,620
+Nobody washed.
+
+31
+00:01:18,620 --> 00:01:20,060
+Nobody knew they should.
+
+32
+00:01:20,060 --> 00:01:24,510
+Semmelweis realizes that something from the dead was traveling on living hands.
+
+33
+00:01:24,510 --> 00:01:25,740
+So he makes a rule.
+
+34
+00:01:25,740 --> 00:01:30,540
+Before touching a patient, everyone scrubs their hands in a solution of chlorinated lime.
+
+35
+00:01:30,540 --> 00:01:33,950
+Scrub, he says, until the smell of the dead is gone.
+
+36
+00:01:33,950 --> 00:01:35,310
+And the numbers fall.
+
+37
+00:01:35,310 --> 00:01:40,020
+In that first ward, deaths drop from around eighteen percent to under two percent.
+
+38
+00:01:40,020 --> 00:01:41,980
+Mothers who would have died, go home.
+
+39
+00:01:41,980 --> 00:01:43,580
+Babies keep their mothers.
+
+40
+00:01:43,580 --> 00:01:45,660
+You'd think the doctors would be thrilled.
+
+41
+00:01:45,660 --> 00:01:46,540
+They weren't.
+
+42
+00:01:46,540 --> 00:01:49,900
+Because his discovery meant something nobody could stand to hear.
+
+43
+00:01:49,900 --> 00:01:52,060
+It meant the doctors had been the carriers.
+
+44
+00:01:52,060 --> 00:01:53,210
+Every one of them.
+
+45
+00:01:53,210 --> 00:01:54,380
+Not out of cruelty.
+
+46
+00:01:54,380 --> 00:01:55,660
+Out of not knowing.
+
+47
+00:01:55,660 --> 00:01:58,620
+But to accept it, they had to say three words:
+
+48
+00:01:58,620 --> 00:02:00,060
+we were wrong.
+
+49
+00:02:00,060 --> 00:02:02,140
+So many of them chose not to.
+
+50
+00:02:02,140 --> 00:02:04,090
+Semmelweis lost his position.
+
+51
+00:02:04,090 --> 00:02:07,610
+In eighteen fifty, he left Vienna and went home to Budapest.
+
+52
+00:02:07,610 --> 00:02:08,780
+He kept pushing.
+
+53
+00:02:08,780 --> 00:02:13,370
+Years later, he wrote a book, then open letters to doctors who still refused to listen.
+
+54
+00:02:13,370 --> 00:02:17,260
+And with every refusal, he became angrier, and harder to listen to.
+
+55
+00:02:17,260 --> 00:02:23,100
+In July of eighteen sixty-five, people close to him took him back to Vienna, and had him committed to an asylum.
+
+56
+00:02:23,100 --> 00:02:25,900
+Accounts say he was beaten by the guards.
+
+57
+00:02:25,900 --> 00:02:29,340
+Two weeks later, on August thirteenth, he was dead.
+
+58
+00:02:29,340 --> 00:02:31,500
+He was forty-seven years old.
+
+59
+00:02:31,500 --> 00:02:34,700
+The cause was blood poisoning, from an infected wound.
+
+60
+00:02:34,700 --> 00:02:38,900
+The same kind of infection he had spent his whole life trying to stop.
+
+61
+00:02:38,900 --> 00:02:43,260
+Historians still argue about the details of his illness, and of his death.
+
+62
+00:02:43,260 --> 00:02:45,500
+And here's the part that hurts the most.
+
+63
+00:02:45,500 --> 00:02:52,020
+Within a few years, Louis Pasteur's germ theory and Joseph Lister's antiseptic surgery proved him right.
+
+64
+00:02:52,020 --> 00:02:54,980
+Today, he's remembered as the savior of mothers.
+
+65
+00:02:54,980 --> 00:02:57,020
+There's even a name for what happened to him.
+
+66
+00:02:57,020 --> 00:02:58,820
+The Semmelweis reflex.
+
+67
+00:02:58,820 --> 00:03:02,540
+It's what we do when new evidence threatens what we already believe:
+
+68
+00:03:02,540 --> 00:03:05,420
+we reject it, before we even look at it.
+
+69
+00:03:05,420 --> 00:03:07,060
+Those doctors weren't villains.
+
+70
+00:03:07,060 --> 00:03:10,060
+They were careful, trained, intelligent people.
+
+71
+00:03:10,060 --> 00:03:13,900
+They just couldn't bear the idea that their own hands had done harm.
+
+72
+00:03:13,900 --> 00:03:16,140
+And that's the lesson I can't shake.
+
+73
+00:03:16,140 --> 00:03:18,700
+Changing your mind is not weakness.
+
+74
+00:03:18,700 --> 00:03:23,370
+Sometimes, it's the only thing standing between you, and a harm you can't see.
+
+75
+00:03:23,370 --> 00:03:24,220
+So tell me.
+
+76
+00:03:24,220 --> 00:03:26,860
+What did you used to believe, that turned out to be wrong?
