@@ -52,7 +52,7 @@ def overlay(W,Hh,cap,chip=None,big=False,mode='long',title=None,flag=False):
             maxw=1500;sz=fit(d,cap,maxw,110 if big else 84);f=font(sz);tw=d.textlength(cap,font=f)
             y1=Hh-70;bh=sz+56;y0=y1-bh
             if STYLE=='Y':
-                x0=60;rrect(d,(x0,y0,x0+tw+110,y1),20,DARK+(215,));d.rounded_rectangle((x0,y0,x0+tw+110,y1),20,outline=YEL+(255,),width=3);d.text((x0+55,y0+22),cap,font=f,fill=YEL if big else WHITE)
+                x0=60;rrect(d,(x0,y0,x0+tw+110,y1),20,DARK+(215,));d.rounded_rectangle((x0,y0,x0+tw+110,y1),20,outline=YEL+(255,),width=3);bb=d.textbbox((0,0),cap,font=f);d.text((x0+(tw+110)/2-(bb[0]+bb[2])/2,(y0+y1)/2-(bb[1]+bb[3])/2),cap,font=f,fill=YEL if big else WHITE)
             elif STYLE=='A':
                 x0=60;rrect(d,(x0,y0,x0+tw+110,y1),20,DARK+(228,));rrect(d,(x0,y0,x0+16,y1),8,RED+(255,));d.text((x0+50,y0+22),cap,font=f,fill=YEL if big else WHITE)
             elif STYLE=='B':
