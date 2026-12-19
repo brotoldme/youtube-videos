@@ -7,8 +7,8 @@ def make(photo,W,H,out,fs,y,crop=0.5,top_dark=True):
     im=Image.open(photo).convert('RGB')
     r=max(W/im.width,H/im.height);im=im.resize((int(im.width*r)+1,int(im.height*r)+1),Image.LANCZOS)
     x0=int((im.width-W)*crop);y0=(im.height-H)//2;im=im.crop((x0,y0,x0+W,y0+H)).convert('RGBA')
-    ov=Image.new('RGBA',(W,H),(0,0,0,0));od=ImageDraw.Draw(ov);bh=int(fs*3.4)
-    for i in range(bh): od.line((0,y-30+i,W,y-30+i),fill=(0,0,0,int(120*(1-i/bh))))
+    ov=Image.new('RGBA',(W,H),(0,0,0,0));od=ImageDraw.Draw(ov);bh=y+int(fs*2.6)
+    for i in range(bh): od.line((0,i,W,i),fill=(0,0,0,int(130*(1-i/bh))))
     im=Image.alpha_composite(im,ov);d=ImageDraw.Draw(im);f=ImageFont.truetype(FONT,fs)
     lines=['MAJESTIC MIRAGE','COSTA MUJERES'];lh=int(fs*1.12);sw=max(5,fs//11)
     for i,l in enumerate(lines):
