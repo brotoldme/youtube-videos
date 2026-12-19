@@ -73,7 +73,7 @@ def overlay(W,Hh,cap,chip=None,big=False,mode='long',title=None,flag=False):
                 if max(d.textlength(l,font=f) for l in lines)<=maxw or sz<=44: break
                 sz-=2
             lh=sz+14;bw=max(d.textlength(l,font=f) for l in lines)+100;bh=lh*len(lines)+50
-            x0=(W-bw)/2;y1=Hh-300;y0=y1-bh
+            x0=(W-bw)/2;y0=(470 if title else 170);y1=y0+bh
             if STYLE=='Y':
                 rrect(d,(x0,y0,x0+bw,y1),24,DARK+(215,));d.rounded_rectangle((x0,y0,x0+bw,y1),24,outline=YEL+(255,),width=3)
                 for i,l in enumerate(lines):
