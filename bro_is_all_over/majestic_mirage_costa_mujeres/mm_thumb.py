@@ -1,25 +1,22 @@
-from PIL import Image,ImageDraw,ImageFont,ImageFilter
-import sys
+from PIL import Image,ImageDraw,ImageFont
 A='/home/claude/work/mm/'
-FONT='/usr/share/fonts/truetype/google-fonts/ofl/archivoblack/ArchivoBlack-Regular.ttf';COL=(255,240,0)  # lime fluo
-NAME='MAJESTIC MIRAGE COSTA MUJERES'
+FONT=A+'assets/Anton.ttf'
 def flag(h):
     f=Image.open(A+'assets/flag_mx.png').convert('RGBA');w=int(h*f.width/f.height);return f.resize((w,h),Image.LANCZOS)
-def make(photo,W,H,out,fs,y,crop=None):
+def make(photo,W,H,out,fs,y,crop=0.5,top_dark=True):
     im=Image.open(photo).convert('RGB')
     r=max(W/im.width,H/im.height);im=im.resize((int(im.width*r)+1,int(im.height*r)+1),Image.LANCZOS)
-    cx=crop if crop is not None else 0.5
-    x0=int((im.width-W)*cx);y0=(im.height-H)//2;im=im.crop((x0,y0,x0+W,y0+H))
-    # soft dark band behind text
-    band=Image.new('RGBA',(W,H),(0,0,0,0));bd=ImageDraw.Draw(band)
-    for i in range(int(fs*2.4)):
-        a=int(150*(1-abs(i-fs*1.2)/(fs*1.2))) if abs(i-fs*1.2)<fs*1.2 else 0
-        bd.line((0,y-int(fs*0.6)+i,W,y-int(fs*0.6)+i),fill=(0,0,0,max(a,0)))
-    im=Image.alpha_composite(im.convert('RGBA'),band)
-    d=ImageDraw.Draw(im);f=ImageFont.truetype(FONT,fs);tw=d.textlength(NAME,font=f)
-    fl=flag(int(fs*0.85));gap=int(fs*0.35);tot=tw+gap+fl.width;x=(W-tot)/2
-    d.text((x,y),NAME,font=f,fill=COL,stroke_width=max(3,fs//16),stroke_fill=(0,0,0))
-    asc,desc=f.getmetrics();im.alpha_composite(fl,(int(x+tw+gap),y+int(asc*0.25)))
+    x0=int((im.width-W)*crop);y0=(im.height-H)//2;im=im.crop((x0,y0,x0+W,y0+H)).convert('RGBA')
+    ov=Image.new('RGBA',(W,H),(0,0,0,0));od=ImageDraw.Draw(ov);bh=int(fs*3.4)
+    for i in range(bh): od.line((0,y-30+i,W,y-30+i),fill=(0,0,0,int(120*(1-i/bh))))
+    im=Image.alpha_composite(im,ov);d=ImageDraw.Draw(im);f=ImageFont.truetype(FONT,fs)
+    lines=['MAJESTIC MIRAGE','COSTA MUJERES'];lh=int(fs*1.12);sw=max(5,fs//11)
+    for i,l in enumerate(lines):
+        tw=d.textlength(l,font=f);x=(W-tw)/2
+        d.text((x+4,y+i*lh+6),l,font=f,fill=(0,0,0,160),stroke_width=sw,stroke_fill=(0,0,0,160))
+        d.text((x,y+i*lh),l,font=f,fill=(255,255,255) if i==0 else (255,138,0),stroke_width=sw,stroke_fill=(0,0,0))
+    fl=flag(int(fs*0.9));tw=d.textlength(lines[1],font=f)
+    im.alpha_composite(fl,(int((W+tw)/2+fs*0.3),y+lh+int(fs*0.2)))
     im.convert('RGB').save(out,quality=93)
-make(A+'all/p085.jpg',1280,720,A+'thumb_long.jpg',50,610)
-make(A+'all/p003.jpg',1080,1920,A+'thumb_short.jpg',44,130,crop=0.5)
+make(A+'all/p003.jpg',1280,720,A+'thumb_long.jpg',130,30)
+make(A+'all/p000.jpg',1080,1920,A+'thumb_short.jpg',118,110,crop=0.42)
