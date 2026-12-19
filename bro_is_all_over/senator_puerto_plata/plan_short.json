@@ -1,0 +1,113 @@
+[
+ {
+  "k": "s00",
+  "part": "short",
+  "idx": 0,
+  "start": 0.0,
+  "dur": 3.733,
+  "photos": [
+   16
+  ],
+  "caption": "STEP FROM YOUR TERRACE INTO A POOL"
+ },
+ {
+  "k": "s01",
+  "part": "short",
+  "idx": 1,
+  "start": 3.733,
+  "dur": 5.867,
+  "photos": [
+   1,
+   2
+  ],
+  "caption": "PUERTO PLATA \u00b7 DOMINICAN REPUBLIC"
+ },
+ {
+  "k": "s02",
+  "part": "short",
+  "idx": 2,
+  "start": 9.6,
+  "dur": 1.567,
+  "photos": [
+   32
+  ],
+  "caption": "THE BEACH"
+ },
+ {
+  "k": "s03",
+  "part": "short",
+  "idx": 3,
+  "start": 11.167,
+  "dur": 3.933,
+  "photos": [
+   61
+  ],
+  "caption": "A KILOMETER OF GOLDEN SAND"
+ },
+ {
+  "k": "s04",
+  "part": "short",
+  "idx": 4,
+  "start": 15.1,
+  "dur": 0.833,
+  "photos": [
+   4
+  ],
+  "caption": "HUNGRY?"
+ },
+ {
+  "k": "s05",
+  "part": "short",
+  "idx": 5,
+  "start": 15.933,
+  "dur": 3.433,
+  "photos": [
+   42
+  ],
+  "caption": "STEAKHOUSE \u00b7 ITALIAN \u00b7 TEPPANYAKI & SUSHI"
+ },
+ {
+  "k": "s06",
+  "part": "short",
+  "idx": 6,
+  "start": 19.367,
+  "dur": 2.867,
+  "photos": [
+   35
+  ],
+  "caption": "A 1,000 M\u00b2 SPA"
+ },
+ {
+  "k": "s07",
+  "part": "short",
+  "idx": 7,
+  "start": 22.233,
+  "dur": 3.867,
+  "photos": [
+   0
+  ],
+  "caption": "FULL ACCESS TO PLAYA BACHATA NEXT DOOR"
+ },
+ {
+  "k": "s08",
+  "part": "short",
+  "idx": 8,
+  "start": 26.1,
+  "dur": 2.033,
+  "photos": [
+   45
+  ],
+  "caption": "GUESTS GIVE IT 8 / 10"
+ },
+ {
+  "k": "s09",
+  "part": "short",
+  "idx": 9,
+  "start": 28.133,
+  "dur": 3.933,
+  "photos": [
+   60
+  ],
+  "caption": "FULL TOUR ON MY CHANNEL"
+ }
+]

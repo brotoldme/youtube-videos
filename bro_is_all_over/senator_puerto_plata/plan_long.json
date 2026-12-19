@@ -1,0 +1,462 @@
+[
+ {
+  "k": "l00",
+  "part": "p1",
+  "idx": 0,
+  "start": 0.0,
+  "dur": 2.633,
+  "photos": [
+   0
+  ],
+  "caption": "STAY AT ONE \u00b7 USE TWO"
+ },
+ {
+  "k": "l01",
+  "part": "p1",
+  "idx": 1,
+  "start": 2.633,
+  "dur": 6.967,
+  "photos": [
+   1,
+   40
+  ],
+  "caption": "PUERTO PLATA \u00b7 DOMINICAN REPUBLIC"
+ },
+ {
+  "k": "l02",
+  "part": "p1",
+  "idx": 2,
+  "start": 9.6,
+  "dur": 8.1,
+  "photos": [
+   46,
+   60
+  ],
+  "caption": "FULL ACCESS TO PLAYA BACHATA NEXT DOOR"
+ },
+ {
+  "k": "l03",
+  "part": "p1",
+  "idx": 3,
+  "start": 17.7,
+  "dur": 4.433,
+  "photos": [
+   34,
+   49
+  ],
+  "caption": "POOLS \u00b7 BEACH \u00b7 FOOD \u00b7 SUITES \u00b7 SPA"
+ },
+ {
+  "k": "l04",
+  "part": "p1",
+  "idx": 4,
+  "start": 22.133,
+  "dur": 3.5,
+  "photos": [
+   41
+  ],
+  "caption": "STAY TO THE END \u00b7 WHAT GUESTS SAY"
+ },
+ {
+  "k": "l05",
+  "part": "p2",
+  "idx": 5,
+  "start": 25.633,
+  "dur": 1.567,
+  "photos": [
+   45
+  ],
+  "caption": "START WITH THE WATER"
+ },
+ {
+  "k": "l06",
+  "part": "p2",
+  "idx": 6,
+  "start": 27.2,
+  "dur": 5.133,
+  "photos": [
+   67,
+   68
+  ],
+  "caption": "2 OUTDOOR POOLS \u00b7 SWIM-UP BAR \u00b7 HOT TUBS"
+ },
+ {
+  "k": "l07",
+  "part": "p2",
+  "idx": 7,
+  "start": 32.333,
+  "dur": 5.733,
+  "photos": [
+   16,
+   69
+  ],
+  "caption": "SWIM-UP SUITES \u00b7 STEP FROM YOUR TERRACE INTO THE POOL"
+ },
+ {
+  "k": "l08",
+  "part": "p3",
+  "idx": 8,
+  "start": 38.067,
+  "dur": 2.4,
+  "photos": [
+   62
+  ],
+  "caption": "THE SAND BEGINS"
+ },
+ {
+  "k": "l09",
+  "part": "p3",
+  "idx": 9,
+  "start": 40.467,
+  "dur": 6.433,
+  "photos": [
+   32
+  ],
+  "caption": "A KILOMETER OF GOLDEN SAND"
+ },
+ {
+  "k": "l10",
+  "part": "p3",
+  "idx": 10,
+  "start": 46.9,
+  "dur": 6.267,
+  "photos": [
+   61
+  ],
+  "caption": "KAYAKING \u00b7 WINDSURFING \u00b7 SNORKELING \u00b7 VOLLEYBALL"
+ },
+ {
+  "k": "l11",
+  "part": "p4",
+  "idx": 11,
+  "start": 53.167,
+  "dur": 2.6,
+  "photos": [
+   4
+  ],
+  "caption": "ALL THAT SEA AIR BUILDS AN APPETITE"
+ },
+ {
+  "k": "l12",
+  "part": "p4",
+  "idx": 12,
+  "start": 55.767,
+  "dur": 4.767,
+  "photos": [
+   52,
+   51
+  ],
+  "caption": "LARIMAR BUFFET \u00b7 BREAKFAST 7 TO 10 AM"
+ },
+ {
+  "k": "l13",
+  "part": "p4",
+  "idx": 13,
+  "start": 60.533,
+  "dur": 6.5,
+  "photos": [
+   66,
+   64,
+   42
+  ],
+  "caption": "EMBERS \u00b7 LA GRAPPA \u00b7 ZAO"
+ },
+ {
+  "k": "l14",
+  "part": "p4",
+  "idx": 14,
+  "start": 67.033,
+  "dur": 4.067,
+  "photos": [
+   63
+  ],
+  "caption": "SPECIALTY RESTAURANTS: BOOK EARLY"
+ },
+ {
+  "k": "l15",
+  "part": "p4",
+  "idx": 15,
+  "start": 71.1,
+  "dur": 4.133,
+  "photos": [
+   65,
+   48
+  ],
+  "caption": "PIZZA \u00b7 GELATO \u00b7 COFFEE"
+ },
+ {
+  "k": "l16",
+  "part": "p4",
+  "idx": 16,
+  "start": 75.233,
+  "dur": 5.467,
+  "photos": [
+   53,
+   72
+  ],
+  "caption": "RESTAURANTS & BARS AT PLAYA BACHATA, TOO"
+ },
+ {
+  "k": "l17",
+  "part": "p5",
+  "idx": 17,
+  "start": 80.7,
+  "dur": 3.133,
+  "photos": [
+   47
+  ],
+  "caption": "WHEN THE SKY TURNS PINK"
+ },
+ {
+  "k": "l18",
+  "part": "p5",
+  "idx": 18,
+  "start": 83.833,
+  "dur": 4.9,
+  "photos": [
+   29,
+   26
+  ],
+  "caption": "LEGENDS SPORTS BAR \u00b7 POOL BAR \u00b7 BEACH CLUB"
+ },
+ {
+  "k": "l19",
+  "part": "p5",
+  "idx": 19,
+  "start": 88.733,
+  "dur": 5.233,
+  "photos": [
+   30,
+   33
+  ],
+  "caption": "SHOWS & PARTIES EVERY EVENING"
+ },
+ {
+  "k": "l20",
+  "part": "p6",
+  "idx": 20,
+  "start": 93.967,
+  "dur": 2.433,
+  "photos": [
+   11
+  ],
+  "caption": "WHERE YOU'LL SLEEP"
+ },
+ {
+  "k": "l21",
+  "part": "p6",
+  "idx": 21,
+  "start": 96.4,
+  "dur": 7.533,
+  "photos": [
+   12,
+   14,
+   18
+  ],
+  "caption": "567 SUITES \u00b7 AC \u00b7 SAFE \u00b7 FREE MINIBAR \u00b7 49\" TV"
+ },
+ {
+  "k": "l22",
+  "part": "p6",
+  "idx": 22,
+  "start": 103.933,
+  "dur": 4.533,
+  "photos": [
+   19,
+   20
+  ],
+  "caption": "JUNIOR \u00b7 OCEAN VIEW \u00b7 SWIM-UP SUITES"
+ },
+ {
+  "k": "l23",
+  "part": "p6",
+  "idx": 23,
+  "start": 108.467,
+  "dur": 2.5,
+  "photos": [
+   15
+  ],
+  "caption": "FREE WI-FI"
+ },
+ {
+  "k": "l24",
+  "part": "p7",
+  "idx": 24,
+  "start": 110.967,
+  "dur": 2.933,
+  "photos": [
+   35
+  ],
+  "caption": "TIME TO UNWIND"
+ },
+ {
+  "k": "l25",
+  "part": "p7",
+  "idx": 25,
+  "start": 113.9,
+  "dur": 6.833,
+  "photos": [
+   38,
+   39,
+   22
+  ],
+  "caption": "1,000 M\u00b2 \u00b7 HYDROTHERAPY \u00b7 TURKISH BATH \u00b7 SAUNA"
+ },
+ {
+  "k": "l26",
+  "part": "p7",
+  "idx": 26,
+  "start": 120.733,
+  "dur": 4.867,
+  "photos": [
+   36,
+   27
+  ],
+  "caption": "OCEAN-FRONT GYM \u00b7 YOGA \u00b7 TENNIS"
+ },
+ {
+  "k": "l27",
+  "part": "p8",
+  "idx": 27,
+  "start": 125.6,
+  "dur": 1.767,
+  "photos": [
+   2
+  ],
+  "caption": "HERE'S WHERE IT SITS"
+ },
+ {
+  "k": "l28",
+  "part": "p8",
+  "idx": 28,
+  "start": 127.367,
+  "dur": 4.733,
+  "photos": [
+   23
+  ],
+  "caption": "MAIM\u00d3N BAY \u00b7 5 MIN WALK FROM AMBER COVE"
+ },
+ {
+  "k": "l29",
+  "part": "p8",
+  "idx": 29,
+  "start": 132.1,
+  "dur": 7.167,
+  "photos": [
+   3,
+   21
+  ],
+  "caption": "COFRESI BEACH 6 MIN \u00b7 OCEAN WORLD 7 MIN \u00b7 AIRPORT ABOUT 48 MIN"
+ },
+ {
+  "k": "l30",
+  "part": "p8",
+  "idx": 30,
+  "start": 139.267,
+  "dur": 5.6,
+  "photos": [
+   24
+  ],
+  "caption": "TROPICAL AVENUE \u00b7 SHOPS \u00b7 LIVE MUSIC"
+ },
+ {
+  "k": "l31",
+  "part": "p9",
+  "idx": 31,
+  "start": 144.867,
+  "dur": 1.7,
+  "photos": [
+   57
+  ],
+  "caption": "WHAT DO GUESTS MAKE OF IT?"
+ },
+ {
+  "k": "l32",
+  "part": "p9",
+  "idx": 32,
+  "start": 146.567,
+  "dur": 4.467,
+  "photos": [
+   58
+  ],
+  "caption": "8.0 / 10 \u00b7 MORE THAN 2,200 GUEST RATINGS"
+ },
+ {
+  "k": "l33",
+  "part": "p9",
+  "idx": 33,
+  "start": 151.033,
+  "dur": 7.667,
+  "photos": [
+   6,
+   7
+  ],
+  "caption": "THE BEACH \u00b7 HELPFUL STAFF \u00b7 CLEAN ROOMS"
+ },
+ {
+  "k": "l34",
+  "part": "p10",
+  "idx": 34,
+  "start": 158.7,
+  "dur": 3.367,
+  "photos": [
+   55
+  ],
+  "caption": "A FEW TIPS"
+ },
+ {
+  "k": "l35",
+  "part": "p10",
+  "idx": 35,
+  "start": 162.067,
+  "dur": 4.433,
+  "photos": [
+   73
+  ],
+  "caption": "ASK FOR A RENOVATED ROOM AT CHECK-IN"
+ },
+ {
+  "k": "l36",
+  "part": "p10",
+  "idx": 36,
+  "start": 166.5,
+  "dur": 4.8,
+  "photos": [
+   59
+  ],
+  "caption": "TEST YOUR AIR CONDITIONING ON ARRIVAL"
+ },
+ {
+  "k": "l37",
+  "part": "p10",
+  "idx": 37,
+  "start": 171.3,
+  "dur": 5.367,
+  "photos": [
+   37
+  ],
+  "caption": "SPA \u00b7 DIVING \u00b7 CIGAR & RUM BAR ARE EXTRAS"
+ },
+ {
+  "k": "l38",
+  "part": "p11",
+  "idx": 38,
+  "start": 176.667,
+  "dur": 6.0,
+  "photos": [
+   44
+  ],
+  "caption": "A LONG BEACH \u00b7 A SPA \u00b7 TWO RESORTS OF DINING"
+ },
+ {
+  "k": "l39",
+  "part": "p11",
+  "idx": 39,
+  "start": 182.667,
+  "dur": 2.9,
+  "photos": [
+   56
+  ],
+  "caption": "LINK IN THE DESCRIPTION"
+ }
+]
