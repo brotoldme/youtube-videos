@@ -3,7 +3,7 @@ A='/home/claude/work/mm/'
 FONT=A+'assets/Anton.ttf'
 def flag(h):
     f=Image.open(A+'assets/flag_mx.png').convert('RGBA');w=int(h*f.width/f.height);return f.resize((w,h),Image.LANCZOS)
-def make(photo,W,H,out,fs,y,crop=0.5,top_dark=True):
+def make(photo,W,H,out,fs,y,crop=0.5,fk=0.9):
     im=Image.open(photo).convert('RGB')
     r=max(W/im.width,H/im.height);im=im.resize((int(im.width*r)+1,int(im.height*r)+1),Image.LANCZOS)
     x0=int((im.width-W)*crop);y0=(im.height-H)//2;im=im.crop((x0,y0,x0+W,y0+H)).convert('RGBA')
@@ -15,8 +15,8 @@ def make(photo,W,H,out,fs,y,crop=0.5,top_dark=True):
         tw=d.textlength(l,font=f);x=(W-tw)/2
         d.text((x+4,y+i*lh+6),l,font=f,fill=(0,0,0,160),stroke_width=sw,stroke_fill=(0,0,0,160))
         d.text((x,y+i*lh),l,font=f,fill=(255,255,255) if i==0 else (255,138,0),stroke_width=sw,stroke_fill=(0,0,0))
-    fl=flag(int(fs*0.9));tw=d.textlength(lines[1],font=f)
+    fl=flag(int(fs*fk));tw=d.textlength(lines[1],font=f)
     im.alpha_composite(fl,(int((W+tw)/2+fs*0.3),y+lh+int(fs*0.2)))
     im.convert('RGB').save(out,quality=93)
-make(A+'all/p003.jpg',1280,720,A+'thumb_long.jpg',130,30)
+make(A+'all/p003.jpg',1280,720,A+'thumb_long.jpg',92,28,fk=0.65)
 make(A+'all/p000.jpg',1080,1920,A+'thumb_short.jpg',118,110,crop=0.42)
