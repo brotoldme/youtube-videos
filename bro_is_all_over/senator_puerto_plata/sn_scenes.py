@@ -57,7 +57,7 @@ for i,sp in enumerate(spec):
     L.append((LONG[i][0],LONG[i][2],sp[0],sp[1],sp[2],sp[3],ex))
 S=[
 ('STEP FROM YOUR TERRACE INTO A POOL',[16],'pool',dict(big=True,title=TTS,flag=True,per=4)),
-('PUERTO PLATA · DOMINICAN REPUBLIC',[1,2],'aer',dict(per=3.0)),
+('PUERTO PLATA · DOMINICAN REPUBLIC',[23],'aer',dict(per=6.0)),
 ('THE BEACH',[32],'beach',dict(per=4)),
 ('A KILOMETER OF GOLDEN SAND',[61],'beach',dict(per=4)),
 ('HUNGRY?',[4],'food',dict(per=4)),
@@ -68,6 +68,6 @@ S=[
 ('FULL TOUR ON MY CHANNEL',[60],'aer',dict(per=9)),
 ]
 assert len(S)==len(SHORT),(len(S),len(SHORT))
-FX={'p016.jpg':0.5,'p001.jpg':0.35,'p002.jpg':0.4,'p032.jpg':0.4,'p061.jpg':0.4,'p004.jpg':0.5,'p042.jpg':0.5,'p035.jpg':0.5,'p000.jpg':0.3,'p045.jpg':0.5,'p060.jpg':0.5}
+FX={'p023.jpg':0.5,'p016.jpg':0.5,'p001.jpg':0.35,'p002.jpg':0.4,'p032.jpg':0.4,'p061.jpg':0.4,'p004.jpg':0.5,'p042.jpg':0.5,'p035.jpg':0.5,'p000.jpg':0.3,'p045.jpg':0.5,'p060.jpg':0.5}
 if __name__=='__main__':
     allp=[p for s in spec for p in s[2]];print(len(allp),len(set(allp)),[p for p in set(allp) if allp.count(p)>1])
