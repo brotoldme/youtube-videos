@@ -19,7 +19,7 @@ def make(photo,W,H,out,fs,y,crop=0.5,fk=0.9):
     im.alpha_composite(fl,(int((W+tw)/2+fs*0.3),y+lh+int(fs*0.2)))
     im.convert('RGB').save(out,quality=93)
 make(A+'all/p003.jpg',1280,720,A+'thumb_long.jpg',92,28,fk=0.65)
-make(A+'all/p049.jpg',1080,1920,A+'thumb_short.jpg',118,110,crop=0.3)
+make(A+'all/p096.jpg',1080,1920,A+'thumb_short.jpg',118,110,crop=0.55)
 
 def make1(photo,W,H,out,fs,y,crop=0.5):
     im=Image.open(photo).convert('RGB')
