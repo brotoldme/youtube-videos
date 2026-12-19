@@ -38,4 +38,4 @@ def make1(photo,W,H,out,fs,y,crop=0.5):
     d.text((x+pre,y),rest,font=f,fill=(255,138,0),stroke_width=sw,stroke_fill=(0,0,0))
     im.alpha_composite(fl,(int(x+tw+gap),y+bb[1]))
     im.convert('RGB').save(out,quality=93)
-make1(A+'all/p003.jpg',1280,720,A+'thumb_long.jpg',78,45)
+make1(A+'all/p096.jpg',1280,720,A+'thumb_long.jpg',78,45)
