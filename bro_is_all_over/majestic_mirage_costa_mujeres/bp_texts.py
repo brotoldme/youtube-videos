@@ -1,7 +1,7 @@
 import re,sys
 sys.path.insert(0,'/home/claude/work/mm')
 import mm_voice as V
-REV=[("Moo-heh-res","Mujeres"),("La Ree-nah-shee-ta","La Rinascita"),("Don How-meh","Don Jaume")]
+REV=[("twenty twenty-five","2025"),("Moo-heh-res","Mujeres"),("La Ree-nah-shee-ta","La Rinascita"),("Don How-meh","Don Jaume")]
 def disp(s):
     for a,b in REV: s=s.replace(a,b)
     return s

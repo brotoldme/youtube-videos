@@ -51,7 +51,9 @@ def overlay(W,Hh,cap,chip=None,big=False,mode='long',title=None,flag=False):
         if mode=='long':
             maxw=1500;sz=fit(d,cap,maxw,110 if big else 84);f=font(sz);tw=d.textlength(cap,font=f)
             y1=Hh-70;bh=sz+56;y0=y1-bh
-            if STYLE=='A':
+            if STYLE=='Y':
+                x0=60;rrect(d,(x0,y0,x0+tw+110,y1),20,DARK+(215,));d.rounded_rectangle((x0,y0,x0+tw+110,y1),20,outline=YEL+(255,),width=3);d.text((x0+55,y0+22),cap,font=f,fill=YEL if big else WHITE)
+            elif STYLE=='A':
                 x0=60;rrect(d,(x0,y0,x0+tw+110,y1),20,DARK+(228,));rrect(d,(x0,y0,x0+16,y1),8,RED+(255,));d.text((x0+50,y0+22),cap,font=f,fill=YEL if big else WHITE)
             elif STYLE=='B':
                 d.rectangle((0,y0-10,W,Hh-40),fill=DARK+(215,));d.rectangle((0,y0-10,W,y0-2),fill=RED+(255,));d.text((60,y0+16),cap,font=f,fill=YEL if big else WHITE)
@@ -72,8 +74,12 @@ def overlay(W,Hh,cap,chip=None,big=False,mode='long',title=None,flag=False):
                 sz-=2
             lh=sz+14;bw=max(d.textlength(l,font=f) for l in lines)+100;bh=lh*len(lines)+50
             x0=(W-bw)/2;y1=Hh-300;y0=y1-bh
-            rrect(d,(x0,y0,x0+bw,y1),24,DARK+(228,));rrect(d,(x0,y0,x0+14,y1),7,RED+(255,))
-            for i,l in enumerate(lines): d.text((x0+52,y0+22+i*lh),l,font=f,fill=YEL if big else WHITE)
+            if STYLE=='C':
+                rrect(d,(x0,y0,x0+bw,y1),50,RED+(240,))
+                for i,l in enumerate(lines): d.text((x0+(bw-d.textlength(l,font=f))/2,y0+22+i*lh),l,font=f,fill=WHITE)
+            else:
+                rrect(d,(x0,y0,x0+bw,y1),24,DARK+(228,));rrect(d,(x0,y0,x0+14,y1),7,RED+(255,))
+                for i,l in enumerate(lines): d.text((x0+52,y0+22+i*lh),l,font=f,fill=YEL if big else WHITE)
     return im
 
 def add_tag(im,pn,mode,flag):
@@ -180,13 +186,13 @@ def finish(plan,jobs,alist,tag,name,workers):
 if __name__=='__main__':
     which=sys.argv[1]
     if which=='short':
-        STYLE='A';STRICT=True
+        STYLE='C';STRICT=True
         plan,jobs,al,t=build('s','short',1080,1920,0,2.3)
         json.dump(plan,open(A+'plan_short.json','w'),indent=1);print('short',round(t,1),flush=True)
         if len(sys.argv)>2 and sys.argv[2]=='plan': sys.exit()
         finish(plan,jobs,al,'s','mm_short.mp4',2)
     else:
-        random.seed(os.environ.get('SEED','1218'));STYLE=random.choice('ABC');print('caption style',STYLE)
+        random.seed(os.environ.get('SEED','1218'));STYLE='Y';print('caption style',STYLE)
         plan,jobs,al,t=build('l','long',1920,1080,0.3,1.3)
         allp=[p for x in plan for p in x['photos']];assert len(allp)==len(set(allp)),'doublon'
         json.dump(plan,open(A+'plan_long.json','w'),indent=1);print('long',round(t,1),len(allp),flush=True)
