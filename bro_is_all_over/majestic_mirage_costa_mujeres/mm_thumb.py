@@ -1,7 +1,7 @@
 from PIL import Image,ImageDraw,ImageFont,ImageFilter
 import sys
 A='/home/claude/work/mm/'
-FONT=A+'assets/Anton.ttf';COL=(190,255,0)  # lime fluo
+FONT='/usr/share/fonts/truetype/google-fonts/ofl/archivoblack/ArchivoBlack-Regular.ttf';COL=(255,240,0)  # lime fluo
 NAME='MAJESTIC MIRAGE COSTA MUJERES'
 def flag(h):
     f=Image.open(A+'assets/flag_mx.png').convert('RGBA');w=int(h*f.width/f.height);return f.resize((w,h),Image.LANCZOS)
@@ -21,5 +21,5 @@ def make(photo,W,H,out,fs,y,crop=None):
     d.text((x,y),NAME,font=f,fill=COL,stroke_width=max(3,fs//16),stroke_fill=(0,0,0))
     asc,desc=f.getmetrics();im.alpha_composite(fl,(int(x+tw+gap),y+int(asc*0.25)))
     im.convert('RGB').save(out,quality=93)
-make(A+'all/p000.jpg',1280,720,A+'thumb_long.jpg',68,600)
-make(A+'all/p003.jpg',1080,1920,A+'thumb_short.jpg',74,1500,crop=0.5)
+make(A+'all/p085.jpg',1280,720,A+'thumb_long.jpg',50,610)
+make(A+'all/p003.jpg',1080,1920,A+'thumb_short.jpg',44,130,crop=0.5)
