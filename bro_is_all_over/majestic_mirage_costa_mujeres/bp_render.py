@@ -32,7 +32,7 @@ def flag_img(w):
     pad=6;bg=Image.new('RGBA',(w+2*pad,im.height+2*pad),(255,255,255,255));bg.paste(im,(pad,pad),im)
     sh=Image.new('RGBA',(bg.width+30,bg.height+30),(0,0,0,0));sh.paste((0,0,0,140),(15,18,15+bg.width,18+bg.height));sh=sh.filter(ImageFilter.GaussianBlur(7))
     sh.alpha_composite(bg,(10,8));return sh.rotate(3,expand=True,resample=Image.BICUBIC)
-STYLE=None;STRICT=False;SEGS=[]
+XF={'p056.jpg':0.75,'p003.jpg':0.55,'p043.jpg':0.8,'p058.jpg':0.4,'p016.jpg':0.4,'p085.jpg':0.7,'p048.jpg':0.55,'p118.jpg':0.55,'p098.jpg':0.5,'p008.jpg':0.5,'p017.jpg':0.35,'p015.jpg':0.55,'p096.jpg':0.6};STYLE=None;STRICT=False;SEGS=[]
 def overlay(W,Hh,cap,chip=None,big=False,mode='long',title=None,flag=False):
     im=Image.new('RGBA',(W,Hh),(0,0,0,0));d=ImageDraw.Draw(im);s=W/1920 if mode=='long' else W/1080
     if chip:
@@ -74,7 +74,11 @@ def overlay(W,Hh,cap,chip=None,big=False,mode='long',title=None,flag=False):
                 sz-=2
             lh=sz+14;bw=max(d.textlength(l,font=f) for l in lines)+100;bh=lh*len(lines)+50
             x0=(W-bw)/2;y1=Hh-300;y0=y1-bh
-            if STYLE=='C':
+            if STYLE=='Y':
+                rrect(d,(x0,y0,x0+bw,y1),24,DARK+(215,));d.rounded_rectangle((x0,y0,x0+bw,y1),24,outline=YEL+(255,),width=3)
+                for i,l in enumerate(lines):
+                    bb=d.textbbox((0,0),l,font=f);d.text((x0+bw/2-(bb[0]+bb[2])/2,y0+(bh-lh*len(lines))/2+i*lh+lh/2-(bb[1]+bb[3])/2),l,font=f,fill=YEL if big else WHITE)
+            elif STYLE=='C':
                 rrect(d,(x0,y0,x0+bw,y1),50,RED+(240,))
                 for i,l in enumerate(lines): d.text((x0+(bw-d.textlength(l,font=f))/2,y0+22+i*lh),l,font=f,fill=WHITE)
             else:
@@ -95,7 +99,7 @@ def seg_cmd(photos,T,ovpng,out,W,Hh,mode,nofade=False,flip=False):
     for i,p in enumerate(photos):
         ins+=['-i',p];fr=max(2,int(per*30)+3)
         if mode=='long': pre="scale=4800:2700:force_original_aspect_ratio=increase,crop=4800:2700"
-        else: pre="scale=-2:5760,crop=3240:5760:x=(iw-3240)/2:y=0"
+        else: pre="scale=-2:5760,crop=3240:5760:x=(iw-3240)*%s:y=0"%XF.get(os.path.basename(p),0.5)
         z="min(1+0.0006*on,1.08)" if (i%2==0)!=flip else "max(1.08-0.0006*on,1)"  # <=8%
         fc.append(f"[{i}:v]{pre},zoompan=z='{z}':x='iw/2-(iw/zoom/2)':y='ih/2-(ih/zoom/2)':d={fr}:s={W}x{Hh}:fps=30,setsar=1[v{i}]")
     cat=''.join(f'[v{i}]' for i in range(n))+f'concat=n={n}:v=1:a=0[vv]'
@@ -186,7 +190,7 @@ def finish(plan,jobs,alist,tag,name,workers):
 if __name__=='__main__':
     which=sys.argv[1]
     if which=='short':
-        STYLE='C';STRICT=True
+        STYLE='Y';STRICT=True
         plan,jobs,al,t=build('s','short',1080,1920,0,2.3)
         json.dump(plan,open(A+'plan_short.json','w'),indent=1);print('short',round(t,1),flush=True)
         if len(sys.argv)>2 and sys.argv[2]=='plan': sys.exit()

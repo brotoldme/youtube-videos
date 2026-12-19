@@ -46,15 +46,15 @@ spec=[
 assert len(spec)==len(LONG),(len(spec),len(LONG))
 L=[(LONG[i][0],LONG[i][2],sp[0],sp[1],sp[2],sp[3],sp[4]) for i,sp in enumerate(spec)]
 S=[
-('EVERY SUITE · YOUR OWN BUTLER',[56,15],'room',dict(big=True,title=TTS,flag=True,per=1.8)),
-('NEAR CANCÚN · OPENED DECEMBER 2025',[3,45],'aer',dict(per=1.7)),
-('SUITES FROM 1,000 SQ FT',[16,58,59],'room',dict(per=1.6)),
-('NESPRESSO · STOCKED MINIBAR',[43,46],'room',dict(per=1.6)),
-('WATER PARK INCLUDED · LAZY RIVER',[48,85,0],'pool',dict(per=1.6)),
-('12 POOLS · 9 RESTAURANTS · 11 BARS',[70,98,13],'pool',dict(per=1.6)),
-('TEPPANYAKI · ITALIAN · STEAKHOUSE',[113,118,117],'food',dict(per=1.6)),
-('WHITE SAND · BALI BEDS',[95,96],'beach',dict(per=1.7)),
-('GUESTS GIVE IT 9 / 10',[76,67],'any',dict(per=1.7)),
-('FULL TOUR ON MY CHANNEL',[9],'aer',dict(per=9)),
+('EVERY SUITE · YOUR OWN BUTLER',[56],'room',dict(big=True,title=TTS,flag=True,per=4)),
+('NEAR CANCÚN · OPENED DECEMBER 2025',[3],'aer',dict(per=4)),
+('SUITES FROM 1,000 SQ FT',[43,15],'room',dict(per=2.4)),
+('NESPRESSO · STOCKED MINIBAR',[16],'room',dict(per=4)),
+('WATER PARK INCLUDED · LAZY RIVER',[85,48],'pool',dict(per=2.2)),
+('12 POOLS · 9 RESTAURANTS · 11 BARS',[93,99],'pool',dict(per=2.0)),
+('TEPPANYAKI · ITALIAN · STEAKHOUSE',[118,98],'food',dict(per=2.0)),
+('WHITE SAND · BALI BEDS',[8],'beach',dict(per=4)),
+('GUESTS GIVE IT 9 / 10',[96],'pool',dict(per=4)),
+('FULL TOUR ON MY CHANNEL',[17],'aer',dict(per=9)),
 ]
 assert len(S)==len(SHORT),(len(S),len(SHORT))
