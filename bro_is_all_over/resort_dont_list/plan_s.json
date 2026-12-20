@@ -1,0 +1,79 @@
+[
+ {
+  "i": 0,
+  "start": 0.0,
+  "dur": 4.467,
+  "src": "p060.jpg",
+  "cap": "THE FIRST DAY IS THE BIGGEST MISTAKE"
+ },
+ {
+  "i": 1,
+  "start": 4.48,
+  "dur": 2.267,
+  "src": "arrive.mov",
+  "cap": "5 THINGS NOT TO DO"
+ },
+ {
+  "i": 2,
+  "start": 6.72,
+  "dur": 4.067,
+  "src": "stage.mp4",
+  "cap": "THE FRONT ROW OF THE SHOW"
+ },
+ {
+  "i": 3,
+  "start": 10.8,
+  "dur": 3.2,
+  "src": "phone.mov",
+  "cap": "PHONE AT THE SWIM-UP BAR"
+ },
+ {
+  "i": 4,
+  "start": 14.0,
+  "dur": 2.567,
+  "src": "p045.jpg",
+  "cap": "WET HANDS + COCKTAIL = SPLASH"
+ },
+ {
+  "i": 5,
+  "start": 16.56,
+  "dur": 2.767,
+  "src": "dnd.mov",
+  "cap": "THE DO NOT DISTURB SIGN"
+ },
+ {
+  "i": 6,
+  "start": 19.32,
+  "dur": 3.967,
+  "src": "c6907011-image.jpg",
+  "cap": "THE TREE WITH THE RED X"
+ },
+ {
+  "i": 7,
+  "start": 23.3,
+  "dur": 2.767,
+  "src": "V1.jpg",
+  "cap": "THE MANCHINEEL: EVERY PART IS TOXIC"
+ },
+ {
+  "i": 8,
+  "start": 26.08,
+  "dur": 2.1,
+  "src": "cocktails.mp4",
+  "cap": "TOO MUCH, ON ARRIVAL"
+ },
+ {
+  "i": 9,
+  "start": 28.16,
+  "dur": 3.2,
+  "src": "sun.mp4",
+  "cap": "FREE DRINKS + SUN + LONG TRIP"
+ },
+ {
+  "i": 10,
+  "start": 31.36,
+  "dur": 2.667,
+  "src": "p000.jpg",
+  "cap": "SEE ALL FIVE ON MY CHANNEL"
+ }
+]
