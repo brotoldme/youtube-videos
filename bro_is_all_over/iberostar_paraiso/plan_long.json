@@ -1,0 +1,461 @@
+[
+ {
+  "k": "l00",
+  "part": "p1",
+  "idx": 0,
+  "start": 0.0,
+  "dur": 3.967,
+  "photos": [
+   68
+  ],
+  "caption": "A FREE WATER PARK"
+ },
+ {
+  "k": "l01",
+  "part": "p1",
+  "idx": 1,
+  "start": 3.967,
+  "dur": 5.567,
+  "photos": [
+   3
+  ],
+  "caption": "RIVIERA MAYA \u00b7 PLAYA DEL CARMEN AREA"
+ },
+ {
+  "k": "l02",
+  "part": "p1",
+  "idx": 2,
+  "start": 9.533,
+  "dur": 5.333,
+  "photos": [
+   30
+  ],
+  "caption": "PART OF A LARGER COMPLEX"
+ },
+ {
+  "k": "l03",
+  "part": "p1",
+  "idx": 3,
+  "start": 14.867,
+  "dur": 4.533,
+  "photos": [
+   0
+  ],
+  "caption": "WATER PARK \u00b7 BEACH \u00b7 FOOD \u00b7 NIGHTLIFE \u00b7 ROOMS"
+ },
+ {
+  "k": "l04",
+  "part": "p1",
+  "idx": 4,
+  "start": 19.4,
+  "dur": 3.733,
+  "photos": [
+   17
+  ],
+  "caption": "STAY TO THE END \u00b7 WHAT GUESTS SAY"
+ },
+ {
+  "k": "l05",
+  "part": "p2",
+  "idx": 5,
+  "start": 23.133,
+  "dur": 3.6,
+  "photos": [
+   69
+  ],
+  "caption": "THE WATER PARK COMES FIRST"
+ },
+ {
+  "k": "l06",
+  "part": "p2",
+  "idx": 6,
+  "start": 26.733,
+  "dur": 3.533,
+  "photos": [
+   70,
+   72
+  ],
+  "caption": "7 SLIDES \u00b7 ENTRY INCLUDED"
+ },
+ {
+  "k": "l07",
+  "part": "p2",
+  "idx": 7,
+  "start": 30.267,
+  "dur": 4.633,
+  "photos": [
+   79,
+   76
+  ],
+  "caption": "LAZY RIVER \u00b7 WAVE POOL"
+ },
+ {
+  "k": "l08",
+  "part": "p2",
+  "idx": 8,
+  "start": 34.9,
+  "dur": 2.8,
+  "photos": [
+   86
+  ],
+  "caption": "A SWIM-UP BAR"
+ },
+ {
+  "k": "l09",
+  "part": "p3",
+  "idx": 9,
+  "start": 37.7,
+  "dur": 4.5,
+  "photos": [
+   80,
+   8
+  ],
+  "caption": "A WIDE WHITE BEACH \u00b7 BLUE FLAG"
+ },
+ {
+  "k": "l10",
+  "part": "p3",
+  "idx": 10,
+  "start": 42.2,
+  "dur": 4.667,
+  "photos": [
+   16,
+   35
+  ],
+  "caption": "PALAPAS \u00b7 2 BEACH BARS"
+ },
+ {
+  "k": "l11",
+  "part": "p3",
+  "idx": 11,
+  "start": 46.867,
+  "dur": 4.067,
+  "photos": [
+   64,
+   67
+  ],
+  "caption": "WINDSURFING \u00b7 KAYAKING \u00b7 BEACH YOGA"
+ },
+ {
+  "k": "l12",
+  "part": "p4",
+  "idx": 12,
+  "start": 50.933,
+  "dur": 2.533,
+  "photos": [
+   52
+  ],
+  "caption": "ALL THAT SPLASHING BUILDS AN APPETITE"
+ },
+ {
+  "k": "l13",
+  "part": "p4",
+  "idx": 13,
+  "start": 53.467,
+  "dur": 6.033,
+  "photos": [
+   53,
+   10
+  ],
+  "caption": "BREAKFAST BUFFET \u00b7 INTERNATIONAL BUFFET"
+ },
+ {
+  "k": "l14",
+  "part": "p4",
+  "idx": 14,
+  "start": 59.5,
+  "dur": 6.0,
+  "photos": [
+   20,
+   51,
+   50
+  ],
+  "caption": "STEAKHOUSE \u00b7 GREEK \u00b7 ITALIAN \u00b7 MEXICAN \u00b7 FRENCH"
+ },
+ {
+  "k": "l15",
+  "part": "p4",
+  "idx": 15,
+  "start": 65.5,
+  "dur": 5.767,
+  "photos": [
+   54,
+   90
+  ],
+  "caption": "RESTAURANTS NEXT DOOR \u00b7 TEPPANYAKI"
+ },
+ {
+  "k": "l16",
+  "part": "p5",
+  "idx": 16,
+  "start": 71.267,
+  "dur": 2.667,
+  "photos": [
+   83
+  ],
+  "caption": "WHEN THE SUN GOES DOWN"
+ },
+ {
+  "k": "l17",
+  "part": "p5",
+  "idx": 17,
+  "start": 73.933,
+  "dur": 3.833,
+  "photos": [
+   28,
+   27
+  ],
+  "caption": "A THEATER SHOW EVERY NIGHT"
+ },
+ {
+  "k": "l18",
+  "part": "p5",
+  "idx": 18,
+  "start": 77.767,
+  "dur": 4.9,
+  "photos": [
+   21,
+   34
+  ],
+  "caption": "10 BARS & LOUNGES \u00b7 GIANT AQUARIUM"
+ },
+ {
+  "k": "l19",
+  "part": "p5",
+  "idx": 19,
+  "start": 82.667,
+  "dur": 2.467,
+  "photos": [
+   98
+  ],
+  "caption": "A NIGHTCLUB TO DANCE"
+ },
+ {
+  "k": "l20",
+  "part": "p6",
+  "idx": 20,
+  "start": 85.133,
+  "dur": 1.933,
+  "photos": [
+   1
+  ],
+  "caption": "WHERE YOU'LL SLEEP"
+ },
+ {
+  "k": "l21",
+  "part": "p6",
+  "idx": 21,
+  "start": 87.067,
+  "dur": 7.9,
+  "photos": [
+   39,
+   40,
+   57
+  ],
+  "caption": "14 ROOM TYPES \u00b7 BALCONY \u00b7 AC \u00b7 MINIBAR \u00b7 WI-FI"
+ },
+ {
+  "k": "l22",
+  "part": "p6",
+  "idx": 22,
+  "start": 94.967,
+  "dur": 2.433,
+  "photos": [
+   36
+  ],
+  "caption": "GUESTS SAY SPOTLESS"
+ },
+ {
+  "k": "l23",
+  "part": "p6",
+  "idx": 23,
+  "start": 97.4,
+  "dur": 6.1,
+  "photos": [
+   41,
+   59,
+   42
+  ],
+  "caption": "TROPICAL VIEW \u00b7 NEAR POOL \u00b7 JUNIOR SUITE"
+ },
+ {
+  "k": "l24",
+  "part": "p7",
+  "idx": 24,
+  "start": 103.5,
+  "dur": 4.967,
+  "photos": [
+   89
+  ],
+  "caption": "A SPA FOR UNWINDING"
+ },
+ {
+  "k": "l25",
+  "part": "p7",
+  "idx": 25,
+  "start": 108.467,
+  "dur": 1.867,
+  "photos": [
+   14
+  ],
+  "caption": "SPA IS A PAID EXTRA \u00b7 GYM CLASSES"
+ },
+ {
+  "k": "l26",
+  "part": "p7",
+  "idx": 26,
+  "start": 110.333,
+  "dur": 3.6,
+  "photos": [
+   24,
+   37
+  ],
+  "caption": "GOLF 5 MIN ON FOOT \u00b7 PAID"
+ },
+ {
+  "k": "l27",
+  "part": "p7",
+  "idx": 27,
+  "start": 113.933,
+  "dur": 2.333,
+  "photos": [
+   82
+  ],
+  "caption": "FREE PARKING"
+ },
+ {
+  "k": "l28",
+  "part": "p8",
+  "idx": 28,
+  "start": 116.267,
+  "dur": 1.4,
+  "photos": [
+   43
+  ],
+  "caption": "HERE'S WHERE IT SITS"
+ },
+ {
+  "k": "l29",
+  "part": "p8",
+  "idx": 29,
+  "start": 117.667,
+  "dur": 5.767,
+  "photos": [
+   46,
+   45
+  ],
+  "caption": "MAROMA BEACH 9 MIN \u00b7 AIRPORT 34 MIN"
+ },
+ {
+  "k": "l30",
+  "part": "p9",
+  "idx": 30,
+  "start": 123.433,
+  "dur": 1.9,
+  "photos": [
+   81
+  ],
+  "caption": "WHAT DO GUESTS MAKE OF IT?"
+ },
+ {
+  "k": "l31",
+  "part": "p9",
+  "idx": 31,
+  "start": 125.333,
+  "dur": 4.233,
+  "photos": [
+   75
+  ],
+  "caption": "8.8 / 10 \u00b7 MORE THAN 1,000 RATINGS"
+ },
+ {
+  "k": "l32",
+  "part": "p9",
+  "idx": 32,
+  "start": 129.567,
+  "dur": 5.5,
+  "photos": [
+   60,
+   100
+  ],
+  "caption": "CLEAN ROOMS \u00b7 FRIENDLY STAFF \u00b7 FOOD \u00b7 AQUA AEROBICS"
+ },
+ {
+  "k": "l33",
+  "part": "p9",
+  "idx": 33,
+  "start": 135.067,
+  "dur": 2.9,
+  "photos": [
+   87
+  ],
+  "caption": "POOL BAR STAFF GET SPECIAL PRAISE"
+ },
+ {
+  "k": "l34",
+  "part": "p10",
+  "idx": 34,
+  "start": 137.967,
+  "dur": 1.867,
+  "photos": [
+   44
+  ],
+  "caption": "A FEW TIPS"
+ },
+ {
+  "k": "l35",
+  "part": "p10",
+  "idx": 35,
+  "start": 139.833,
+  "dur": 2.633,
+  "photos": [
+   47
+  ],
+  "caption": "CREDIT CARD OR ID AT CHECK-IN"
+ },
+ {
+  "k": "l36",
+  "part": "p10",
+  "idx": 36,
+  "start": 142.467,
+  "dur": 4.9,
+  "photos": [
+   5
+  ],
+  "caption": "MOST RESTAURANTS TAKE WALK-INS \u00b7 JAPANESE NEEDS A BOOKING"
+ },
+ {
+  "k": "l37",
+  "part": "p10",
+  "idx": 37,
+  "start": 147.367,
+  "dur": 3.4,
+  "photos": [
+   77
+  ],
+  "caption": "CHECK-IN 3 PM \u00b7 CHECK-OUT 12 PM"
+ },
+ {
+  "k": "l38",
+  "part": "p11",
+  "idx": 38,
+  "start": 150.767,
+  "dur": 5.767,
+  "photos": [
+   29,
+   78
+  ],
+  "caption": "A WATER PARK, A BEACH, A LONG LIST OF RESTAURANTS"
+ },
+ {
+  "k": "l39",
+  "part": "p11",
+  "idx": 39,
+  "start": 156.533,
+  "dur": 2.833,
+  "photos": [
+   84
+  ],
+  "caption": "LINK IN THE DESCRIPTION"
+ }
+]

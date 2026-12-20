@@ -1,0 +1,90 @@
+[
+ {
+  "k": "s00",
+  "part": "short",
+  "idx": 0,
+  "start": 0.0,
+  "dur": 3.533,
+  "photos": [
+   68
+  ],
+  "caption": "A FREE WATER PARK"
+ },
+ {
+  "k": "s01",
+  "part": "short",
+  "idx": 1,
+  "start": 3.533,
+  "dur": 5.333,
+  "photos": [
+   3
+  ],
+  "caption": "RIVIERA MAYA \u00b7 MEXICO"
+ },
+ {
+  "k": "s02",
+  "part": "short",
+  "idx": 2,
+  "start": 8.867,
+  "dur": 4.133,
+  "photos": [
+   70
+  ],
+  "caption": "7 SLIDES \u00b7 LAZY RIVER \u00b7 WAVE POOL"
+ },
+ {
+  "k": "s03",
+  "part": "short",
+  "idx": 3,
+  "start": 13.0,
+  "dur": 3.767,
+  "photos": [
+   80
+  ],
+  "caption": "BLUE FLAG BEACH \u00b7 2 BEACH BARS"
+ },
+ {
+  "k": "s04",
+  "part": "short",
+  "idx": 4,
+  "start": 16.767,
+  "dur": 4.067,
+  "photos": [
+   28
+  ],
+  "caption": "LIVE SHOW AT NIGHT \u00b7 10 BARS"
+ },
+ {
+  "k": "s05",
+  "part": "short",
+  "idx": 5,
+  "start": 20.833,
+  "dur": 2.367,
+  "photos": [
+   75
+  ],
+  "caption": "GUESTS RATE IT 8.8 / 10"
+ },
+ {
+  "k": "s06",
+  "part": "short",
+  "idx": 6,
+  "start": 23.2,
+  "dur": 2.233,
+  "photos": [
+   43
+  ],
+  "caption": "AIRPORT 34 MIN AWAY"
+ },
+ {
+  "k": "s07",
+  "part": "short",
+  "idx": 7,
+  "start": 25.433,
+  "dur": 3.833,
+  "photos": [
+   0
+  ],
+  "caption": "FULL TOUR ON MY CHANNEL"
+ }
+]
