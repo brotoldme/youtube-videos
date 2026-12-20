@@ -1,0 +1,467 @@
+[
+ {
+  "k": "l00",
+  "part": "p1",
+  "idx": 0,
+  "start": 0.0,
+  "dur": 3.7,
+  "photos": [
+   0
+  ],
+  "caption": "EVERY NIGHT BECOMES A SHOW"
+ },
+ {
+  "k": "l01",
+  "part": "p1",
+  "idx": 1,
+  "start": 3.7,
+  "dur": 5.567,
+  "photos": [
+   28
+  ],
+  "caption": "NUEVO NAYARIT \u00b7 JUST NORTH OF PUERTO VALLARTA"
+ },
+ {
+  "k": "l02",
+  "part": "p1",
+  "idx": 2,
+  "start": 9.267,
+  "dur": 5.467,
+  "photos": [
+   29,
+   5
+  ],
+  "caption": "CLEAN BEACH \u00b7 SWIM-UP BAR \u00b7 RESTAURANTS"
+ },
+ {
+  "k": "l03",
+  "part": "p1",
+  "idx": 3,
+  "start": 14.733,
+  "dur": 4.533,
+  "photos": [
+   3
+  ],
+  "caption": "POOLS \u00b7 BEACH \u00b7 FOOD \u00b7 NIGHTLIFE \u00b7 ROOMS"
+ },
+ {
+  "k": "l04",
+  "part": "p1",
+  "idx": 4,
+  "start": 19.267,
+  "dur": 3.467,
+  "photos": [
+   40
+  ],
+  "caption": "STAY TO THE END \u00b7 WHAT GUESTS SAY"
+ },
+ {
+  "k": "l05",
+  "part": "p2",
+  "idx": 5,
+  "start": 22.733,
+  "dur": 3.0,
+  "photos": [
+   47
+  ],
+  "caption": "START WITH THE WATER"
+ },
+ {
+  "k": "l06",
+  "part": "p2",
+  "idx": 6,
+  "start": 25.733,
+  "dur": 3.567,
+  "photos": [
+   30,
+   16
+  ],
+  "caption": "4 OUTDOOR POOLS \u00b7 SWIM-UP BAR"
+ },
+ {
+  "k": "l07",
+  "part": "p2",
+  "idx": 7,
+  "start": 29.3,
+  "dur": 4.3,
+  "photos": [
+   17
+  ],
+  "caption": "A POOLSIDE BAR IS CLOSE BY"
+ },
+ {
+  "k": "l08",
+  "part": "p3",
+  "idx": 8,
+  "start": 33.6,
+  "dur": 2.533,
+  "photos": [
+   8
+  ],
+  "caption": "THE SAND BEGINS"
+ },
+ {
+  "k": "l09",
+  "part": "p3",
+  "idx": 9,
+  "start": 36.133,
+  "dur": 3.367,
+  "photos": [
+   68
+  ],
+  "caption": "PALM-LINED BEACH \u00b7 SUN LOUNGERS"
+ },
+ {
+  "k": "l10",
+  "part": "p3",
+  "idx": 10,
+  "start": 39.5,
+  "dur": 3.667,
+  "photos": [
+   15
+  ],
+  "caption": "A CLEAN OCEAN OUT FRONT"
+ },
+ {
+  "k": "l11",
+  "part": "p3",
+  "idx": 11,
+  "start": 43.167,
+  "dur": 4.767,
+  "photos": [
+   69,
+   71
+  ],
+  "caption": "BEACH VOLLEYBALL \u00b7 KAYAKING \u00b7 WINDSURFING \u00b7 SURFING"
+ },
+ {
+  "k": "l12",
+  "part": "p4",
+  "idx": 12,
+  "start": 47.933,
+  "dur": 2.5,
+  "photos": [
+   50
+  ],
+  "caption": "ALL THAT FRESH AIR BUILDS AN APPETITE"
+ },
+ {
+  "k": "l13",
+  "part": "p4",
+  "idx": 13,
+  "start": 50.433,
+  "dur": 3.8,
+  "photos": [
+   51,
+   11
+  ],
+  "caption": "DON RAFAEL \u00b7 LIVE COOKING STATIONS"
+ },
+ {
+  "k": "l14",
+  "part": "p4",
+  "idx": 14,
+  "start": 54.233,
+  "dur": 7.333,
+  "photos": [
+   52,
+   55,
+   72
+  ],
+  "caption": "KULINARIUM \u00b7 NIRVANA \u00b7 IL GUSTO"
+ },
+ {
+  "k": "l15",
+  "part": "p4",
+  "idx": 15,
+  "start": 61.567,
+  "dur": 3.2,
+  "photos": [
+   53,
+   54
+  ],
+  "caption": "ALL-INCLUSIVE \u00b7 AROUND THE CLOCK"
+ },
+ {
+  "k": "l16",
+  "part": "p5",
+  "idx": 16,
+  "start": 64.767,
+  "dur": 2.967,
+  "photos": [
+   9
+  ],
+  "caption": "WHEN THE SUN SETS"
+ },
+ {
+  "k": "l17",
+  "part": "p5",
+  "idx": 17,
+  "start": 67.733,
+  "dur": 5.5,
+  "photos": [
+   83,
+   39
+  ],
+  "caption": "SHOWS EVERY EVENING"
+ },
+ {
+  "k": "l18",
+  "part": "p5",
+  "idx": 18,
+  "start": 73.233,
+  "dur": 2.733,
+  "photos": [
+   20
+  ],
+  "caption": "5 BARS & LOUNGES"
+ },
+ {
+  "k": "l19",
+  "part": "p6",
+  "idx": 19,
+  "start": 75.967,
+  "dur": 2.333,
+  "photos": [
+   60
+  ],
+  "caption": "WHERE YOU'LL SLEEP"
+ },
+ {
+  "k": "l20",
+  "part": "p6",
+  "idx": 20,
+  "start": 78.3,
+  "dur": 7.733,
+  "photos": [
+   1,
+   14
+  ],
+  "caption": "678 ROOMS \u00b7 AC \u00b7 SAFE \u00b7 TV \u00b7 FREE WI-FI"
+ },
+ {
+  "k": "l21",
+  "part": "p6",
+  "idx": 21,
+  "start": 86.033,
+  "dur": 4.167,
+  "photos": [
+   33,
+   56
+  ],
+  "caption": "BALCONY OR PATIO \u00b7 CLEAN ROOMS"
+ },
+ {
+  "k": "l22",
+  "part": "p6",
+  "idx": 22,
+  "start": 90.2,
+  "dur": 5.2,
+  "photos": [
+   35,
+   62
+  ],
+  "caption": "STANDARD \u00b7 PARTIAL SEA VIEW \u00b7 OCEAN VIEW SUITE"
+ },
+ {
+  "k": "l23",
+  "part": "p7",
+  "idx": 23,
+  "start": 95.4,
+  "dur": 3.1,
+  "photos": [
+   63
+  ],
+  "caption": "STAY ACTIVE OR UNWIND"
+ },
+ {
+  "k": "l24",
+  "part": "p7",
+  "idx": 24,
+  "start": 98.5,
+  "dur": 5.8,
+  "photos": [
+   67,
+   88
+  ],
+  "caption": "RENOVA SPA \u00b7 FITNESS CLASSES"
+ },
+ {
+  "k": "l25",
+  "part": "p7",
+  "idx": 25,
+  "start": 104.3,
+  "dur": 3.6,
+  "photos": [
+   32,
+   6
+  ],
+  "caption": "SHOPS & CONVENIENCE STORE ON SITE"
+ },
+ {
+  "k": "l26",
+  "part": "p7",
+  "idx": 26,
+  "start": 107.9,
+  "dur": 2.367,
+  "photos": [
+   7
+  ],
+  "caption": "FREE PARKING"
+ },
+ {
+  "k": "l27",
+  "part": "p8",
+  "idx": 27,
+  "start": 110.267,
+  "dur": 1.733,
+  "photos": [
+   46
+  ],
+  "caption": "HERE'S WHERE IT SITS"
+ },
+ {
+  "k": "l28",
+  "part": "p8",
+  "idx": 28,
+  "start": 112.0,
+  "dur": 4.9,
+  "photos": [
+   19
+  ],
+  "caption": "NEAR BUCER\u00cdAS \u00b7 NUEVO VALLARTA BEACH"
+ },
+ {
+  "k": "l29",
+  "part": "p8",
+  "idx": 29,
+  "start": 116.9,
+  "dur": 3.9,
+  "photos": [
+   34
+  ],
+  "caption": "AIRPORT ABOUT 26 MIN BY CAR"
+ },
+ {
+  "k": "l30",
+  "part": "p8",
+  "idx": 30,
+  "start": 120.8,
+  "dur": 3.567,
+  "photos": [
+   31
+  ],
+  "caption": "SISTER HOTEL RIU FLAMINGOS NEXT DOOR"
+ },
+ {
+  "k": "l31",
+  "part": "p9",
+  "idx": 31,
+  "start": 124.367,
+  "dur": 1.8,
+  "photos": [
+   61
+  ],
+  "caption": "WHAT DO GUESTS MAKE OF IT?"
+ },
+ {
+  "k": "l32",
+  "part": "p9",
+  "idx": 32,
+  "start": 126.167,
+  "dur": 4.5,
+  "photos": [
+   81
+  ],
+  "caption": "8.6 / 10 \u00b7 MORE THAN 4,000 GUEST RATINGS"
+ },
+ {
+  "k": "l33",
+  "part": "p9",
+  "idx": 33,
+  "start": 130.667,
+  "dur": 5.9,
+  "photos": [
+   84,
+   90
+  ],
+  "caption": "CLEAN ROOMS \u00b7 FRIENDLY STAFF \u00b7 FOOD \u00b7 SHOWS"
+ },
+ {
+  "k": "l34",
+  "part": "p10",
+  "idx": 34,
+  "start": 136.567,
+  "dur": 2.333,
+  "photos": [
+   49
+  ],
+  "caption": "A FEW TIPS"
+ },
+ {
+  "k": "l35",
+  "part": "p10",
+  "idx": 35,
+  "start": 138.9,
+  "dur": 4.733,
+  "photos": [
+   42
+  ],
+  "caption": "NO ELEVATORS \u00b7 ASK FOR A GROUND FLOOR"
+ },
+ {
+  "k": "l36",
+  "part": "p10",
+  "idx": 36,
+  "start": 143.633,
+  "dur": 3.967,
+  "photos": [
+   43
+  ],
+  "caption": "CREDIT CARD NEEDED AT CHECK-IN"
+ },
+ {
+  "k": "l37",
+  "part": "p10",
+  "idx": 37,
+  "start": 147.6,
+  "dur": 3.833,
+  "photos": [
+   44
+  ],
+  "caption": "NO DOLLAR-TO-PESO EXCHANGE \u00b7 PLAN AHEAD"
+ },
+ {
+  "k": "l38",
+  "part": "p10",
+  "idx": 38,
+  "start": 151.433,
+  "dur": 3.4,
+  "photos": [
+   45
+  ],
+  "caption": "CHECK-IN 3 PM \u00b7 CHECK-OUT 12 PM"
+ },
+ {
+  "k": "l39",
+  "part": "p11",
+  "idx": 39,
+  "start": 154.833,
+  "dur": 5.3,
+  "photos": [
+   86
+  ],
+  "caption": "A BEACH RESORT WITH NIGHTLY SHOWS"
+ },
+ {
+  "k": "l40",
+  "part": "p11",
+  "idx": 40,
+  "start": 160.133,
+  "dur": 2.8,
+  "photos": [
+   85
+  ],
+  "caption": "LINK IN THE DESCRIPTION"
+ }
+]

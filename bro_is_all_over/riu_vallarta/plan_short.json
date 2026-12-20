@@ -1,0 +1,101 @@
+[
+ {
+  "k": "s00",
+  "part": "short",
+  "idx": 0,
+  "start": 0.0,
+  "dur": 6.367,
+  "photos": [
+   0
+  ],
+  "caption": "GUESTS RATE IT 8.6 / 10"
+ },
+ {
+  "k": "s01",
+  "part": "short",
+  "idx": 1,
+  "start": 6.367,
+  "dur": 5.8,
+  "photos": [
+   28
+  ],
+  "caption": "NUEVO NAYARIT \u00b7 MEXICO"
+ },
+ {
+  "k": "s02",
+  "part": "short",
+  "idx": 2,
+  "start": 12.167,
+  "dur": 3.7,
+  "photos": [
+   29
+  ],
+  "caption": "A PALM-LINED BEACH"
+ },
+ {
+  "k": "s03",
+  "part": "short",
+  "idx": 3,
+  "start": 15.867,
+  "dur": 0.8,
+  "photos": [
+   50
+  ],
+  "caption": "HUNGRY?"
+ },
+ {
+  "k": "s04",
+  "part": "short",
+  "idx": 4,
+  "start": 16.667,
+  "dur": 3.567,
+  "photos": [
+   53
+  ],
+  "caption": "GOURMET \u00b7 SUSHI & WOK \u00b7 ITALIAN"
+ },
+ {
+  "k": "s05",
+  "part": "short",
+  "idx": 5,
+  "start": 20.233,
+  "dur": 2.767,
+  "photos": [
+   39
+  ],
+  "caption": "LIVE SHOWS AT NIGHT"
+ },
+ {
+  "k": "s06",
+  "part": "short",
+  "idx": 6,
+  "start": 23.0,
+  "dur": 3.0,
+  "photos": [
+   60
+  ],
+  "caption": "AC AND A SAFE IN EVERY ROOM"
+ },
+ {
+  "k": "s07",
+  "part": "short",
+  "idx": 7,
+  "start": 26.0,
+  "dur": 2.433,
+  "photos": [
+   15
+  ],
+  "caption": "AIRPORT ABOUT 26 MIN AWAY"
+ },
+ {
+  "k": "s08",
+  "part": "short",
+  "idx": 8,
+  "start": 28.433,
+  "dur": 3.933,
+  "photos": [
+   46
+  ],
+  "caption": "FULL TOUR ON MY CHANNEL"
+ }
+]
