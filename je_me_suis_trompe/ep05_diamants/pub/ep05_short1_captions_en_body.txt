@@ -1,0 +1,72 @@
+--ep05capsBOUNDARY
+Content-Type: application/json; charset=UTF-8
+
+{"snippet": {"videoId": "oI_zU73Fjk0", "language": "en", "name": "English", "isDraft": false}}
+--ep05capsBOUNDARY
+Content-Type: application/octet-stream
+
+1
+00:00:00,000 --> 00:00:03,840
+In France, people still say: as false as a
+diamond from Canada.
+
+2
+00:00:03,950 --> 00:00:06,520
+And it comes from a man who was certain he
+was rich.
+
+3
+00:00:07,230 --> 00:00:12,020
+In 1542, Jacques Cartier sails home to
+Saint-Malo with a dozen barrels.
+
+4
+00:00:12,470 --> 00:00:16,230
+Inside, shining stones, picked up near
+Charlesbourg-Royal.
+
+5
+00:00:17,150 --> 00:00:19,150
+He is sure: they are diamonds.
+
+6
+00:00:19,870 --> 00:00:20,530
+He is wrong.
+
+7
+00:00:20,990 --> 00:00:22,280
+Quartz, and pyrite.
+
+8
+00:00:23,030 --> 00:00:23,950
+Worth nothing.
+
+9
+00:00:24,670 --> 00:00:28,894
+They laugh at him, and the saying invented
+to mock him has outlived him by almost
+
+10
+00:00:28,914 --> 00:00:29,890
+five hundred years.
+
+11
+00:00:30,110 --> 00:00:33,260
+The craziest part is that Canada really
+does have diamonds.
+
+12
+00:00:33,630 --> 00:00:35,770
+But they were sleeping elsewhere, far to
+the north.
+
+13
+00:00:36,750 --> 00:00:39,350
+As false as a diamond from Canada? Not
+quite.
+
+14
+00:00:39,470 --> 00:00:40,770
+The full story is on the channel.
+
+--ep05capsBOUNDARY--
