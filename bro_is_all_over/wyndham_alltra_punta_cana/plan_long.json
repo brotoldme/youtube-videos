@@ -1,0 +1,474 @@
+[
+ {
+  "k": "l00",
+  "part": "p1",
+  "idx": 0,
+  "start": 0.0,
+  "dur": 7.167,
+  "photos": [
+   1,
+   12
+  ],
+  "caption": "POOL AROUND A PALM ISLAND \u00b7 LAZY RIVER \u00b7 SWIM-UP BAR"
+ },
+ {
+  "k": "l01",
+  "part": "p1",
+  "idx": 1,
+  "start": 7.167,
+  "dur": 5.767,
+  "photos": [
+   4
+  ],
+  "caption": "WYNDHAM ALLTRA PUNTA CANA"
+ },
+ {
+  "k": "l02",
+  "part": "p1",
+  "idx": 2,
+  "start": 12.933,
+  "dur": 4.067,
+  "photos": [
+   9
+  ],
+  "caption": "UVERO ALTO \u00b7 ON THE BEACH"
+ },
+ {
+  "k": "l03",
+  "part": "p1",
+  "idx": 3,
+  "start": 17.0,
+  "dur": 4.533,
+  "photos": [
+   30
+  ],
+  "caption": "POOLS \u00b7 BEACH \u00b7 FOOD \u00b7 NIGHTS \u00b7 ROOMS"
+ },
+ {
+  "k": "l04",
+  "part": "p1",
+  "idx": 4,
+  "start": 21.533,
+  "dur": 3.467,
+  "photos": [
+   31
+  ],
+  "caption": "STAY TO THE END \u00b7 WHAT GUESTS SAY"
+ },
+ {
+  "k": "l05",
+  "part": "p2",
+  "idx": 5,
+  "start": 25.0,
+  "dur": 1.9,
+  "photos": [
+   41
+  ],
+  "caption": "THE WATER COMES FIRST"
+ },
+ {
+  "k": "l06",
+  "part": "p2",
+  "idx": 6,
+  "start": 26.9,
+  "dur": 4.1,
+  "photos": [
+   32,
+   47
+  ],
+  "caption": "2 OUTDOOR POOLS \u00b7 LAZY RIVER \u00b7 WATERSLIDE"
+ },
+ {
+  "k": "l07",
+  "part": "p2",
+  "idx": 7,
+  "start": 31.0,
+  "dur": 5.1,
+  "photos": [
+   38,
+   44
+  ],
+  "caption": "FREE WATER PARK ACCESS \u00b7 A SHORT DRIVE"
+ },
+ {
+  "k": "l08",
+  "part": "p2",
+  "idx": 8,
+  "start": 36.1,
+  "dur": 5.433,
+  "photos": [
+   52
+  ],
+  "caption": "SWIM-UP BAR \u00b7 POOLS OPEN 8 AM \u2013 7 PM"
+ },
+ {
+  "k": "l09",
+  "part": "p2",
+  "idx": 9,
+  "start": 41.533,
+  "dur": 4.533,
+  "photos": [
+   37
+  ],
+  "caption": "POOL WALK-OUT ROOMS"
+ },
+ {
+  "k": "l10",
+  "part": "p3",
+  "idx": 10,
+  "start": 46.067,
+  "dur": 1.8,
+  "photos": [
+   15
+  ],
+  "caption": "THEN HEAD TO THE SAND"
+ },
+ {
+  "k": "l11",
+  "part": "p3",
+  "idx": 11,
+  "start": 47.867,
+  "dur": 4.6,
+  "photos": [
+   21,
+   42
+  ],
+  "caption": "PALM TREES \u00b7 SUN LOUNGERS \u00b7 BEACH TOWELS"
+ },
+ {
+  "k": "l12",
+  "part": "p3",
+  "idx": 12,
+  "start": 52.467,
+  "dur": 3.1,
+  "photos": [
+   34
+  ],
+  "caption": "SNORKELING \u00b7 KAYAKING"
+ },
+ {
+  "k": "l13",
+  "part": "p4",
+  "idx": 13,
+  "start": 55.567,
+  "dur": 2.467,
+  "photos": [
+   16
+  ],
+  "caption": "ALL THAT SWIMMING BUILDS AN APPETITE"
+ },
+ {
+  "k": "l14",
+  "part": "p4",
+  "idx": 14,
+  "start": 58.033,
+  "dur": 2.567,
+  "photos": [
+   51
+  ],
+  "caption": "FREE BREAKFAST BUFFET"
+ },
+ {
+  "k": "l15",
+  "part": "p4",
+  "idx": 15,
+  "start": 60.6,
+  "dur": 3.967,
+  "photos": [
+   11,
+   17
+  ],
+  "caption": "RESTAURANTS \u00b7 SEAFOOD \u00b7 LOCAL CUISINE"
+ },
+ {
+  "k": "l16",
+  "part": "p4",
+  "idx": 16,
+  "start": 64.567,
+  "dur": 3.567,
+  "photos": [
+   23
+  ],
+  "caption": "A COFFEE SHOP BETWEEN MEALS"
+ },
+ {
+  "k": "l17",
+  "part": "p5",
+  "idx": 17,
+  "start": 68.133,
+  "dur": 3.333,
+  "photos": [
+   53
+  ],
+  "caption": "WHEN THE SUN GOES DOWN"
+ },
+ {
+  "k": "l18",
+  "part": "p5",
+  "idx": 18,
+  "start": 71.467,
+  "dur": 4.233,
+  "photos": [
+   66,
+   20
+  ],
+  "caption": "SHOWS \u00b7 BARS & LOUNGES"
+ },
+ {
+  "k": "l19",
+  "part": "p5",
+  "idx": 19,
+  "start": 75.7,
+  "dur": 2.633,
+  "photos": [
+   35
+  ],
+  "caption": "A SPORTS BAR"
+ },
+ {
+  "k": "l20",
+  "part": "p5",
+  "idx": 20,
+  "start": 78.333,
+  "dur": 4.533,
+  "photos": [
+   26
+  ],
+  "caption": "FREE STOCKED MINIBAR IN EVERY ROOM"
+ },
+ {
+  "k": "l21",
+  "part": "p6",
+  "idx": 21,
+  "start": 82.867,
+  "dur": 1.8,
+  "photos": [
+   2
+  ],
+  "caption": "WHERE YOU'LL SLEEP"
+ },
+ {
+  "k": "l22",
+  "part": "p6",
+  "idx": 22,
+  "start": 84.667,
+  "dur": 4.567,
+  "photos": [
+   13,
+   57
+  ],
+  "caption": "620 ROOMS \u00b7 BALCONY OR PATIO"
+ },
+ {
+  "k": "l23",
+  "part": "p6",
+  "idx": 23,
+  "start": 89.233,
+  "dur": 5.667,
+  "photos": [
+   59,
+   63
+  ],
+  "caption": "SITTING AREA \u00b7 MINIBAR \u00b7 24-HOUR ROOM SERVICE"
+ },
+ {
+  "k": "l24",
+  "part": "p6",
+  "idx": 24,
+  "start": 94.9,
+  "dur": 3.067,
+  "photos": [
+   22,
+   28
+  ],
+  "caption": "TROPICAL VIEW \u00b7 POOL WALK-OUT"
+ },
+ {
+  "k": "l25",
+  "part": "p7",
+  "idx": 25,
+  "start": 97.967,
+  "dur": 5.333,
+  "photos": [
+   54,
+   55
+  ],
+  "caption": "TURKISH BATH \u00b7 MASSAGE \u00b7 REFLEXOLOGY"
+ },
+ {
+  "k": "l26",
+  "part": "p7",
+  "idx": 26,
+  "start": 103.3,
+  "dur": 2.1,
+  "photos": [
+   3
+  ],
+  "caption": "SPA BY RESERVATION"
+ },
+ {
+  "k": "l27",
+  "part": "p7",
+  "idx": 27,
+  "start": 105.4,
+  "dur": 4.067,
+  "photos": [
+   5
+  ],
+  "caption": "GYM \u00b7 SNORKELING \u00b7 KAYAKING"
+ },
+ {
+  "k": "l28",
+  "part": "p7",
+  "idx": 28,
+  "start": 109.467,
+  "dur": 3.633,
+  "photos": [
+   18
+  ],
+  "caption": "FREE PARKING \u00b7 SELF + VALET"
+ },
+ {
+  "k": "l29",
+  "part": "p8",
+  "idx": 29,
+  "start": 113.1,
+  "dur": 5.567,
+  "photos": [
+   8
+  ],
+  "caption": "UVERO ALTO \u00b7 WATER PARK 7 MIN BY CAR"
+ },
+ {
+  "k": "l30",
+  "part": "p8",
+  "idx": 30,
+  "start": 118.667,
+  "dur": 3.667,
+  "photos": [
+   24
+  ],
+  "caption": "AIRPORT ABOUT 41 MIN BY CAR"
+ },
+ {
+  "k": "l31",
+  "part": "p9",
+  "idx": 31,
+  "start": 122.333,
+  "dur": 1.833,
+  "photos": [
+   64
+  ],
+  "caption": "WHAT DO GUESTS MAKE OF IT?"
+ },
+ {
+  "k": "l32",
+  "part": "p9",
+  "idx": 32,
+  "start": 124.167,
+  "dur": 4.633,
+  "photos": [
+   65
+  ],
+  "caption": "8.8 / 10 \u00b7 NEARLY 1,700 RATINGS"
+ },
+ {
+  "k": "l33",
+  "part": "p9",
+  "idx": 33,
+  "start": 128.8,
+  "dur": 3.933,
+  "photos": [
+   67
+  ],
+  "caption": "FRIENDLY STAFF \u00b7 CLEAN ROOMS \u00b7 POOL"
+ },
+ {
+  "k": "l34",
+  "part": "p9",
+  "idx": 34,
+  "start": 132.733,
+  "dur": 3.267,
+  "photos": [
+   25
+  ],
+  "caption": "BEACH \u00b7 SWIM-UP BAR"
+ },
+ {
+  "k": "l35",
+  "part": "p10",
+  "idx": 35,
+  "start": 136.0,
+  "dur": 1.8,
+  "photos": [
+   29
+  ],
+  "caption": "A FEW TIPS"
+ },
+ {
+  "k": "l36",
+  "part": "p10",
+  "idx": 36,
+  "start": 137.8,
+  "dur": 3.767,
+  "photos": [
+   61
+  ],
+  "caption": "BOOK SPA TREATMENTS AHEAD"
+ },
+ {
+  "k": "l37",
+  "part": "p10",
+  "idx": 37,
+  "start": 141.567,
+  "dur": 3.933,
+  "photos": [
+   19
+  ],
+  "caption": "GOVERNMENT ID + CARD \u00b7 NO CASH"
+ },
+ {
+  "k": "l38",
+  "part": "p10",
+  "idx": 38,
+  "start": 145.5,
+  "dur": 2.867,
+  "photos": [
+   33
+  ],
+  "caption": "41 MIN FROM THE AIRPORT"
+ },
+ {
+  "k": "l39",
+  "part": "p10",
+  "idx": 39,
+  "start": 148.367,
+  "dur": 5.2,
+  "photos": [
+   14
+  ],
+  "caption": "TRY EACH RESTAURANT"
+ },
+ {
+  "k": "l40",
+  "part": "p11",
+  "idx": 40,
+  "start": 153.567,
+  "dur": 4.633,
+  "photos": [
+   49
+  ],
+  "caption": "LAZY RIVER \u00b7 SWIM-UP BAR \u00b7 BEACH"
+ },
+ {
+  "k": "l41",
+  "part": "p11",
+  "idx": 41,
+  "start": 158.2,
+  "dur": 2.833,
+  "photos": [
+   6
+  ],
+  "caption": "LINK IN THE DESCRIPTION"
+ }
+]

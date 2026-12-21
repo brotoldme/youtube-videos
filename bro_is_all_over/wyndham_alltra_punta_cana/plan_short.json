@@ -1,0 +1,92 @@
+[
+ {
+  "k": "s00",
+  "part": "short",
+  "idx": 0,
+  "start": 0.0,
+  "dur": 7.2,
+  "photos": [
+   1
+  ],
+  "caption": "POOL AROUND A PALM ISLAND \u00b7 LAZY RIVER \u00b7 SWIM-UP BAR"
+ },
+ {
+  "k": "s01",
+  "part": "short",
+  "idx": 1,
+  "start": 7.2,
+  "dur": 3.867,
+  "photos": [
+   4
+  ],
+  "caption": "PUNTA CANA \u00b7 DOMINICAN REPUBLIC"
+ },
+ {
+  "k": "s02",
+  "part": "short",
+  "idx": 2,
+  "start": 11.067,
+  "dur": 4.233,
+  "photos": [
+   38,
+   44
+  ],
+  "caption": "FREE WATER PARK ACCESS \u00b7 WATERSLIDE"
+ },
+ {
+  "k": "s03",
+  "part": "short",
+  "idx": 3,
+  "start": 15.3,
+  "dur": 2.3,
+  "photos": [
+   12
+  ],
+  "caption": "SWIM-UP BAR"
+ },
+ {
+  "k": "s04",
+  "part": "short",
+  "idx": 4,
+  "start": 17.6,
+  "dur": 3.033,
+  "photos": [
+   16,
+   66
+  ],
+  "caption": "RESTAURANTS \u00b7 SHOWS \u00b7 GYM"
+ },
+ {
+  "k": "s05",
+  "part": "short",
+  "idx": 5,
+  "start": 20.633,
+  "dur": 2.567,
+  "photos": [
+   41
+  ],
+  "caption": "GUESTS RATE IT 8.8 / 10"
+ },
+ {
+  "k": "s06",
+  "part": "short",
+  "idx": 6,
+  "start": 23.2,
+  "dur": 2.4,
+  "photos": [
+   30
+  ],
+  "caption": "AIRPORT ABOUT 41 MIN AWAY"
+ },
+ {
+  "k": "s07",
+  "part": "short",
+  "idx": 7,
+  "start": 25.6,
+  "dur": 3.867,
+  "photos": [
+   6
+  ],
+  "caption": "FULL TOUR ON MY CHANNEL"
+ }
+]
