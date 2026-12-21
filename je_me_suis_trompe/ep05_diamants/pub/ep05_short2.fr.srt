@@ -1,41 +1,41 @@
 1
-00:00:00,000 --> 00:00:05,990
-En quinze cent trente-six, Jacques Cartier enlève dix personnes de Stadaconé et les emmène en France.
+00:00:00,000 --> 00:00:05,930
+En 1536, Jacques Cartier enlève dix personnes de Stadaconé et les emmène en France.
 
 2
 00:00:05,960 --> 00:00:08,230
 Pas une seule ne reviendra chez elle.
 
 3
-00:00:08,320 --> 00:00:10,550
+00:00:08,320 --> 00:00:10,410
 Il y a Donnacona, leur chef.
 
 4
-00:00:10,440 --> 00:00:16,790
+00:00:10,440 --> 00:00:16,690
 Le roi veut l'entendre de ses propres oreilles, et Donnacona lui parle d'un royaume rempli d'or et de rubis.
 
 5
-00:00:16,720 --> 00:00:19,270
+00:00:16,720 --> 00:00:19,170
 Un royaume qu'on ne trouvera jamais.
 
 6
-00:00:19,200 --> 00:00:22,310
+00:00:19,200 --> 00:00:22,210
 Mais son village, lui, il ne le reverra jamais.
 
 7
-00:00:22,240 --> 00:00:25,430
+00:00:22,240 --> 00:00:25,290
 Il meurt en France, comme presque tous les autres.
 
 8
-00:00:25,320 --> 00:00:30,950
-Quand Cartier revient, en quinze cent quarante et un, les gens de Stadaconé demandent où sont leurs proches.
+00:00:25,320 --> 00:00:30,810
+Quand Cartier revient, en 1541, les gens de Stadaconé demandent où sont leurs proches.
 
 9
-00:00:30,840 --> 00:00:35,030
+00:00:30,840 --> 00:00:34,890
 Sa réponse: les autres vivent là-bas comme de grands seigneurs.
 
 10
-00:00:34,920 --> 00:00:37,830
+00:00:34,920 --> 00:00:37,690
 Ce n'est pas vrai. Dix personnes sont parties.
 
 11
