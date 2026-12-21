@@ -1,0 +1,575 @@
+1
+00:00:00,000 --> 00:00:05,260
+Le vingt-neuf août dix-neuf cent sept, à
+midi seize, un télégramme part de New York:
+
+2
+00:00:05,280 --> 00:00:07,700
+arrêtez les travaux sur le pont de Québec.
+
+3
+00:00:07,720 --> 00:00:12,200
+Il arrive au siège de l'entreprise,
+en Pennsylvanie, à treize heures quinze.
+
+4
+00:00:12,220 --> 00:00:14,700
+Personne ne le transmet au chantier.
+
+5
+00:00:14,760 --> 00:00:17,620
+À dix-sept heures trente, le pont s'écroule.
+
+6
+00:00:17,640 --> 00:00:19,860
+Soixante-quinze hommes meurent.
+
+7
+00:00:19,880 --> 00:00:24,180
+Voici l'histoire du plus grand pont du
+monde, et de la phrase qu'il répétait depuis
+
+8
+00:00:24,200 --> 00:00:29,580
+des mois: je plie. Personne n'a
+su, ou voulu, l'entendre à temps.
+
+9
+00:00:29,600 --> 00:00:33,060
+À la fin du dix-neuvième
+siècle, Québec a un problème.
+
+10
+00:00:33,080 --> 00:00:36,980
+La ville est sur la rive nord, et le
+chemin de fer est sur la rive sud.
+
+11
+00:00:37,000 --> 00:00:39,420
+Entre les deux, le fleuve Saint-Laurent.
+
+12
+00:00:39,440 --> 00:00:41,567
+L'été, on traverse en traversier.
+
+13
+00:00:41,587 --> 00:00:43,780
+L'hiver, sur le pont de glace.
+
+14
+00:00:43,800 --> 00:00:47,020
+Alors on veut un pont.
+Pas un pont ordinaire.
+
+15
+00:00:47,040 --> 00:00:51,460
+Le plus long du monde, avec une portée
+plus grande que celle du célèbre pont du
+
+16
+00:00:51,480 --> 00:00:56,580
+Forth, en Écosse. En mille huit cent
+quatre-vingt-sept, la compagnie choisit l'emplacement,
+
+17
+00:00:56,600 --> 00:01:00,260
+à quelque distance de Québec et de
+Lévis, parce que c'est moins cher.
+
+18
+00:01:00,280 --> 00:01:04,660
+Le deux octobre dix-neuf cent, le premier
+ministre Wilfrid Laurier pose la pierre
+
+19
+00:01:04,680 --> 00:01:09,780
+angulaire. Pour guider le projet, la
+compagnie fait appel à un Américain, Theodore
+
+20
+00:01:09,800 --> 00:01:12,313
+Cooper. Il a environ soixante ans.
+
+21
+00:01:12,333 --> 00:01:15,500
+C'est l'un des ingénieurs de ponts
+les plus réputés de son temps.
+
+22
+00:01:15,520 --> 00:01:17,620
+On le décrit comme un homme fier.
+
+23
+00:01:17,640 --> 00:01:21,660
+Arrogant, même. Cooper recommande
+un pont en porte-à-faux.
+
+24
+00:01:21,680 --> 00:01:25,660
+Deux grands bras de métal qui avancent
+chacun au-dessus de l'eau, et qui soutiennent
+
+25
+00:01:25,680 --> 00:01:27,780
+entre eux une travée suspendue.
+
+26
+00:01:27,800 --> 00:01:30,900
+Et puis, il y a une décision
+qui va tout changer.
+
+27
+00:01:30,920 --> 00:01:35,060
+Pour économiser sur les piliers, la portée
+principale passe d'environ quatre cent
+
+28
+00:01:35,080 --> 00:01:37,980
+quatre-vingt-dix mètres
+à cinq cent cinquante.
+
+29
+00:01:38,000 --> 00:01:39,940
+C'est une bonne idée sur le papier.
+
+30
+00:01:39,960 --> 00:01:42,860
+Mais un pont plus long
+est un pont plus lourd.
+
+31
+00:01:42,880 --> 00:01:46,980
+Et le poids du pont, c'est la première
+chose que l'acier doit porter, avant même
+
+32
+00:01:47,000 --> 00:01:51,260
+les trains. Or les calculs du poids
+restent ceux de l'ancienne portée.
+
+33
+00:01:51,280 --> 00:01:56,220
+Résultat: la structure réelle pèse environ
+dix-huit pour cent de plus que prévu.
+
+34
+00:01:56,240 --> 00:02:00,460
+Quand quelqu'un s'en rend compte, une
+bonne partie de l'acier est déjà fabriquée.
+
+35
+00:02:00,480 --> 00:02:03,900
+Cooper estime que les efforts
+augmentent d'environ sept pour cent.
+
+36
+00:02:03,920 --> 00:02:06,220
+Il juge que le projet tient encore.
+
+37
+00:02:06,240 --> 00:02:10,740
+Il y a aussi autre chose. Cooper accepte
+des contraintes dans l'acier près d'un
+
+38
+00:02:10,760 --> 00:02:13,140
+tiers plus élevées que
+l'usage de l'époque.
+
+39
+00:02:13,160 --> 00:02:15,100
+Il fait confiance à ses chiffres.
+
+40
+00:02:15,120 --> 00:02:19,300
+Et à ses collègues de la Phoenix Bridge,
+l'entreprise qui construit l'ouvrage.
+
+41
+00:02:19,320 --> 00:02:21,260
+Surtout, il n'est pas sur place.
+
+42
+00:02:21,280 --> 00:02:24,420
+Il est à New York, à plus
+de huit cents kilomètres.
+
+43
+00:02:24,440 --> 00:02:27,860
+Sa santé est fragile, et il
+a cessé d'aller au chantier.
+
+44
+00:02:27,880 --> 00:02:32,287
+Il compte sur un jeune inspecteur,
+Norman McLure, pour être ses yeux.
+
+45
+00:02:32,307 --> 00:02:36,740
+Pendant ce temps, à Québec, les bras
+du pont s'étirent au-dessus du fleuve.
+
+46
+00:02:36,760 --> 00:02:39,340
+Et très tôt, quelque chose cloche.
+
+47
+00:02:39,400 --> 00:02:44,020
+Début juin, une des grandes pièces comprimées
+du bras sud est courbée d'un ou deux
+
+48
+00:02:44,040 --> 00:02:48,020
+millimètres. À la fin de
+juin, dix-neuf millimètres.
+
+49
+00:02:48,040 --> 00:02:50,540
+À la fin d'août, cinquante-sept.
+
+50
+00:02:50,560 --> 00:02:52,900
+McLure le voit. Il le signale.
+
+51
+00:02:52,920 --> 00:02:57,700
+Les travaux continuent. Le vingt-sept
+août, un contremaître remarque la courbure
+
+52
+00:02:57,720 --> 00:03:01,060
+et suspend le travail.
+Le lendemain, il reprend.
+
+53
+00:03:01,080 --> 00:03:04,500
+Il a peur que les ouvriers,
+inquiets, quittent le chantier.
+
+54
+00:03:04,520 --> 00:03:09,140
+Le vingt-huit, McLure part pour New York,
+pour parler à Cooper en personne.
+
+55
+00:03:09,160 --> 00:03:11,860
+Le vingt-neuf au matin, il est devant lui.
+
+56
+00:03:11,880 --> 00:03:14,740
+Cette fois, Cooper s'inquiète pour de bon.
+
+57
+00:03:14,760 --> 00:03:19,780
+À midi seize, il fait envoyer le
+télégramme: plus aucune charge sur le pont.
+
+58
+00:03:19,800 --> 00:03:23,780
+Mais le message arrive à treize heures
+quinze, et il reste sur un bureau.
+
+59
+00:03:23,800 --> 00:03:28,100
+À dix-sept heures trente, quatre-vingt-six
+hommes sont encore sur la structure.
+
+60
+00:03:28,120 --> 00:03:30,340
+Des touristes viennent de quitter le pont.
+
+61
+00:03:30,360 --> 00:03:32,873
+La grande pièce du bras sud cède.
+
+62
+00:03:32,893 --> 00:03:37,820
+Puis la voisine. Et en une quinzaine de
+secondes, toute la moitié sud de l'ouvrage,
+
+63
+00:03:37,840 --> 00:03:42,260
+avec la partie de la travée centrale
+déjà montée, s'écroule dans le fleuve.
+
+64
+00:03:42,280 --> 00:03:47,060
+À dix kilomètres de là, à Québec, des
+gens croient à un tremblement de terre.
+
+65
+00:03:47,080 --> 00:03:49,060
+Soixante-quinze hommes meurent.
+
+66
+00:03:49,080 --> 00:03:53,460
+Onze seulement survivent. Certains
+sont écrasés par l'acier tordu.
+
+67
+00:03:53,480 --> 00:03:55,500
+D'autres sont tués par la chute.
+
+68
+00:03:55,520 --> 00:03:58,700
+D'autres se noient avant que
+les bateaux de secours arrivent.
+
+69
+00:03:58,720 --> 00:04:03,220
+Le chronométreur, lui, s'en sort de
+justesse, au moment où la dernière poutre se
+
+70
+00:04:03,240 --> 00:04:08,260
+brise derrière lui. Parmi les morts,
+trente-trois viennent de Kahnawake, la communauté
+
+71
+00:04:08,280 --> 00:04:13,140
+mohawk au sud de Montréal. Ils étaient
+des monteurs d'acier réputés, de ceux qui
+
+72
+00:04:13,160 --> 00:04:17,300
+marchent sur les poutres à des hauteurs
+que presque personne n'ose affronter.
+
+73
+00:04:17,320 --> 00:04:19,340
+Plus des deux tiers étaient mariés.
+
+74
+00:04:19,360 --> 00:04:22,900
+Ils laissent vingt-quatre veuves
+et des dizaines d'enfants.
+
+75
+00:04:22,920 --> 00:04:24,900
+Une commission royale enquête.
+
+76
+00:04:24,920 --> 00:04:29,220
+Sa conclusion est nette: ce sont les
+grandes pièces comprimées du bras d'ancrage
+
+77
+00:04:29,240 --> 00:04:32,620
+qui ont cédé, à cause d'une
+conception défectueuse.
+
+78
+00:04:32,640 --> 00:04:37,060
+Le projet de ces pièces a été dessiné par
+Peter Szlapka, ingénieur de la Phoenix
+
+79
+00:04:37,080 --> 00:04:39,380
+Bridge, et approuvé par Cooper.
+
+80
+00:04:39,400 --> 00:04:42,100
+La commission parle d'erreurs de jugement.
+
+81
+00:04:42,120 --> 00:04:44,380
+Des historiens ajoutent une nuance.
+
+82
+00:04:44,400 --> 00:04:47,060
+Désigner deux ou trois
+hommes ne suffit pas.
+
+83
+00:04:47,080 --> 00:04:50,740
+Les erreurs venaient aussi de la
+manière dont le projet fonctionnait.
+
+84
+00:04:50,760 --> 00:04:52,980
+Un grand ingénieur à distance.
+
+85
+00:04:53,000 --> 00:04:55,380
+Un chantier qui n'ose pas le contredire.
+
+86
+00:04:55,400 --> 00:04:59,273
+Et chacun qui suppose que quelqu'un
+d'autre va arrêter les travaux.
+
+87
+00:04:59,293 --> 00:05:01,460
+C'est la vraie erreur de cette histoire.
+
+88
+00:05:01,480 --> 00:05:03,260
+Pas seulement un chiffre faux.
+
+89
+00:05:03,280 --> 00:05:07,020
+Une chaîne où l'alerte arrive
+toujours une journée trop tard.
+
+90
+00:05:07,040 --> 00:05:10,700
+Après la catastrophe, le gouvernement
+fédéral reprend le projet.
+
+91
+00:05:10,720 --> 00:05:14,500
+On refait la conception, avec
+des bras beaucoup plus massifs.
+
+92
+00:05:14,520 --> 00:05:17,140
+En mille neuf cent treize,
+les travaux reprennent.
+
+93
+00:05:17,160 --> 00:05:18,980
+Il reste la travée centrale.
+
+94
+00:05:19,000 --> 00:05:23,140
+Elle est construite à part, dans l'anse
+de Sillery, de mai à juillet mille neuf
+
+95
+00:05:23,160 --> 00:05:26,580
+cent seize. Elle pèse
+plus de cinq mille tonnes.
+
+96
+00:05:26,600 --> 00:05:30,820
+Le onze septembre, on la remorque jusqu'au
+pont, et on commence à la hisser avec
+
+97
+00:05:30,840 --> 00:05:34,380
+des vérins. Beaucoup d'ingénieurs
+sont à bord pour observer.
+
+98
+00:05:34,400 --> 00:05:36,687
+Puis ils redescendent pendant une pause.
+
+99
+00:05:36,707 --> 00:05:40,300
+Quelques minutes plus tard,
+une pièce d'acier moulé cède.
+
+100
+00:05:40,320 --> 00:05:43,820
+La travée glisse de ses appuis
+et tombe dans le fleuve.
+
+101
+00:05:43,840 --> 00:05:49,020
+Treize hommes meurent. On parlera longtemps
+de la malédiction du pont de Québec.
+
+102
+00:05:49,040 --> 00:05:51,940
+Cette travée repose encore
+au fond du Saint-Laurent.
+
+103
+00:05:51,960 --> 00:05:53,580
+On en fabrique une nouvelle.
+
+104
+00:05:53,600 --> 00:05:58,100
+Cette fois, elle est hissée avec succès,
+en septembre mille neuf cent dix-sept.
+
+105
+00:05:58,120 --> 00:06:00,340
+Le premier train traverse en octobre.
+
+106
+00:06:00,360 --> 00:06:04,500
+L'inauguration officielle a lieu en août
+mille neuf cent dix-neuf, en présence
+
+107
+00:06:04,520 --> 00:06:07,460
+du prince de Galles,
+le futur Édouard huit.
+
+108
+00:06:07,480 --> 00:06:09,620
+Le pont existe encore aujourd'hui.
+
+109
+00:06:09,640 --> 00:06:14,020
+Il reste le pont en porte-à-faux le plus long
+du monde, avec ses cinq cent quarante-neuf
+
+110
+00:06:14,040 --> 00:06:18,460
+mètres. Chaque jour, des milliers de
+véhicules et des trains l'empruntent.
+
+111
+00:06:18,480 --> 00:06:20,900
+Et il y a une légende qui l'accompagne.
+
+112
+00:06:20,920 --> 00:06:24,820
+On raconte que les ingénieurs canadiens
+portent un anneau de fer parce que les
+
+113
+00:06:24,840 --> 00:06:28,500
+premiers anneaux auraient été faits
+avec l'acier du pont effondré.
+
+114
+00:06:28,520 --> 00:06:33,220
+C'est faux. Les premiers anneaux étaient
+en fer, remis lors d'une cérémonie imaginée
+
+115
+00:06:33,240 --> 00:06:36,980
+en mille neuf cent vingt-deux par le
+professeur Herbert Haultain, avec l'aide de
+
+116
+00:06:37,000 --> 00:06:41,860
+l'écrivain Rudyard Kipling. Haultain avait
+été profondément marqué par la catastrophe
+
+117
+00:06:41,880 --> 00:06:46,100
+de dix-neuf cent sept. Mais la
+légende dit quelque chose de vrai.
+
+118
+00:06:46,120 --> 00:06:51,220
+Cette année-là, une profession entière
+a compris qu'un calcul faux, ça tue.
+
+119
+00:06:51,240 --> 00:06:56,420
+Et qu'un ingénieur doit pouvoir dire stop,
+avant que le pont ne le dise à sa place.
+
+120
+00:06:56,440 --> 00:07:00,900
+Alors, la prochaine fois que vous traversez
+le pont de Québec, pensez à McLure.
+
+121
+00:07:00,920 --> 00:07:03,340
+Il avait vu. Il avait mesuré.
+
+122
+00:07:03,360 --> 00:07:08,260
+Il avait prévenu. Le pont est tombé,
+non pas parce que personne ne savait.
+
+123
+00:07:08,280 --> 00:07:11,300
+Mais parce que le mot
+stop est arrivé trop tard.

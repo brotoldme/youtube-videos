@@ -1,0 +1,539 @@
+1
+00:00:00,000 --> 00:00:05,280
+On August twenty-ninth, nineteen oh seven, at sixteen
+minutes past noon, a telegram leaves New York:
+
+2
+00:00:05,300 --> 00:00:07,560
+stop work on the Quebec Bridge.
+
+3
+00:00:07,580 --> 00:00:12,240
+It reaches the company's headquarters in
+Pennsylvania at one fifteen.
+
+4
+00:00:12,260 --> 00:00:14,760
+Nobody passes it on to the construction
+site.
+
+5
+00:00:14,780 --> 00:00:17,640
+At five thirty, the bridge collapses.
+
+6
+00:00:17,660 --> 00:00:19,880
+Seventy-five men die.
+
+7
+00:00:19,900 --> 00:00:25,160
+This is the story of the longest bridge in the world, and of
+the sentence it had been repeating for months:
+
+8
+00:00:25,180 --> 00:00:29,600
+I am bending. Nobody could hear it in
+time, or nobody wanted to.
+
+9
+00:00:29,620 --> 00:00:33,080
+At the end of the nineteenth century,
+Quebec City has a problem.
+
+10
+00:00:33,100 --> 00:00:37,000
+The city sits on the north shore, and the
+railway runs along the south shore.
+
+11
+00:00:37,020 --> 00:00:39,440
+Between them, the Saint Lawrence River.
+
+12
+00:00:39,460 --> 00:00:41,590
+In summer, people cross by ferry.
+
+13
+00:00:41,610 --> 00:00:43,800
+In winter, over the ice bridge.
+
+14
+00:00:43,820 --> 00:00:47,040
+So they want a bridge. Not an ordinary
+bridge.
+
+15
+00:00:47,060 --> 00:00:53,160
+The longest in the world, with a span greater than that of
+the famous Forth Bridge in Scotland.
+
+16
+00:00:53,180 --> 00:01:00,280
+In eighteen eighty-seven, the company picks the site, some
+distance from Quebec City and Lévis, because it costs less.
+
+17
+00:01:00,300 --> 00:01:05,720
+On October second, nineteen hundred, Prime Minister Wilfrid
+Laurier lays the cornerstone.
+
+18
+00:01:05,740 --> 00:01:10,600
+To guide the project, the company brings
+in an American, Theodore Cooper.
+
+19
+00:01:10,620 --> 00:01:12,330
+He is about sixty years old.
+
+20
+00:01:12,350 --> 00:01:15,520
+He is one of the most respected bridge
+engineers of his time.
+
+21
+00:01:15,540 --> 00:01:17,640
+People describe him as a proud man.
+
+22
+00:01:17,660 --> 00:01:21,680
+Even arrogant. Cooper recommends a
+cantilever bridge.
+
+23
+00:01:21,700 --> 00:01:27,800
+Two great steel arms that each reach out over the water, and
+hold a suspended span between them.
+
+24
+00:01:27,820 --> 00:01:30,920
+And then comes a decision that will change
+everything.
+
+25
+00:01:30,940 --> 00:01:38,000
+To save on piers, the main span grows from about four
+hundred and ninety meters to five hundred and fifty.
+
+26
+00:01:38,020 --> 00:01:42,880
+It is a good idea on paper. But a longer
+bridge is a heavier bridge.
+
+27
+00:01:42,900 --> 00:01:47,960
+And the weight of the bridge is the first thing the steel
+has to carry, before the trains.
+
+28
+00:01:47,980 --> 00:01:51,280
+But the weight calculations stay those of
+the old span.
+
+29
+00:01:51,300 --> 00:01:56,240
+The result: the real structure weighs
+about eighteen percent more than planned.
+
+30
+00:01:56,260 --> 00:02:00,480
+When someone notices, a good part of the
+steel has already been made.
+
+31
+00:02:00,500 --> 00:02:03,920
+Cooper estimates the stresses rise by
+about seven percent.
+
+32
+00:02:03,940 --> 00:02:06,240
+He judges that the design still holds.
+
+33
+00:02:06,260 --> 00:02:07,960
+There is something else.
+
+34
+00:02:07,980 --> 00:02:13,160
+Cooper accepts stresses in the steel about
+a third higher than was usual at the time.
+
+35
+00:02:13,180 --> 00:02:15,120
+He trusts his numbers.
+
+36
+00:02:15,140 --> 00:02:19,320
+And his colleagues at Phoenix Bridge, the
+company building the structure.
+
+37
+00:02:19,340 --> 00:02:21,280
+Above all, he is not on site.
+
+38
+00:02:21,300 --> 00:02:24,440
+He is in New York, more than eight hundred
+kilometers away.
+
+39
+00:02:24,460 --> 00:02:27,880
+His health is fragile, and he has stopped
+visiting the site.
+
+40
+00:02:27,900 --> 00:02:32,310
+He relies on a young inspector, Norman
+McLure, to be his eyes.
+
+41
+00:02:32,330 --> 00:02:36,760
+Meanwhile, in Quebec, the arms of the
+bridge stretch out above the river.
+
+42
+00:02:36,780 --> 00:02:39,400
+And very early on, something is wrong.
+
+43
+00:02:39,420 --> 00:02:45,120
+In early June, one of the big compression members of the
+south arm is bent by one or two millimeters.
+
+44
+00:02:45,140 --> 00:02:48,040
+By the end of June, nineteen millimeters.
+
+45
+00:02:48,060 --> 00:02:50,560
+By the end of August, fifty-seven.
+
+46
+00:02:50,580 --> 00:02:54,560
+McLure sees it. He reports it. The work
+goes on.
+
+47
+00:02:54,580 --> 00:02:59,200
+On August twenty-seventh, a foreman
+notices the bend and halts the work.
+
+48
+00:02:59,220 --> 00:03:01,080
+The next day, it starts again.
+
+49
+00:03:01,100 --> 00:03:04,520
+He fears that the workers, frightened,
+will leave the site.
+
+50
+00:03:04,540 --> 00:03:09,160
+On the twenty-eighth, McLure leaves for
+New York, to speak to Cooper in person.
+
+51
+00:03:09,180 --> 00:03:11,880
+On the morning of the twenty-ninth, he is
+standing in front of him.
+
+52
+00:03:11,900 --> 00:03:14,760
+This time, Cooper is truly worried.
+
+53
+00:03:14,780 --> 00:03:17,720
+At sixteen minutes past noon, he has a
+telegram sent:
+
+54
+00:03:17,740 --> 00:03:19,800
+no more load on the bridge.
+
+55
+00:03:19,820 --> 00:03:23,800
+But the message arrives at one fifteen,
+and it sits on a desk.
+
+56
+00:03:23,820 --> 00:03:28,120
+At five thirty, eighty-six men are still
+on the structure.
+
+57
+00:03:28,140 --> 00:03:30,360
+Some tourists have just left the bridge.
+
+58
+00:03:30,380 --> 00:03:32,890
+The big member of the south arm gives way.
+
+59
+00:03:32,910 --> 00:03:34,080
+Then its neighbor.
+
+60
+00:03:34,100 --> 00:03:42,280
+And within about fifteen seconds, the whole south half of
+the structure, with the part of the central span already
+built, collapses into the river.
+
+61
+00:03:42,300 --> 00:03:47,080
+Ten kilometers away, in Quebec City,
+people think it is an earthquake.
+
+62
+00:03:47,100 --> 00:03:50,920
+Seventy-five men die. Only eleven survive.
+
+63
+00:03:50,940 --> 00:03:53,480
+Some are crushed by twisted steel.
+
+64
+00:03:53,500 --> 00:03:55,520
+Others are killed by the fall.
+
+65
+00:03:55,540 --> 00:03:58,720
+Others drown before the rescue boats
+arrive.
+
+66
+00:03:58,740 --> 00:04:04,720
+The timekeeper barely escapes, just as the
+last beam breaks behind him.
+
+67
+00:04:04,740 --> 00:04:10,240
+Among the dead, thirty-three come from Kahnawake, the Mohawk
+community south of Montreal.
+
+68
+00:04:10,260 --> 00:04:17,320
+They were renowned steel erectors, the kind who walk on
+beams at heights that almost no one dares to face.
+
+69
+00:04:17,340 --> 00:04:19,360
+More than two thirds were married.
+
+70
+00:04:19,380 --> 00:04:22,920
+They leave twenty-four widows and dozens
+of children.
+
+71
+00:04:22,940 --> 00:04:24,920
+A royal commission investigates.
+
+72
+00:04:24,940 --> 00:04:26,600
+Its conclusion is clear:
+
+73
+00:04:26,620 --> 00:04:32,640
+the great compression members of the anchor arm failed,
+because of a faulty design.
+
+74
+00:04:32,660 --> 00:04:39,400
+The design of these members was drawn by Peter Szlapka, an
+engineer at Phoenix Bridge, and approved by Cooper.
+
+75
+00:04:39,420 --> 00:04:42,120
+The commission speaks of errors of
+judgment.
+
+76
+00:04:42,140 --> 00:04:47,080
+Historians add a nuance. Naming two or
+three men is not enough.
+
+77
+00:04:47,100 --> 00:04:50,760
+The errors also came from the way the
+project worked.
+
+78
+00:04:50,780 --> 00:04:53,000
+A great engineer at a distance.
+
+79
+00:04:53,020 --> 00:04:55,400
+A site that does not dare contradict him.
+
+80
+00:04:55,420 --> 00:04:59,290
+And everyone assuming that someone else
+will stop the work.
+
+81
+00:04:59,310 --> 00:05:01,480
+That is the real mistake in this story.
+
+82
+00:05:01,500 --> 00:05:03,280
+Not just a wrong number.
+
+83
+00:05:03,300 --> 00:05:07,040
+A chain where the warning always arrives a
+day too late.
+
+84
+00:05:07,060 --> 00:05:10,720
+After the disaster, the federal government
+takes over the project.
+
+85
+00:05:10,740 --> 00:05:14,520
+The design is redone, with much more
+massive arms.
+
+86
+00:05:14,540 --> 00:05:17,160
+In nineteen thirteen, work resumes.
+
+87
+00:05:17,180 --> 00:05:19,000
+The central span remains.
+
+88
+00:05:19,020 --> 00:05:24,160
+It is built separately, in Sillery Cove,
+from May to July nineteen sixteen.
+
+89
+00:05:24,180 --> 00:05:26,600
+It weighs more than five thousand tons.
+
+90
+00:05:26,620 --> 00:05:31,800
+On September eleventh, it is towed to the
+bridge, and lifting begins with jacks.
+
+91
+00:05:31,820 --> 00:05:34,400
+Many engineers are on board to observe.
+
+92
+00:05:34,420 --> 00:05:36,710
+Then they climb down during a break.
+
+93
+00:05:36,730 --> 00:05:40,320
+A few minutes later, a piece of cast steel
+gives way.
+
+94
+00:05:40,340 --> 00:05:43,840
+The span slips off its supports and falls
+into the river.
+
+95
+00:05:43,860 --> 00:05:45,480
+Thirteen men die.
+
+96
+00:05:45,500 --> 00:05:49,040
+People will talk for a long time about the
+curse of the Quebec Bridge.
+
+97
+00:05:49,060 --> 00:05:51,960
+That span still rests on the bottom of the
+Saint Lawrence.
+
+98
+00:05:51,980 --> 00:05:53,600
+A new one is built.
+
+99
+00:05:53,620 --> 00:05:58,120
+This time, it is lifted successfully, in
+September nineteen seventeen.
+
+100
+00:05:58,140 --> 00:06:00,360
+The first train crosses in October.
+
+101
+00:06:00,380 --> 00:06:07,480
+The official opening takes place in August nineteen
+nineteen, in the presence of the Prince of Wales, the future
+Edward the Eighth.
+
+102
+00:06:07,500 --> 00:06:09,640
+The bridge still stands today.
+
+103
+00:06:09,660 --> 00:06:14,800
+It remains the longest cantilever bridge in the world, at
+five hundred and forty-nine meters.
+
+104
+00:06:14,820 --> 00:06:18,480
+Every day, thousands of vehicles and
+trains cross it.
+
+105
+00:06:18,500 --> 00:06:20,920
+And there is a legend that goes with it.
+
+106
+00:06:20,940 --> 00:06:28,520
+The story goes that Canadian engineers wear an iron ring
+because the first rings were supposedly made from the steel
+of the collapsed bridge.
+
+107
+00:06:28,540 --> 00:06:29,400
+It is false.
+
+108
+00:06:29,420 --> 00:06:38,880
+The first rings were made of iron, handed out at a ceremony
+devised in nineteen twenty-two by Professor Herbert
+Haultain, with the help of the writer Rudyard Kipling.
+
+109
+00:06:38,900 --> 00:06:43,320
+Haultain had been deeply marked by the
+disaster of nineteen oh seven.
+
+110
+00:06:43,340 --> 00:06:46,120
+But the legend says something true.
+
+111
+00:06:46,140 --> 00:06:51,240
+That year, an entire profession understood
+that a wrong calculation kills.
+
+112
+00:06:51,260 --> 00:06:56,440
+And that an engineer must be able to say stop, before the
+bridge says it in his place.
+
+113
+00:06:56,460 --> 00:07:00,920
+So the next time you cross the Quebec
+Bridge, think of McLure.
+
+114
+00:07:00,940 --> 00:07:04,840
+He had seen. He had measured. He had
+warned.
+
+115
+00:07:04,860 --> 00:07:08,280
+The bridge fell, not because nobody knew.
+
+116
+00:07:08,300 --> 00:07:11,000
+But because the word stop arrived too
+late.
