@@ -1,0 +1,92 @@
+[
+ {
+  "k": "s00",
+  "part": "short",
+  "idx": 0,
+  "start": 0.0,
+  "dur": 6.033,
+  "photos": [
+   6
+  ],
+  "caption": "PRIVATE BEACH \u00b7 LAGOON POOL \u00b7 SWIM-UP BARS"
+ },
+ {
+  "k": "s01",
+  "part": "short",
+  "idx": 1,
+  "start": 6.033,
+  "dur": 4.267,
+  "photos": [
+   1
+  ],
+  "caption": "PUNTA CANA \u00b7 DOMINICAN REPUBLIC"
+ },
+ {
+  "k": "s02",
+  "part": "short",
+  "idx": 2,
+  "start": 10.3,
+  "dur": 3.233,
+  "photos": [
+   149,
+   51
+  ],
+  "caption": "FREE WATER PARK \u00b7 3 POOLS"
+ },
+ {
+  "k": "s03",
+  "part": "short",
+  "idx": 3,
+  "start": 13.533,
+  "dur": 2.3,
+  "photos": [
+   136
+  ],
+  "caption": "2 SWIM-UP BARS"
+ },
+ {
+  "k": "s04",
+  "part": "short",
+  "idx": 4,
+  "start": 15.833,
+  "dur": 3.467,
+  "photos": [
+   187,
+   87
+  ],
+  "caption": "7 RESTAURANTS \u00b7 NIGHTCLUB"
+ },
+ {
+  "k": "s05",
+  "part": "short",
+  "idx": 5,
+  "start": 19.3,
+  "dur": 2.033,
+  "photos": [
+   52
+  ],
+  "caption": "GUESTS RATE IT 8 / 10"
+ },
+ {
+  "k": "s06",
+  "part": "short",
+  "idx": 6,
+  "start": 21.333,
+  "dur": 2.367,
+  "photos": [
+   116
+  ],
+  "caption": "AIRPORT ABOUT 24 MIN AWAY"
+ },
+ {
+  "k": "s07",
+  "part": "short",
+  "idx": 7,
+  "start": 23.7,
+  "dur": 4.0,
+  "photos": [
+   4
+  ],
+  "caption": "FULL TOUR ON MY CHANNEL"
+ }
+]
