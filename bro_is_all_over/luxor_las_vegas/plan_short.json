@@ -1,0 +1,58 @@
+[
+ {
+  "k": "s00",
+  "part": "short",
+  "idx": 0,
+  "start": 0.0,
+  "dur": 3.0,
+  "photos": [
+   25
+  ],
+  "caption": "A GIANT PYRAMID IN LAS VEGAS"
+ },
+ {
+  "k": "s01",
+  "part": "short",
+  "idx": 1,
+  "start": 3.0,
+  "dur": 1.6,
+  "photos": [
+   26
+  ],
+  "caption": "LUXOR \u00b7 LAS VEGAS"
+ },
+ {
+  "k": "s02",
+  "part": "short",
+  "idx": 2,
+  "start": 4.6,
+  "dur": 7.033,
+  "photos": [
+   9,
+   5
+  ],
+  "caption": "10 RESTAURANTS \u00b7 1,100 SLOTS \u00b7 POOL"
+ },
+ {
+  "k": "s03",
+  "part": "short",
+  "idx": 3,
+  "start": 11.633,
+  "dur": 2.367,
+  "photos": [
+   43
+  ],
+  "caption": "GUESTS GIVE IT 7.8 / 10"
+ },
+ {
+  "k": "s04",
+  "part": "short",
+  "idx": 4,
+  "start": 14.0,
+  "dur": 3.933,
+  "photos": [
+   31
+  ],
+  "caption": "FULL TOUR ON MY CHANNEL"
+ }
+]

@@ -1,0 +1,382 @@
+[
+ {
+  "k": "l00",
+  "part": "p1",
+  "idx": 0,
+  "start": 0.0,
+  "dur": 3.567,
+  "photos": [
+   25
+  ],
+  "caption": "A GIANT PYRAMID \u00b7 A CASINO \u00b7 A POOL"
+ },
+ {
+  "k": "l01",
+  "part": "p1",
+  "idx": 1,
+  "start": 3.567,
+  "dur": 1.767,
+  "photos": [
+   26
+  ],
+  "caption": "LUXOR \u00b7 LAS VEGAS"
+ },
+ {
+  "k": "l02",
+  "part": "p1",
+  "idx": 2,
+  "start": 5.333,
+  "dur": 3.733,
+  "photos": [
+   5
+  ],
+  "caption": "POOL \u00b7 FOOD \u00b7 ROOMS \u00b7 AREA"
+ },
+ {
+  "k": "l03",
+  "part": "p1",
+  "idx": 3,
+  "start": 9.067,
+  "dur": 3.367,
+  "photos": [
+   1
+  ],
+  "caption": "STAY TO THE END \u00b7 WHAT GUESTS SAY"
+ },
+ {
+  "k": "l04",
+  "part": "p2",
+  "idx": 4,
+  "start": 12.433,
+  "dur": 2.167,
+  "photos": [
+   9
+  ],
+  "caption": "LET'S START WITH THE PYRAMID"
+ },
+ {
+  "k": "l05",
+  "part": "p2",
+  "idx": 5,
+  "start": 14.6,
+  "dur": 5.7,
+  "photos": [
+   12
+  ],
+  "caption": "4,397 ROOMS \u00b7 PYRAMID AND TOWER"
+ },
+ {
+  "k": "l06",
+  "part": "p2",
+  "idx": 6,
+  "start": 20.3,
+  "dur": 8.067,
+  "photos": [
+   13,
+   57
+  ],
+  "caption": "CASINO 120,000 SQ FT \u00b7 1,100 SLOTS \u00b7 62 TABLES"
+ },
+ {
+  "k": "l07",
+  "part": "p3",
+  "idx": 7,
+  "start": 28.367,
+  "dur": 5.633,
+  "photos": [
+   31,
+   45
+  ],
+  "caption": "A SEASONAL OUTDOOR POOL \u00b7 SUN LOUNGERS"
+ },
+ {
+  "k": "l08",
+  "part": "p3",
+  "idx": 8,
+  "start": 34.0,
+  "dur": 5.233,
+  "photos": [
+   6,
+   14,
+   4
+  ],
+  "caption": "CABANAS (FEE) \u00b7 2 HOT TUBS \u00b7 POOLSIDE BAR"
+ },
+ {
+  "k": "l09",
+  "part": "p4",
+  "idx": 9,
+  "start": 39.233,
+  "dur": 1.333,
+  "photos": [
+   28
+  ],
+  "caption": "TIME TO EAT"
+ },
+ {
+  "k": "l10",
+  "part": "p4",
+  "idx": 10,
+  "start": 40.567,
+  "dur": 5.067,
+  "photos": [
+   32,
+   20
+  ],
+  "caption": "10 RESTAURANTS \u00b7 2 COFFEE SHOPS \u00b7 4 BARS"
+ },
+ {
+  "k": "l11",
+  "part": "p4",
+  "idx": 11,
+  "start": 45.633,
+  "dur": 4.0,
+  "photos": [
+   29,
+   35
+  ],
+  "caption": "TENDER \u00b7 DIABLO'S CANTINA"
+ },
+ {
+  "k": "l12",
+  "part": "p4",
+  "idx": 12,
+  "start": 49.633,
+  "dur": 4.767,
+  "photos": [
+   49,
+   17
+  ],
+  "caption": "AURORA \u00b7 SNACK BAR AND DELI"
+ },
+ {
+  "k": "l13",
+  "part": "p5",
+  "idx": 13,
+  "start": 54.4,
+  "dur": 4.4,
+  "photos": [
+   37,
+   50
+  ],
+  "caption": "BREAKFAST 7 TO 11 AM (FEE)"
+ },
+ {
+  "k": "l14",
+  "part": "p5",
+  "idx": 14,
+  "start": 58.8,
+  "dur": 5.6,
+  "photos": [
+   48,
+   23
+  ],
+  "caption": "SPORTSBOOK \u00b7 HYPERX ARENA"
+ },
+ {
+  "k": "l15",
+  "part": "p6",
+  "idx": 15,
+  "start": 64.4,
+  "dur": 1.933,
+  "photos": [
+   41
+  ],
+  "caption": "WHERE YOU'LL SLEEP"
+ },
+ {
+  "k": "l16",
+  "part": "p6",
+  "idx": 16,
+  "start": 66.333,
+  "dur": 4.833,
+  "photos": [
+   61,
+   18
+  ],
+  "caption": "PYRAMID ROOMS \u00b7 TOWER ROOMS"
+ },
+ {
+  "k": "l17",
+  "part": "p6",
+  "idx": 17,
+  "start": 71.167,
+  "dur": 6.1,
+  "photos": [
+   43,
+   30
+  ],
+  "caption": "PYRAMID KING 420 SQ FT \u00b7 TOWER PREMIER KING 452"
+ },
+ {
+  "k": "l18",
+  "part": "p6",
+  "idx": 18,
+  "start": 77.267,
+  "dur": 5.0,
+  "photos": [
+   7,
+   47
+  ],
+  "caption": "TOWER ONE BEDROOM SUITE \u00b7 780 SQ FT"
+ },
+ {
+  "k": "l19",
+  "part": "p7",
+  "idx": 19,
+  "start": 82.267,
+  "dur": 5.8,
+  "photos": [
+   55,
+   19
+  ],
+  "caption": "PREMIUM BEDDING \u00b7 A/C \u00b7 SAFE \u00b7 50 INCH TV"
+ },
+ {
+  "k": "l20",
+  "part": "p7",
+  "idx": 20,
+  "start": 88.067,
+  "dur": 2.067,
+  "photos": [
+   3
+  ],
+  "caption": "DAILY HOUSEKEEPING"
+ },
+ {
+  "k": "l21",
+  "part": "p7",
+  "idx": 21,
+  "start": 90.133,
+  "dur": 3.033,
+  "photos": [
+   44,
+   58
+  ],
+  "caption": "CLEAN AND QUIET ROOMS"
+ },
+ {
+  "k": "l22",
+  "part": "p8",
+  "idx": 22,
+  "start": 93.167,
+  "dur": 4.767,
+  "photos": [
+   21,
+   15
+  ],
+  "caption": "FULL SERVICE SPA \u00b7 24 HOUR GYM"
+ },
+ {
+  "k": "l23",
+  "part": "p8",
+  "idx": 23,
+  "start": 97.933,
+  "dur": 6.1,
+  "photos": [
+   8,
+   16
+  ],
+  "caption": "CLOSE TO ALLEGIANT STADIUM \u00b7 MICHELOB ULTRA ARENA"
+ },
+ {
+  "k": "l24",
+  "part": "p9",
+  "idx": 24,
+  "start": 104.033,
+  "dur": 1.433,
+  "photos": [
+   59
+  ],
+  "caption": "WHAT DO GUESTS SAY?"
+ },
+ {
+  "k": "l25",
+  "part": "p9",
+  "idx": 25,
+  "start": 105.467,
+  "dur": 4.9,
+  "photos": [
+   60
+  ],
+  "caption": "7.8 / 10 \u00b7 MORE THAN 42,000 RATINGS"
+ },
+ {
+  "k": "l26",
+  "part": "p9",
+  "idx": 26,
+  "start": 110.367,
+  "dur": 4.233,
+  "photos": [
+   62,
+   10
+  ],
+  "caption": "BREAKFAST \u00b7 HELPFUL STAFF \u00b7 LOCATION"
+ },
+ {
+  "k": "l27",
+  "part": "p10",
+  "idx": 27,
+  "start": 114.6,
+  "dur": 1.833,
+  "photos": [
+   63
+  ],
+  "caption": "A FEW TIPS"
+ },
+ {
+  "k": "l28",
+  "part": "p10",
+  "idx": 28,
+  "start": 116.433,
+  "dur": 3.333,
+  "photos": [
+   11
+  ],
+  "caption": "THE OUTDOOR POOL IS SEASONAL \u00b7 CHECK BEFORE YOU TRAVEL"
+ },
+ {
+  "k": "l29",
+  "part": "p10",
+  "idx": 29,
+  "start": 119.767,
+  "dur": 5.5,
+  "photos": [
+   64
+  ],
+  "caption": "PARKING: $20 SELF \u00b7 $40 VALET, PER DAY"
+ },
+ {
+  "k": "l30",
+  "part": "p10",
+  "idx": 30,
+  "start": 125.267,
+  "dur": 6.767,
+  "photos": [
+   65
+  ],
+  "caption": "CHECK-IN 3 PM \u00b7 CHECK-OUT BEFORE 11 AM \u00b7 AGE 21+"
+ },
+ {
+  "k": "l31",
+  "part": "p10",
+  "idx": 31,
+  "start": 132.033,
+  "dur": 7.2,
+  "photos": [
+   66
+  ],
+  "caption": "AN ICONIC LAS VEGAS STAY"
+ },
+ {
+  "k": "l32",
+  "part": "p11",
+  "idx": 32,
+  "start": 139.233,
+  "dur": 2.767,
+  "photos": [
+   67
+  ],
+  "caption": "LINK IN THE DESCRIPTION"
+ }
+]
