@@ -1,0 +1,68 @@
+[
+ {
+  "k": "s00",
+  "part": "short",
+  "idx": 0,
+  "start": 0.0,
+  "dur": 6.7,
+  "photos": [
+   1
+  ],
+  "caption": "BEACHFRONT \u00b7 CABANAS \u00b7 SWIM-UP BAR"
+ },
+ {
+  "k": "s01",
+  "part": "short",
+  "idx": 1,
+  "start": 6.7,
+  "dur": 2.233,
+  "photos": [
+   27
+  ],
+  "caption": "FLAMINGO CANCUN \u00b7 ALL-INCLUSIVE"
+ },
+ {
+  "k": "s02",
+  "part": "short",
+  "idx": 2,
+  "start": 8.933,
+  "dur": 3.433,
+  "photos": [
+   49
+  ],
+  "caption": "2 OUTDOOR POOLS \u00b7 POOLSIDE BAR"
+ },
+ {
+  "k": "s03",
+  "part": "short",
+  "idx": 3,
+  "start": 12.367,
+  "dur": 4.033,
+  "photos": [
+   60
+  ],
+  "caption": "GUESTS PRAISE THE BEACH, STAFF AND ROOMS"
+ },
+ {
+  "k": "s04",
+  "part": "short",
+  "idx": 4,
+  "start": 16.4,
+  "dur": 2.9,
+  "photos": [
+   30
+  ],
+  "caption": "LA ISLA MALL 11 MIN WALK"
+ },
+ {
+  "k": "s05",
+  "part": "short",
+  "idx": 5,
+  "start": 19.3,
+  "dur": 3.867,
+  "photos": [
+   62
+  ],
+  "caption": "FULL TOUR ON MY CHANNEL"
+ }
+]

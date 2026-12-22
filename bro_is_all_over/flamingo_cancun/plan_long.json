@@ -1,0 +1,421 @@
+[
+ {
+  "k": "l00",
+  "part": "p1",
+  "idx": 0,
+  "start": 0.0,
+  "dur": 6.833,
+  "photos": [
+   1,
+   62
+  ],
+  "caption": "BEACHFRONT \u00b7 CABANAS \u00b7 SWIM-UP BAR \u00b7 ROOFTOP TERRACE"
+ },
+ {
+  "k": "l01",
+  "part": "p1",
+  "idx": 1,
+  "start": 6.833,
+  "dur": 2.033,
+  "photos": [
+   27
+  ],
+  "caption": "FLAMINGO CANCUN \u00b7 ALL-INCLUSIVE"
+ },
+ {
+  "k": "l02",
+  "part": "p1",
+  "idx": 2,
+  "start": 8.867,
+  "dur": 4.633,
+  "photos": [
+   28
+  ],
+  "caption": "POOLS \u00b7 BEACH \u00b7 FOOD \u00b7 ROOMS \u00b7 AREA"
+ },
+ {
+  "k": "l03",
+  "part": "p1",
+  "idx": 3,
+  "start": 13.5,
+  "dur": 3.767,
+  "photos": [
+   59
+  ],
+  "caption": "STAY TO THE END \u00b7 WHAT GUESTS SAY"
+ },
+ {
+  "k": "l04",
+  "part": "p2",
+  "idx": 4,
+  "start": 17.267,
+  "dur": 1.5,
+  "photos": [
+   65
+  ],
+  "caption": "LET'S START AT THE POOL"
+ },
+ {
+  "k": "l05",
+  "part": "p2",
+  "idx": 5,
+  "start": 18.767,
+  "dur": 4.967,
+  "photos": [
+   49,
+   70
+  ],
+  "caption": "2 OUTDOOR POOLS \u00b7 SUN LOUNGERS \u00b7 LIFEGUARD"
+ },
+ {
+  "k": "l06",
+  "part": "p2",
+  "idx": 6,
+  "start": 23.733,
+  "dur": 4.033,
+  "photos": [
+   42,
+   40
+  ],
+  "caption": "SWIM-UP BAR \u00b7 POOLSIDE BAR"
+ },
+ {
+  "k": "l07",
+  "part": "p3",
+  "idx": 7,
+  "start": 27.767,
+  "dur": 1.867,
+  "photos": [
+   63
+  ],
+  "caption": "THEN WALK DOWN TO THE BEACH"
+ },
+ {
+  "k": "l08",
+  "part": "p3",
+  "idx": 8,
+  "start": 29.633,
+  "dur": 2.933,
+  "photos": [
+   60
+  ],
+  "caption": "WHITE SAND \u00b7 BEACH TOWELS"
+ },
+ {
+  "k": "l09",
+  "part": "p3",
+  "idx": 9,
+  "start": 32.567,
+  "dur": 2.367,
+  "photos": [
+   61
+  ],
+  "caption": "GUESTS GIVE THE BEACH TOP MARKS"
+ },
+ {
+  "k": "l10",
+  "part": "p4",
+  "idx": 10,
+  "start": 34.933,
+  "dur": 1.233,
+  "photos": [
+   31
+  ],
+  "caption": "TIME TO EAT"
+ },
+ {
+  "k": "l11",
+  "part": "p4",
+  "idx": 11,
+  "start": 36.167,
+  "dur": 5.933,
+  "photos": [
+   67,
+   68
+  ],
+  "caption": "4 RESTAURANTS AND BARS"
+ },
+ {
+  "k": "l12",
+  "part": "p4",
+  "idx": 12,
+  "start": 42.1,
+  "dur": 4.9,
+  "photos": [
+   50,
+   52
+  ],
+  "caption": "ALBATROS \u00b7 LA FUENTE \u00b7 DON ROBERTO'S"
+ },
+ {
+  "k": "l13",
+  "part": "p4",
+  "idx": 13,
+  "start": 47.0,
+  "dur": 4.367,
+  "photos": [
+   66,
+   2
+  ],
+  "caption": "SNACK BAR LAS PALMAS \u00b7 COFFEE SHOP"
+ },
+ {
+  "k": "l14",
+  "part": "p5",
+  "idx": 14,
+  "start": 51.367,
+  "dur": 2.367,
+  "photos": [
+   32
+  ],
+  "caption": "AFTER DARK, THE PACE IS EASY"
+ },
+ {
+  "k": "l15",
+  "part": "p5",
+  "idx": 15,
+  "start": 53.733,
+  "dur": 3.733,
+  "photos": [
+   38,
+   57
+  ],
+  "caption": "POOLSIDE BAR \u00b7 ROOFTOP TERRACE"
+ },
+ {
+  "k": "l16",
+  "part": "p5",
+  "idx": 16,
+  "start": 57.467,
+  "dur": 3.467,
+  "photos": [
+   33,
+   29
+  ],
+  "caption": "A GARDEN AND A LIBRARY"
+ },
+ {
+  "k": "l17",
+  "part": "p6",
+  "idx": 17,
+  "start": 60.933,
+  "dur": 2.0,
+  "photos": [
+   47
+  ],
+  "caption": "WHERE YOU'LL SLEEP"
+ },
+ {
+  "k": "l18",
+  "part": "p6",
+  "idx": 18,
+  "start": 62.933,
+  "dur": 6.9,
+  "photos": [
+   75,
+   25
+  ],
+  "caption": "255 ROOMS \u00b7 A/C \u00b7 SAFE \u00b7 FREE WI-FI"
+ },
+ {
+  "k": "l19",
+  "part": "p6",
+  "idx": 19,
+  "start": 69.833,
+  "dur": 4.1,
+  "photos": [
+   46,
+   55
+  ],
+  "caption": "FREE STOCKED MINIBAR"
+ },
+ {
+  "k": "l20",
+  "part": "p6",
+  "idx": 20,
+  "start": 73.933,
+  "dur": 1.967,
+  "photos": [
+   26
+  ],
+  "caption": "DEEP SOAKING TUB \u00b7 DAILY HOUSEKEEPING"
+ },
+ {
+  "k": "l21",
+  "part": "p7",
+  "idx": 21,
+  "start": 75.9,
+  "dur": 2.767,
+  "photos": [
+   4
+  ],
+  "caption": "THE SPA \u00b7 MASSAGE"
+ },
+ {
+  "k": "l22",
+  "part": "p7",
+  "idx": 22,
+  "start": 78.667,
+  "dur": 3.067,
+  "photos": [
+   82,
+   77
+  ],
+  "caption": "FREE SELF PARKING \u00b7 BEACH TOWELS"
+ },
+ {
+  "k": "l23",
+  "part": "p7",
+  "idx": 23,
+  "start": 81.733,
+  "dur": 2.833,
+  "photos": [
+   43
+  ],
+  "caption": "FRONT DESK OPEN 24 HOURS"
+ },
+ {
+  "k": "l24",
+  "part": "p8",
+  "idx": 24,
+  "start": 84.567,
+  "dur": 1.267,
+  "photos": [
+   56
+  ],
+  "caption": "HERE'S WHERE IT SITS"
+ },
+ {
+  "k": "l25",
+  "part": "p8",
+  "idx": 25,
+  "start": 85.833,
+  "dur": 3.567,
+  "photos": [
+   30,
+   73
+  ],
+  "caption": "CANCUN HOTEL ZONE \u00b7 ON THE BEACH"
+ },
+ {
+  "k": "l26",
+  "part": "p8",
+  "idx": 26,
+  "start": 89.4,
+  "dur": 5.5,
+  "photos": [
+   54
+  ],
+  "caption": "LA ISLA SHOPPING MALL 11 MIN WALK \u00b7 AIRPORT ABOUT 28 MIN"
+ },
+ {
+  "k": "l27",
+  "part": "p9",
+  "idx": 27,
+  "start": 94.9,
+  "dur": 1.5,
+  "photos": [
+   37
+  ],
+  "caption": "WHAT DO GUESTS SAY?"
+ },
+ {
+  "k": "l28",
+  "part": "p9",
+  "idx": 28,
+  "start": 96.4,
+  "dur": 4.633,
+  "photos": [
+   81
+  ],
+  "caption": "7.2 / 10 \u00b7 MORE THAN 1,000 RATINGS"
+ },
+ {
+  "k": "l29",
+  "part": "p9",
+  "idx": 29,
+  "start": 101.033,
+  "dur": 4.3,
+  "photos": [
+   78
+  ],
+  "caption": "BEACH \u00b7 FRIENDLY STAFF \u00b7 CLEAN ROOMS"
+ },
+ {
+  "k": "l30",
+  "part": "p10",
+  "idx": 30,
+  "start": 105.333,
+  "dur": 1.867,
+  "photos": [
+   41
+  ],
+  "caption": "A FEW TIPS"
+ },
+ {
+  "k": "l31",
+  "part": "p10",
+  "idx": 31,
+  "start": 107.2,
+  "dur": 4.1,
+  "photos": [
+   58
+  ],
+  "caption": "A QUIET STAY \u00b7 LITTLE ENTERTAINMENT"
+ },
+ {
+  "k": "l32",
+  "part": "p10",
+  "idx": 32,
+  "start": 111.3,
+  "dur": 4.367,
+  "photos": [
+   80
+  ],
+  "caption": "ROOMS A LITTLE OUTDATED \u00b7 LET THE BEACH DO THE WORK"
+ },
+ {
+  "k": "l33",
+  "part": "p10",
+  "idx": 33,
+  "start": 115.667,
+  "dur": 4.067,
+  "photos": [
+   64
+  ],
+  "caption": "NO CASH \u00b7 BRING A CARD + ID"
+ },
+ {
+  "k": "l34",
+  "part": "p10",
+  "idx": 34,
+  "start": 119.733,
+  "dur": 5.033,
+  "photos": [
+   53
+  ],
+  "caption": "CHECK-IN 3 PM \u00b7 CHECK-OUT BEFORE 11 AM"
+ },
+ {
+  "k": "l35",
+  "part": "p11",
+  "idx": 35,
+  "start": 124.767,
+  "dur": 3.567,
+  "photos": [
+   48
+  ],
+  "caption": "EASYGOING BEACH STAY IN THE HOTEL ZONE"
+ },
+ {
+  "k": "l36",
+  "part": "p11",
+  "idx": 36,
+  "start": 128.333,
+  "dur": 2.8,
+  "photos": [
+   45
+  ],
+  "caption": "LINK IN THE DESCRIPTION"
+ }
+]
