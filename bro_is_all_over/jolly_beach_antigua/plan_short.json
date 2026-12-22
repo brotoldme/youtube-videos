@@ -1,0 +1,81 @@
+[
+ {
+  "k": "s00",
+  "part": "short",
+  "idx": 0,
+  "start": 0.0,
+  "dur": 6.133,
+  "photos": [
+   1
+  ],
+  "caption": "SWIM-UP BAR \u00b7 WHITE SAND \u00b7 TURQUOISE WATER"
+ },
+ {
+  "k": "s01",
+  "part": "short",
+  "idx": 1,
+  "start": 6.133,
+  "dur": 4.533,
+  "photos": [
+   76
+  ],
+  "caption": "JOLLY HARBOUR \u00b7 ANTIGUA"
+ },
+ {
+  "k": "s02",
+  "part": "short",
+  "idx": 2,
+  "start": 10.667,
+  "dur": 4.8,
+  "photos": [
+   105,
+   100
+  ],
+  "caption": "POOLS \u00b7 SWIM-UP BAR \u00b7 POOLSIDE BAR"
+ },
+ {
+  "k": "s03",
+  "part": "short",
+  "idx": 3,
+  "start": 15.467,
+  "dur": 3.667,
+  "photos": [
+   84,
+   88
+  ],
+  "caption": "SNORKELING \u00b7 KAYAKING \u00b7 PADDLEBOARDING"
+ },
+ {
+  "k": "s04",
+  "part": "short",
+  "idx": 4,
+  "start": 19.133,
+  "dur": 3.633,
+  "photos": [
+   36
+  ],
+  "caption": "GUESTS PRAISE THE BEACH, STAFF AND POOL"
+ },
+ {
+  "k": "s05",
+  "part": "short",
+  "idx": 5,
+  "start": 22.767,
+  "dur": 2.5,
+  "photos": [
+   77
+  ],
+  "caption": "AIRPORT ABOUT 29 MIN AWAY"
+ },
+ {
+  "k": "s06",
+  "part": "short",
+  "idx": 6,
+  "start": 25.267,
+  "dur": 4.0,
+  "photos": [
+   59
+  ],
+  "caption": "FULL TOUR ON MY CHANNEL"
+ }
+]

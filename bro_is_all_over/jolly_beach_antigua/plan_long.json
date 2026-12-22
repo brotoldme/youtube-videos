@@ -1,0 +1,426 @@
+[
+ {
+  "k": "l00",
+  "part": "p1",
+  "idx": 0,
+  "start": 0.0,
+  "dur": 6.2,
+  "photos": [
+   1,
+   59
+  ],
+  "caption": "SWIM-UP BAR \u00b7 WHITE SAND \u00b7 TURQUOISE WATER"
+ },
+ {
+  "k": "l01",
+  "part": "p1",
+  "idx": 1,
+  "start": 6.2,
+  "dur": 5.633,
+  "photos": [
+   60
+  ],
+  "caption": "JOLLY BEACH ANTIGUA \u00b7 ALL-INCLUSIVE"
+ },
+ {
+  "k": "l02",
+  "part": "p1",
+  "idx": 2,
+  "start": 11.833,
+  "dur": 4.467,
+  "photos": [
+   76
+  ],
+  "caption": "POOLS \u00b7 BEACH \u00b7 FOOD \u00b7 ROOMS \u00b7 AREA"
+ },
+ {
+  "k": "l03",
+  "part": "p1",
+  "idx": 3,
+  "start": 16.3,
+  "dur": 3.467,
+  "photos": [
+   78
+  ],
+  "caption": "STAY TO THE END \u00b7 WHAT GUESTS SAY"
+ },
+ {
+  "k": "l04",
+  "part": "p2",
+  "idx": 4,
+  "start": 19.767,
+  "dur": 1.767,
+  "photos": [
+   81
+  ],
+  "caption": "THE WATER COMES FIRST"
+ },
+ {
+  "k": "l05",
+  "part": "p2",
+  "idx": 5,
+  "start": 21.533,
+  "dur": 4.2,
+  "photos": [
+   100,
+   101
+  ],
+  "caption": "2 OUTDOOR POOLS \u00b7 SUN LOUNGERS"
+ },
+ {
+  "k": "l06",
+  "part": "p2",
+  "idx": 6,
+  "start": 25.733,
+  "dur": 3.7,
+  "photos": [
+   105,
+   104
+  ],
+  "caption": "SWIM-UP BAR \u00b7 POOLSIDE BAR"
+ },
+ {
+  "k": "l07",
+  "part": "p3",
+  "idx": 7,
+  "start": 29.433,
+  "dur": 1.867,
+  "photos": [
+   96
+  ],
+  "caption": "THEN HEAD TO THE SAND"
+ },
+ {
+  "k": "l08",
+  "part": "p3",
+  "idx": 8,
+  "start": 31.3,
+  "dur": 4.533,
+  "photos": [
+   93,
+   47
+  ],
+  "caption": "WHITE SAND \u00b7 UMBRELLAS \u00b7 VOLLEYBALL"
+ },
+ {
+  "k": "l09",
+  "part": "p3",
+  "idx": 9,
+  "start": 35.833,
+  "dur": 3.633,
+  "photos": [
+   84,
+   88
+  ],
+  "caption": "SNORKELING \u00b7 KAYAKING \u00b7 PADDLEBOARDING"
+ },
+ {
+  "k": "l10",
+  "part": "p4",
+  "idx": 10,
+  "start": 39.467,
+  "dur": 2.433,
+  "photos": [
+   54
+  ],
+  "caption": "ALL THAT SWIMMING BUILDS AN APPETITE"
+ },
+ {
+  "k": "l11",
+  "part": "p4",
+  "idx": 11,
+  "start": 41.9,
+  "dur": 3.233,
+  "photos": [
+   109,
+   110
+  ],
+  "caption": "BREAKFAST \u00b7 LUNCH \u00b7 DINNER"
+ },
+ {
+  "k": "l12",
+  "part": "p4",
+  "idx": 12,
+  "start": 45.133,
+  "dur": 3.7,
+  "photos": [
+   48,
+   63
+  ],
+  "caption": "COCONUT GRILL \u00b7 THE PALMS \u00b7 PIZZA FACTORY"
+ },
+ {
+  "k": "l13",
+  "part": "p4",
+  "idx": 13,
+  "start": 48.833,
+  "dur": 3.533,
+  "photos": [
+   113,
+   114
+  ],
+  "caption": "THE COFFEE SHOP"
+ },
+ {
+  "k": "l14",
+  "part": "p5",
+  "idx": 14,
+  "start": 52.367,
+  "dur": 2.967,
+  "photos": [
+   33
+  ],
+  "caption": "WHEN THE SUN GOES DOWN"
+ },
+ {
+  "k": "l15",
+  "part": "p5",
+  "idx": 15,
+  "start": 55.333,
+  "dur": 3.6,
+  "photos": [
+   71,
+   38
+  ],
+  "caption": "A DRINK AT THE POOL BAR \u00b7 BILLIARDS"
+ },
+ {
+  "k": "l16",
+  "part": "p5",
+  "idx": 16,
+  "start": 58.933,
+  "dur": 3.1,
+  "photos": [
+   4,
+   34
+  ],
+  "caption": "A STROLL THROUGH THE GARDENS"
+ },
+ {
+  "k": "l17",
+  "part": "p6",
+  "idx": 17,
+  "start": 62.033,
+  "dur": 1.867,
+  "photos": [
+   74
+  ],
+  "caption": "WHERE YOU'LL SLEEP"
+ },
+ {
+  "k": "l18",
+  "part": "p6",
+  "idx": 18,
+  "start": 63.9,
+  "dur": 4.933,
+  "photos": [
+   8,
+   15
+  ],
+  "caption": "BALCONY OR PATIO \u00b7 A/C \u00b7 CEILING FAN"
+ },
+ {
+  "k": "l19",
+  "part": "p6",
+  "idx": 19,
+  "start": 68.833,
+  "dur": 5.967,
+  "photos": [
+   14,
+   28,
+   42
+  ],
+  "caption": "KING \u00b7 QUEEN \u00b7 TWIN \u00b7 OCEAN VIEWS"
+ },
+ {
+  "k": "l20",
+  "part": "p6",
+  "idx": 20,
+  "start": 74.8,
+  "dur": 2.433,
+  "photos": [
+   12
+  ],
+  "caption": "DAILY HOUSEKEEPING"
+ },
+ {
+  "k": "l21",
+  "part": "p7",
+  "idx": 21,
+  "start": 77.233,
+  "dur": 5.133,
+  "photos": [
+   50,
+   57
+  ],
+  "caption": "ISLAND SPA \u00b7 MASSAGE \u00b7 FACIAL \u00b7 BODY TREATMENT"
+ },
+ {
+  "k": "l22",
+  "part": "p7",
+  "idx": 22,
+  "start": 82.367,
+  "dur": 3.633,
+  "photos": [
+   39
+  ],
+  "caption": "GYM \u00b7 2 TENNIS COURTS \u00b7 BASKETBALL"
+ },
+ {
+  "k": "l23",
+  "part": "p7",
+  "idx": 23,
+  "start": 86.0,
+  "dur": 4.167,
+  "photos": [
+   56,
+   61
+  ],
+  "caption": "FREE SELF PARKING \u00b7 FREE WI-FI IN PUBLIC AREAS"
+ },
+ {
+  "k": "l24",
+  "part": "p8",
+  "idx": 24,
+  "start": 90.167,
+  "dur": 4.8,
+  "photos": [
+   79
+  ],
+  "caption": "JOLLY HARBOUR \u00b7 VALLEY CHURCH BEACH 2 MIN BY CAR"
+ },
+ {
+  "k": "l25",
+  "part": "p8",
+  "idx": 25,
+  "start": 94.967,
+  "dur": 5.867,
+  "photos": [
+   46,
+   3
+  ],
+  "caption": "SUPERMARKET \u00b7 RESTAURANTS \u00b7 TAXIS"
+ },
+ {
+  "k": "l26",
+  "part": "p8",
+  "idx": 26,
+  "start": 100.833,
+  "dur": 3.067,
+  "photos": [
+   77
+  ],
+  "caption": "AIRPORT ABOUT 29 MIN BY CAR"
+ },
+ {
+  "k": "l27",
+  "part": "p9",
+  "idx": 27,
+  "start": 103.9,
+  "dur": 1.833,
+  "photos": [
+   45
+  ],
+  "caption": "WHAT DO GUESTS MAKE OF IT?"
+ },
+ {
+  "k": "l28",
+  "part": "p9",
+  "idx": 28,
+  "start": 105.733,
+  "dur": 4.0,
+  "photos": [
+   2
+  ],
+  "caption": "7 / 10 \u00b7 MORE THAN 1,200 RATINGS"
+ },
+ {
+  "k": "l29",
+  "part": "p9",
+  "idx": 29,
+  "start": 109.733,
+  "dur": 4.433,
+  "photos": [
+   5,
+   36
+  ],
+  "caption": "BEACH \u00b7 FRIENDLY STAFF \u00b7 POOL"
+ },
+ {
+  "k": "l30",
+  "part": "p10",
+  "idx": 30,
+  "start": 114.167,
+  "dur": 1.833,
+  "photos": [
+   37
+  ],
+  "caption": "A FEW TIPS"
+ },
+ {
+  "k": "l31",
+  "part": "p10",
+  "idx": 31,
+  "start": 116.0,
+  "dur": 4.6,
+  "photos": [
+   22
+  ],
+  "caption": "OLDER ROOMS \u00b7 LET THE BEACH DO THE WORK"
+ },
+ {
+  "k": "l32",
+  "part": "p10",
+  "idx": 32,
+  "start": 120.6,
+  "dur": 3.9,
+  "photos": [
+   80
+  ],
+  "caption": "NO CASH \u00b7 BRING A CARD + ID"
+ },
+ {
+  "k": "l33",
+  "part": "p10",
+  "idx": 33,
+  "start": 124.5,
+  "dur": 4.467,
+  "photos": [
+   91
+  ],
+  "caption": "CHECK-OUT BEFORE 11 AM \u00b7 AGES 12+"
+ },
+ {
+  "k": "l34",
+  "part": "p10",
+  "idx": 34,
+  "start": 128.967,
+  "dur": 4.367,
+  "photos": [
+   41
+  ],
+  "caption": "SOME FEES PAID AT THE PROPERTY"
+ },
+ {
+  "k": "l35",
+  "part": "p11",
+  "idx": 35,
+  "start": 133.333,
+  "dur": 4.6,
+  "photos": [
+   83
+  ],
+  "caption": "BEAUTIFUL BEACH \u00b7 EASY PACE \u00b7 SWIM-UP BAR"
+ },
+ {
+  "k": "l36",
+  "part": "p11",
+  "idx": 36,
+  "start": 137.933,
+  "dur": 2.733,
+  "photos": [
+   51
+  ],
+  "caption": "LINK IN THE DESCRIPTION"
+ }
+]
