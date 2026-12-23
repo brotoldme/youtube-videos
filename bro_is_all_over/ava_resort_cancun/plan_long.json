@@ -1,0 +1,514 @@
+[
+ {
+  "k": "l00",
+  "part": "p1",
+  "idx": 0,
+  "start": 0.0,
+  "dur": 5.8,
+  "photos": [
+   49
+  ],
+  "caption": "A GIANT LAGOON \u00b7 14 RESTAURANTS \u00b7 A HOT TUB IN EVERY ROOM"
+ },
+ {
+  "k": "l01",
+  "part": "p1",
+  "idx": 1,
+  "start": 5.8,
+  "dur": 5.0,
+  "photos": [
+   18
+  ],
+  "caption": "AVA RESORT CANC\u00daN \u00b7 THE HOTEL ZONE"
+ },
+ {
+  "k": "l02",
+  "part": "p1",
+  "idx": 2,
+  "start": 10.8,
+  "dur": 5.167,
+  "photos": [
+   6,
+   20
+  ],
+  "caption": "THE WATER \u00b7 FOOD \u00b7 NIGHTS \u00b7 ROOMS \u00b7 AREA"
+ },
+ {
+  "k": "l03",
+  "part": "p1",
+  "idx": 3,
+  "start": 15.967,
+  "dur": 3.867,
+  "photos": [
+   98
+  ],
+  "caption": "STAY TO THE END \u00b7 WHAT GUESTS SAY"
+ },
+ {
+  "k": "l04",
+  "part": "p1",
+  "idx": 4,
+  "start": 19.833,
+  "dur": 7.067,
+  "photos": [
+   17
+  ],
+  "caption": "1,622 ROOMS \u00b7 BEACHFRONT"
+ },
+ {
+  "k": "l05",
+  "part": "p2",
+  "idx": 5,
+  "start": 26.9,
+  "dur": 4.067,
+  "photos": [
+   135
+  ],
+  "caption": "WATER FIRST"
+ },
+ {
+  "k": "l06",
+  "part": "p2",
+  "idx": 6,
+  "start": 30.967,
+  "dur": 5.6,
+  "photos": [
+   115,
+   136
+  ],
+  "caption": "AVA BAY \u00b7 A LAGOON OF ALMOST 3 ACRES"
+ },
+ {
+  "k": "l07",
+  "part": "p2",
+  "idx": 7,
+  "start": 36.567,
+  "dur": 4.833,
+  "photos": [
+   10,
+   124
+  ],
+  "caption": "SWIM \u00b7 KAYAK \u00b7 PADDLEBOARD \u00b7 FLOATING CABANAS"
+ },
+ {
+  "k": "l08",
+  "part": "p2",
+  "idx": 8,
+  "start": 41.4,
+  "dur": 4.433,
+  "photos": [
+   97,
+   57
+  ],
+  "caption": "6 OUTDOOR POOLS \u00b7 1 ADULTS-ONLY"
+ },
+ {
+  "k": "l09",
+  "part": "p2",
+  "idx": 9,
+  "start": 45.833,
+  "dur": 4.5,
+  "photos": [
+   152
+  ],
+  "caption": "2 SWIM-UP BARS \u00b7 2 POOLSIDE BARS"
+ },
+ {
+  "k": "l10",
+  "part": "p2",
+  "idx": 10,
+  "start": 50.333,
+  "dur": 4.633,
+  "photos": [
+   32,
+   9
+  ],
+  "caption": "A FREE WATER PARK \u00b7 THE BEACH STEPS AWAY"
+ },
+ {
+  "k": "l11",
+  "part": "p3",
+  "idx": 11,
+  "start": 54.967,
+  "dur": 4.367,
+  "photos": [
+   19
+  ],
+  "caption": "TIME TO EAT"
+ },
+ {
+  "k": "l12",
+  "part": "p3",
+  "idx": 12,
+  "start": 59.333,
+  "dur": 6.267,
+  "photos": [
+   58,
+   141
+  ],
+  "caption": "14 RESTAURANTS \u00b7 FREE BREAKFAST 7 AM TO NOON"
+ },
+ {
+  "k": "l13",
+  "part": "p3",
+  "idx": 13,
+  "start": 65.6,
+  "dur": 8.133,
+  "photos": [
+   143,
+   144,
+   145
+  ],
+  "caption": "CHEZ MOI \u00b7 VERANDA \u00b7 BAO"
+ },
+ {
+  "k": "l14",
+  "part": "p3",
+  "idx": 14,
+  "start": 73.733,
+  "dur": 6.6,
+  "photos": [
+   137,
+   138,
+   147
+  ],
+  "caption": "BLACK IRON \u00b7 LIVO \u00b7 COPAL"
+ },
+ {
+  "k": "l15",
+  "part": "p3",
+  "idx": 15,
+  "start": 80.333,
+  "dur": 5.767,
+  "photos": [
+   99
+  ],
+  "caption": "KITA & MINAMI \u00b7 TEPPANYAKI"
+ },
+ {
+  "k": "l16",
+  "part": "p3",
+  "idx": 16,
+  "start": 86.1,
+  "dur": 8.6,
+  "photos": [
+   22,
+   59,
+   8
+  ],
+  "caption": "FOOD DISTRICT \u00b7 PLAZA MX \u00b7 BAKERY \u00b7 ICE CREAM"
+ },
+ {
+  "k": "l17",
+  "part": "p3",
+  "idx": 17,
+  "start": 94.7,
+  "dur": 5.667,
+  "photos": [
+   30,
+   148
+  ],
+  "caption": "ROOM SERVICE 24 HOURS \u00b7 MINIBAR INCLUDED"
+ },
+ {
+  "k": "l18",
+  "part": "p4",
+  "idx": 18,
+  "start": 100.367,
+  "dur": 4.367,
+  "photos": [
+   53
+  ],
+  "caption": "AS THE SUN SETS"
+ },
+ {
+  "k": "l19",
+  "part": "p4",
+  "idx": 19,
+  "start": 104.733,
+  "dur": 3.633,
+  "photos": [
+   27,
+   36
+  ],
+  "caption": "LIVE MUSIC \u00b7 THEATRICAL SHOWS"
+ },
+ {
+  "k": "l20",
+  "part": "p4",
+  "idx": 20,
+  "start": 108.367,
+  "dur": 3.067,
+  "photos": [
+   134,
+   14
+  ],
+  "caption": "THE NIGHTCLUB \u00b7 LOCAL DJS"
+ },
+ {
+  "k": "l21",
+  "part": "p4",
+  "idx": 21,
+  "start": 111.433,
+  "dur": 4.967,
+  "photos": [
+   16,
+   150
+  ],
+  "caption": "A DAY CLUB \u00b7 ADULTS ONLY"
+ },
+ {
+  "k": "l22",
+  "part": "p4",
+  "idx": 22,
+  "start": 116.4,
+  "dur": 6.4,
+  "photos": [
+   103,
+   104,
+   7
+  ],
+  "caption": "BOWLING \u00b7 ESCAPE ROOM \u00b7 LASER TAG \u00b7 ARCADE (EXTRA)"
+ },
+ {
+  "k": "l23",
+  "part": "p4",
+  "idx": 23,
+  "start": 122.8,
+  "dur": 7.433,
+  "photos": [
+   94,
+   24,
+   93
+  ],
+  "caption": "SPA \u00b7 HYDROTHERAPY \u00b7 MASSAGE (BOOK AHEAD)"
+ },
+ {
+  "k": "l24",
+  "part": "p4",
+  "idx": 24,
+  "start": 130.233,
+  "dur": 7.667,
+  "photos": [
+   112,
+   111,
+   42
+  ],
+  "caption": "GYM \u00b7 YOGA \u00b7 PICKLEBALL \u00b7 GOLF NEARBY"
+ },
+ {
+  "k": "l25",
+  "part": "p5",
+  "idx": 25,
+  "start": 137.9,
+  "dur": 4.2,
+  "photos": [
+   12
+  ],
+  "caption": "TIME TO REST"
+ },
+ {
+  "k": "l26",
+  "part": "p5",
+  "idx": 26,
+  "start": 142.1,
+  "dur": 4.467,
+  "photos": [
+   62,
+   63
+  ],
+  "caption": "A PRIVATE HOT TUB IN EVERY ROOM"
+ },
+ {
+  "k": "l27",
+  "part": "p5",
+  "idx": 27,
+  "start": 146.567,
+  "dur": 6.367,
+  "photos": [
+   46,
+   47,
+   48
+  ],
+  "caption": "OCEANFRONT ROOM \u00b7 2 QUEEN BEDS \u00b7 463 SQ FT"
+ },
+ {
+  "k": "l28",
+  "part": "p5",
+  "idx": 28,
+  "start": 152.933,
+  "dur": 6.633,
+  "photos": [
+   3,
+   60,
+   68
+  ],
+  "caption": "RAINFALL SHOWERS \u00b7 65-INCH TVS \u00b7 MINIBAR"
+ },
+ {
+  "k": "l29",
+  "part": "p5",
+  "idx": 29,
+  "start": 159.567,
+  "dur": 6.633,
+  "photos": [
+   31,
+   84,
+   65
+  ],
+  "caption": "SUNDECK SUITE \u00b7 635 SQ FT \u00b7 6-PERSON HOT TUB"
+ },
+ {
+  "k": "l30",
+  "part": "p5",
+  "idx": 30,
+  "start": 166.2,
+  "dur": 6.167,
+  "photos": [
+   75,
+   76,
+   21
+  ],
+  "caption": "PANORAMIC SUITES \u00b7 2 BEDROOMS \u00b7 ABOUT 1,300 SQ FT"
+ },
+ {
+  "k": "l31",
+  "part": "p5",
+  "idx": 31,
+  "start": 172.367,
+  "dur": 6.0,
+  "photos": [
+   11,
+   72
+  ],
+  "caption": "PENTHOUSE SUITE \u00b7 1 BEDROOM \u00b7 1,356 SQ FT"
+ },
+ {
+  "k": "l32",
+  "part": "p5",
+  "idx": 32,
+  "start": 178.367,
+  "dur": 6.0,
+  "photos": [
+   13,
+   34
+  ],
+  "caption": "FREE WIFI \u00b7 FREE VALET PARKING \u00b7 CLEAN ROOMS"
+ },
+ {
+  "k": "l33",
+  "part": "p6",
+  "idx": 33,
+  "start": 184.367,
+  "dur": 2.633,
+  "photos": [
+   45
+  ],
+  "caption": "WHAT DO GUESTS THINK?"
+ },
+ {
+  "k": "l34",
+  "part": "p6",
+  "idx": 34,
+  "start": 187.0,
+  "dur": 5.767,
+  "photos": [
+   89
+  ],
+  "caption": "8.6 / 10 \u00b7 FROM 1,875 REVIEWS"
+ },
+ {
+  "k": "l35",
+  "part": "p6",
+  "idx": 35,
+  "start": 192.767,
+  "dur": 5.0,
+  "photos": [
+   140,
+   142
+  ],
+  "caption": "FRIENDLY STAFF \u00b7 DINNER RESTAURANTS \u00b7 SPOTLESS ROOMS"
+ },
+ {
+  "k": "l36",
+  "part": "p6",
+  "idx": 36,
+  "start": 197.767,
+  "dur": 4.933,
+  "photos": [
+   146,
+   149
+  ],
+  "caption": "TIP: RESERVE A LA CARTE DINNERS EARLY"
+ },
+ {
+  "k": "l37",
+  "part": "p7",
+  "idx": 37,
+  "start": 202.7,
+  "dur": 1.567,
+  "photos": [
+   120
+  ],
+  "caption": "GETTING HERE IS EASY"
+ },
+ {
+  "k": "l38",
+  "part": "p7",
+  "idx": 38,
+  "start": 204.267,
+  "dur": 4.533,
+  "photos": [
+   161,
+   78
+  ],
+  "caption": "CANC\u00daN AIRPORT \u00b7 ABOUT 15 TO 25 MIN BY CAR"
+ },
+ {
+  "k": "l39",
+  "part": "p7",
+  "idx": 39,
+  "start": 208.8,
+  "dur": 4.433,
+  "photos": [
+   133
+  ],
+  "caption": "PUERTO MORELOS REEF NATIONAL PARK NEXT DOOR"
+ },
+ {
+  "k": "l40",
+  "part": "p7",
+  "idx": 40,
+  "start": 213.233,
+  "dur": 3.267,
+  "photos": [
+   173,
+   4
+  ],
+  "caption": "DELFINES BEACH \u00b7 ABOUT 15 MIN DRIVE"
+ },
+ {
+  "k": "l41",
+  "part": "p7",
+  "idx": 41,
+  "start": 216.5,
+  "dur": 7.2,
+  "photos": [
+   1,
+   55
+  ],
+  "caption": "CHECK-IN 3 PM \u00b7 CHECK-OUT NOON \u00b7 AGE 18+"
+ },
+ {
+  "k": "l42",
+  "part": "p7",
+  "idx": 42,
+  "start": 223.7,
+  "dur": 10.433,
+  "photos": [
+   2,
+   83
+  ],
+  "caption": "A GIANT LAGOON \u00b7 GREAT DINING \u00b7 A HOT TUB ON YOUR TERRACE"
+ }
+]
