@@ -64,8 +64,8 @@ for cap,chip,ph,th,ex in spec0:
     spec.append((cap,chip,out,th,ex))
 assert len(spec)==len(LONG),(len(spec),len(LONG))
 import os
-if os.path.exists('/home/claude/work/ava/pieces.json'):
-    P=json.load(open('/home/claude/work/ava/pieces.json'))
+if os.path.exists('/home/claude/work/avl/pieces.json'):
+    P=json.load(open('/home/claude/work/avl/pieces.json'))
     from ava_texts import CALLS
     dur=[]
     for ck,ps in CALLS.items():
@@ -77,7 +77,7 @@ if os.path.exists('/home/claude/work/ava/pieces.json'):
         L.append((LONG[i][0],LONG[i][2],sp[0],sp[1],sp[2],sp[3],ex))
 TTS=['AVA RESORT','CANCÚN']
 S=[
-('A PRIVATE HOT TUB ON EVERY TERRACE',[62],'room',dict(big=True,title=TTS,flag=True,per=4.0)),
+('A PRIVATE HOT TUB ON EVERY TERRACE',[1],'room',dict(big=True,title=TTS,flag=True,per=4.0)),
 ('AVA RESORT CANCÚN · THE HOTEL ZONE',[18],'aer',dict(per=3.5)),
 ('A LAGOON OF ALMOST 3 ACRES',[20,115],'aer',dict(per=4.0)),
 ('14 RESTAURANTS · A FREE WATER PARK · A NIGHTCLUB',[99,32,36],'food',dict(per=3.0)),
@@ -85,6 +85,6 @@ S=[
 ('FULL TOUR ON MY CHANNEL',[6],'aer',dict(per=3.5)),
 ]
 assert len(S)==len(SHORT),(len(S),len(SHORT))
-FX={}
+FX={'p001.jpg':0.25}
 if __name__=='__main__':
     allp=[p for s in spec for p in s[2]];print(len(allp),len(set(allp)),[p for p in set(allp) if allp.count(p)>1])

@@ -18,6 +18,6 @@ for k,t in SRC.items():
 SHORT=sp(V.S)
 SHORT_D=[disp(s) for s in SHORT]
 CALLS={k:tuple(p for p,_ in v) for k,v in PARTS.items()}
-VFILE={'a1':'ava_a1','a2':'ava_a2','a3':'ava_a3','a4':'ava_a4','a5':'ava_a5','short':'ava_s'}
+VFILE={'a1':'avl_a1','a2':'avl_a2','a3':'avl_a3','a4':'avl_a4','a5':'avl_a5','short':'avl_s'}
 def voice(s): return s
 if __name__=='__main__': print(len(LONG),len(SHORT))

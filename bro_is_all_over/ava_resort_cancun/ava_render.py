@@ -3,7 +3,7 @@ import concurrent.futures as cf
 from PIL import Image,ImageDraw,ImageFont,ImageFilter
 import ava_scenes as SC
 from ava_texts import LONG,SHORT,CALLS,VFILE
-A='/home/claude/work/ava/';FONT=A+'assets/Anton.ttf'
+A='/home/claude/work/avl/';FONT=A+'assets/Anton.ttf'
 YEL=(255,210,63);DARK=(30,26,34);WHITE=(255,255,255);RED=(217,30,30);RED2=(255,46,59)
 EXC={108,110,26,52,109,119,125,127,128,129,130,131,132,162,163,166,178,180,194}
 THEMES=dict(
@@ -90,7 +90,7 @@ def add_tag(im,pn,mode,flag):
     y0=(54 if long_ else 70)+((250 if long_ else 440) if flag else 0)
     rrect(d,(x0,y0,x1,y0+sz+26),14,DARK+(232,));rrect(d,(x0,y0,x0+12,y0+sz+26),6,col+(255,))
     d.text((x0+px+6,y0+9),name,font=f,fill=WHITE)
-import sys as _s;_s.path.insert(0,'/home/claude/work/ava/tools')
+import sys as _s;_s.path.insert(0,'/home/claude/work/avl/tools')
 from photo_zoom import ZoomShot
 def mkclip(p,per,mode,k,flip):
     nm=A+'clips/%s_%s_%.2f_%d_%d.mp4'%(mode,os.path.basename(p)[:-4],per,k,flip)

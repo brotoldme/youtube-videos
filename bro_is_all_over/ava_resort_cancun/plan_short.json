@@ -6,7 +6,7 @@
   "start": 0.0,
   "dur": 4.433,
   "photos": [
-   62
+   1
   ],
   "caption": "A PRIVATE HOT TUB ON EVERY TERRACE"
  },
@@ -15,7 +15,7 @@
   "part": "short",
   "idx": 1,
   "start": 4.433,
-  "dur": 4.4,
+  "dur": 4.7,
   "photos": [
    18
   ],
@@ -25,8 +25,8 @@
   "k": "s02",
   "part": "short",
   "idx": 2,
-  "start": 8.833,
-  "dur": 6.033,
+  "start": 9.133,
+  "dur": 6.1,
   "photos": [
    20,
    115
@@ -37,8 +37,8 @@
   "k": "s03",
   "part": "short",
   "idx": 3,
-  "start": 14.867,
-  "dur": 5.233,
+  "start": 15.233,
+  "dur": 5.7,
   "photos": [
    99,
    32
@@ -49,8 +49,8 @@
   "k": "s04",
   "part": "short",
   "idx": 4,
-  "start": 20.1,
-  "dur": 2.867,
+  "start": 20.933,
+  "dur": 2.933,
   "photos": [
    89
   ],
@@ -60,8 +60,8 @@
   "k": "s05",
   "part": "short",
   "idx": 5,
-  "start": 22.967,
-  "dur": 4.3,
+  "start": 23.867,
+  "dur": 4.2,
   "photos": [
    6
   ],
