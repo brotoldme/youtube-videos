@@ -1,0 +1,714 @@
+[
+ {
+  "k": "l00",
+  "part": "a1",
+  "idx": 0,
+  "start": 0,
+  "dur": 5.733,
+  "photos": [
+   42
+  ],
+  "caption": "TWO IBEROSTAR SELECTION RESORTS \u00b7 ONE CHOICE",
+  "start_nominal": 0.0
+ },
+ {
+  "k": "l01",
+  "part": "a1",
+  "idx": 1,
+  "start": 5.733,
+  "dur": 5.333,
+  "photos": [
+   44
+  ],
+  "caption": "A SHOW EVERY NIGHT \u00b7 AN INFINITY POOL",
+  "start_nominal": 5.767
+ },
+ {
+  "k": "l02",
+  "part": "a1",
+  "idx": 2,
+  "start": 11.067,
+  "dur": 4.467,
+  "photos": [
+   1068
+  ],
+  "caption": "A WATER PARK WITH 7 SLIDES",
+  "start_nominal": 11.133
+ },
+ {
+  "k": "l03",
+  "part": "a1",
+  "idx": 3,
+  "start": 15.533,
+  "dur": 1.633,
+  "photos": [
+   1043
+  ],
+  "caption": "WHICH ONE FITS YOU?",
+  "start_nominal": 15.6
+ },
+ {
+  "k": "l04",
+  "part": "a1",
+  "idx": 4,
+  "start": 17.167,
+  "dur": 4.1,
+  "photos": [
+   40,
+   1030
+  ],
+  "caption": "SIDE BY SIDE \u00b7 FROM THE WATER TO THE ROOMS",
+  "start_nominal": 17.233
+ },
+ {
+  "k": "l05",
+  "part": "a1",
+  "idx": 5,
+  "start": 21.267,
+  "dur": 3.9,
+  "photos": [
+   1003
+  ],
+  "caption": "STAY TO THE END \u00b7 WHO IS EACH ONE FOR?",
+  "start_nominal": 21.333
+ },
+ {
+  "k": "l06",
+  "part": "a1",
+  "idx": 6,
+  "start": 25.167,
+  "dur": 1.7,
+  "photos": [
+   29
+  ],
+  "caption": "THE SETTING",
+  "start_nominal": 25.267
+ },
+ {
+  "k": "l07",
+  "part": "a1",
+  "idx": 7,
+  "start": 26.867,
+  "dur": 8.2,
+  "photos": [
+   87,
+   5,
+   48
+  ],
+  "caption": "CANC\u00daN \u00b7 HOTEL ZONE \u00b7 AAA FOUR DIAMOND",
+  "start_nominal": 27.0
+ },
+ {
+  "k": "l08",
+  "part": "a1",
+  "idx": 8,
+  "start": 35.067,
+  "dur": 8.967,
+  "photos": [
+   1017,
+   1000,
+   1026
+  ],
+  "caption": "PARA\u00cdSO LINDO \u00b7 RIVIERA MAYA \u00b7 PLAYA DEL CARMEN",
+  "start_nominal": 35.3
+ },
+ {
+  "k": "l09",
+  "part": "a1",
+  "idx": 9,
+  "start": 44.033,
+  "dur": 2.267,
+  "photos": [
+   77
+  ],
+  "caption": "WATER IS WHERE THEY SPLIT",
+  "start_nominal": 44.333
+ },
+ {
+  "k": "l10",
+  "part": "a1",
+  "idx": 10,
+  "start": 46.3,
+  "dur": 5.3,
+  "photos": [
+   27,
+   79
+  ],
+  "caption": "CANC\u00daN \u00b7 INFINITY POOL \u00b7 SWIM-UP BAR",
+  "start_nominal": 46.6
+ },
+ {
+  "k": "l11",
+  "part": "a1",
+  "idx": 11,
+  "start": 51.6,
+  "dur": 7.533,
+  "photos": [
+   88,
+   89,
+   86
+  ],
+  "caption": "ACTIVITY POOL \u00b7 SPLASH POOL \u00b7 QUIET POOL \u00b7 FREE WATER PARK",
+  "start_nominal": 51.9
+ },
+ {
+  "k": "l12",
+  "part": "a1",
+  "idx": 12,
+  "start": 59.133,
+  "dur": 2.733,
+  "photos": [
+   1069
+  ],
+  "caption": "PARA\u00cdSO LINDO \u00b7 BIG ON WATER",
+  "start_nominal": 59.533
+ },
+ {
+  "k": "l13",
+  "part": "a1",
+  "idx": 13,
+  "start": 61.867,
+  "dur": 5.667,
+  "photos": [
+   1072,
+   1079,
+   1070
+  ],
+  "caption": "7 SLIDES \u00b7 LAZY RIVER",
+  "start_nominal": 62.3
+ },
+ {
+  "k": "l14",
+  "part": "a1",
+  "idx": 14,
+  "start": 67.533,
+  "dur": 5.067,
+  "photos": [
+   1076,
+   1085,
+   1086
+  ],
+  "caption": "WAVE POOL \u00b7 SWIM-UP BAR \u00b7 ENTRY INCLUDED",
+  "start_nominal": 67.967
+ },
+ {
+  "k": "l15",
+  "part": "a2",
+  "idx": 15,
+  "start": 72.6,
+  "dur": 1.933,
+  "photos": [
+   1080
+  ],
+  "caption": "STEP ONTO THE BEACH",
+  "start_nominal": 73.033
+ },
+ {
+  "k": "l16",
+  "part": "a2",
+  "idx": 16,
+  "start": 74.533,
+  "dur": 8.3,
+  "photos": [
+   24,
+   9,
+   99
+  ],
+  "caption": "CANC\u00daN \u00b7 TOWELS INCLUDED \u00b7 YOGA \u00b7 VOLLEYBALL \u00b7 TENNIS",
+  "start_nominal": 75.0
+ },
+ {
+  "k": "l17",
+  "part": "a2",
+  "idx": 17,
+  "start": 82.833,
+  "dur": 5.467,
+  "photos": [
+   1008,
+   1016
+  ],
+  "caption": "PARA\u00cdSO LINDO \u00b7 A WIDE WHITE BEACH \u00b7 BLUE FLAG",
+  "start_nominal": 83.4
+ },
+ {
+  "k": "l18",
+  "part": "a2",
+  "idx": 18,
+  "start": 88.3,
+  "dur": 7.933,
+  "photos": [
+   1035,
+   1064,
+   1031
+  ],
+  "caption": "PALAPAS \u00b7 2 BEACH BARS \u00b7 WINDSURFING \u00b7 KAYAKING",
+  "start_nominal": 88.933
+ },
+ {
+  "k": "l19",
+  "part": "a2",
+  "idx": 19,
+  "start": 96.233,
+  "dur": 0.933,
+  "photos": [
+   32
+  ],
+  "caption": "HUNGRY?",
+  "start_nominal": 96.867
+ },
+ {
+  "k": "l20",
+  "part": "a2",
+  "idx": 20,
+  "start": 97.167,
+  "dur": 1.767,
+  "photos": [
+   1051
+  ],
+  "caption": "BOTH HAVE YOU COVERED",
+  "start_nominal": 97.833
+ },
+ {
+  "k": "l21",
+  "part": "a2",
+  "idx": 21,
+  "start": 98.933,
+  "dur": 5.3,
+  "photos": [
+   23
+  ],
+  "caption": "CANC\u00daN \u00b7 FREE BREAKFAST BUFFET \u00b7 THEMED DINNERS",
+  "start_nominal": 99.633
+ },
+ {
+  "k": "l22",
+  "part": "a2",
+  "idx": 22,
+  "start": 104.233,
+  "dur": 6.967,
+  "photos": [
+   46,
+   8
+  ],
+  "caption": "WOOD-FIRED ITALIAN \u00b7 TEPPANYAKI AT NAGA HIBACHI",
+  "start_nominal": 104.967
+ },
+ {
+  "k": "l23",
+  "part": "a2",
+  "idx": 23,
+  "start": 111.2,
+  "dur": 6.867,
+  "photos": [
+   49,
+   16
+  ],
+  "caption": "STEAK HOUSE \u00b7 CARIBBEAN \u00b7 STARCAF\u00c9 24 HOURS",
+  "start_nominal": 111.933
+ },
+ {
+  "k": "l24",
+  "part": "a2",
+  "idx": 24,
+  "start": 118.067,
+  "dur": 8.1,
+  "photos": [
+   1052,
+   1053,
+   1010
+  ],
+  "caption": "PARA\u00cdSO LINDO \u00b7 FREE BREAKFAST \u00b7 INTERNATIONAL BUFFET",
+  "start_nominal": 118.8
+ },
+ {
+  "k": "l25",
+  "part": "a2",
+  "idx": 25,
+  "start": 126.167,
+  "dur": 5.733,
+  "photos": [
+   1020,
+   1050,
+   1094
+  ],
+  "caption": "STEAKHOUSE \u00b7 GREEK \u00b7 ITALIAN \u00b7 MEXICAN \u00b7 FRENCH",
+  "start_nominal": 127.0
+ },
+ {
+  "k": "l26",
+  "part": "a2",
+  "idx": 26,
+  "start": 131.9,
+  "dur": 5.733,
+  "photos": [
+   1054,
+   1090,
+   1092
+  ],
+  "caption": "THE WAVES RESORTS NEXT DOOR \u00b7 TEPPANYAKI GRILL",
+  "start_nominal": 132.833
+ },
+ {
+  "k": "l27",
+  "part": "a3",
+  "idx": 27,
+  "start": 137.633,
+  "dur": 3.833,
+  "photos": [
+   1083
+  ],
+  "caption": "AFTER SUNSET \u00b7 BOTH LIGHT UP A STAGE",
+  "start_nominal": 138.667
+ },
+ {
+  "k": "l28",
+  "part": "a3",
+  "idx": 28,
+  "start": 141.467,
+  "dur": 9.567,
+  "photos": [
+   7,
+   20,
+   45
+  ],
+  "caption": "CANC\u00daN \u00b7 A PROFESSIONAL SHOW EVERY NIGHT",
+  "start_nominal": 142.5
+ },
+ {
+  "k": "l29",
+  "part": "a3",
+  "idx": 29,
+  "start": 151.033,
+  "dur": 5.5,
+  "photos": [
+   1028
+  ],
+  "caption": "PARA\u00cdSO LINDO \u00b7 A THEATER SHOW EVERY NIGHT",
+  "start_nominal": 152.133
+ },
+ {
+  "k": "l30",
+  "part": "a3",
+  "idx": 30,
+  "start": 156.533,
+  "dur": 8.033,
+  "photos": [
+   1021,
+   1034,
+   1058
+  ],
+  "caption": "10 BARS \u00b7 GIANT AQUARIUM \u00b7 A NIGHTCLUB",
+  "start_nominal": 157.633
+ },
+ {
+  "k": "l31",
+  "part": "a3",
+  "idx": 31,
+  "start": 164.567,
+  "dur": 2.1,
+  "photos": [
+   82
+  ],
+  "caption": "TIME FOR A LOOK AT THE ROOMS",
+  "start_nominal": 165.667
+ },
+ {
+  "k": "l32",
+  "part": "a3",
+  "idx": 32,
+  "start": 166.667,
+  "dur": 2.9,
+  "photos": [
+   70
+  ],
+  "caption": "CANC\u00daN \u00b7 OCEAN VIEWS",
+  "start_nominal": 167.8
+ },
+ {
+  "k": "l33",
+  "part": "a3",
+  "idx": 33,
+  "start": 169.567,
+  "dur": 6.1,
+  "photos": [
+   2,
+   72
+  ],
+  "caption": "PREMIUM OCEAN VIEW \u00b7 ALMOST 400 SQ FT \u00b7 SLEEPS 4",
+  "start_nominal": 170.7
+ },
+ {
+  "k": "l34",
+  "part": "a3",
+  "idx": 34,
+  "start": 175.667,
+  "dur": 5.9,
+  "photos": [
+   37,
+   73,
+   80
+  ],
+  "caption": "OCEANFRONT VILLA \u00b7 SWIM-OUT BEACHFRONT VILLA",
+  "start_nominal": 176.8
+ },
+ {
+  "k": "l35",
+  "part": "a3",
+  "idx": 35,
+  "start": 181.567,
+  "dur": 5.333,
+  "photos": [
+   76,
+   12
+  ],
+  "caption": "MASTER SUITE \u00b7 ALMOST 1,500 SQ FT",
+  "start_nominal": 182.8
+ },
+ {
+  "k": "l36",
+  "part": "a3",
+  "idx": 36,
+  "start": 186.9,
+  "dur": 4.567,
+  "photos": [
+   83,
+   62
+  ],
+  "caption": "FREE MINIBAR \u00b7 SAFE \u00b7 WI-FI",
+  "start_nominal": 188.133
+ },
+ {
+  "k": "l37",
+  "part": "a3",
+  "idx": 37,
+  "start": 191.467,
+  "dur": 9.9,
+  "photos": [
+   1039,
+   1040,
+   1057
+  ],
+  "caption": "PARA\u00cdSO LINDO \u00b7 14 ROOM TYPES \u00b7 BALCONY \u00b7 AC \u00b7 MINIBAR",
+  "start_nominal": 192.7
+ },
+ {
+  "k": "l38",
+  "part": "a3",
+  "idx": 38,
+  "start": 201.367,
+  "dur": 6.9,
+  "photos": [
+   1059,
+   1061,
+   1042
+  ],
+  "caption": "TROPICAL VIEW \u00b7 NEAR THE POOL OR BEACH \u00b7 JUNIOR SUITE",
+  "start_nominal": 202.633
+ },
+ {
+  "k": "l39",
+  "part": "a4",
+  "idx": 39,
+  "start": 208.267,
+  "dur": 2.9,
+  "photos": [
+   18
+  ],
+  "caption": "OUT THE FRONT DOOR",
+  "start_nominal": 209.6
+ },
+ {
+  "k": "l40",
+  "part": "a4",
+  "idx": 40,
+  "start": 211.167,
+  "dur": 7.967,
+  "photos": [
+   10,
+   41,
+   81
+  ],
+  "caption": "CANC\u00daN \u00b7 LAGOON 1 MIN \u00b7 MALLS 2 MIN ON FOOT",
+  "start_nominal": 212.533
+ },
+ {
+  "k": "l41",
+  "part": "a4",
+  "idx": 41,
+  "start": 219.133,
+  "dur": 3.5,
+  "photos": [
+   43
+  ],
+  "caption": "AIRPORT ABOUT 24 MIN BY CAR",
+  "start_nominal": 220.5
+ },
+ {
+  "k": "l42",
+  "part": "a4",
+  "idx": 42,
+  "start": 222.633,
+  "dur": 6.9,
+  "photos": [
+   1045,
+   1046
+  ],
+  "caption": "PARA\u00cdSO LINDO \u00b7 MAROMA BEACH 9 MIN \u00b7 AIRPORT 34 MIN",
+  "start_nominal": 224.0
+ },
+ {
+  "k": "l43",
+  "part": "a4",
+  "idx": 43,
+  "start": 229.533,
+  "dur": 4.9,
+  "photos": [
+   90,
+   1089
+  ],
+  "caption": "BOTH HAVE A SPA AND GOLF NEARBY \u00b7 FREE PARKING",
+  "start_nominal": 230.9
+ },
+ {
+  "k": "l44",
+  "part": "a4",
+  "idx": 44,
+  "start": 234.433,
+  "dur": 2.333,
+  "photos": [
+   75
+  ],
+  "caption": "GUESTS HAVE PLENTY TO SAY",
+  "start_nominal": 235.8
+ },
+ {
+  "k": "l45",
+  "part": "a4",
+  "idx": 45,
+  "start": 236.767,
+  "dur": 11.4,
+  "photos": [
+   1087,
+   64
+  ],
+  "caption": "CANC\u00daN 8.4 / 10 \u00b7 PARA\u00cdSO LINDO 8.8 / 10",
+  "start_nominal": 238.167
+ },
+ {
+  "k": "l46",
+  "part": "a4",
+  "idx": 46,
+  "start": 248.167,
+  "dur": 5.733,
+  "photos": [
+   66,
+   61
+  ],
+  "caption": "CANC\u00daN \u00b7 FRIENDLY STAFF \u00b7 CLEAN ROOMS \u00b7 SWIM-UP BAR",
+  "start_nominal": 249.633
+ },
+ {
+  "k": "l47",
+  "part": "a4",
+  "idx": 47,
+  "start": 253.9,
+  "dur": 6.3,
+  "photos": [
+   1036,
+   1060
+  ],
+  "caption": "PARA\u00cdSO LINDO \u00b7 CLEAN ROOMS \u00b7 FOOD \u00b7 AQUA AEROBICS",
+  "start_nominal": 255.367
+ },
+ {
+  "k": "l48",
+  "part": "a4",
+  "idx": 48,
+  "start": 260.2,
+  "dur": 2.933,
+  "photos": [
+   68
+  ],
+  "caption": "TWO QUICK TIPS",
+  "start_nominal": 261.733
+ },
+ {
+  "k": "l49",
+  "part": "a4",
+  "idx": 49,
+  "start": 263.133,
+  "dur": 4.967,
+  "photos": [
+   11,
+   17
+  ],
+  "caption": "CANC\u00daN \u00b7 RESERVE THE HIBACHI \u00b7 BOOK THE SPA",
+  "start_nominal": 264.7
+ },
+ {
+  "k": "l50",
+  "part": "a4",
+  "idx": 50,
+  "start": 268.1,
+  "dur": 8.1,
+  "photos": [
+   1073,
+   1005,
+   1018
+  ],
+  "caption": "PARA\u00cdSO LINDO \u00b7 CREDIT CARD OR ID \u00b7 BOOK THE JAPANESE",
+  "start_nominal": 269.667
+ },
+ {
+  "k": "l51",
+  "part": "a4",
+  "idx": 51,
+  "start": 276.2,
+  "dur": 2.633,
+  "photos": [
+   1
+  ],
+  "caption": "WHO IS EACH ONE FOR?",
+  "start_nominal": 277.867
+ },
+ {
+  "k": "l52",
+  "part": "a4",
+  "idx": 52,
+  "start": 278.833,
+  "dur": 9.567,
+  "photos": [
+   6,
+   21,
+   92
+  ],
+  "caption": "CANC\u00daN \u00b7 A SHOW \u00b7 AN INFINITY POOL \u00b7 THE OCEAN AT YOUR WINDOW",
+  "start_nominal": 280.5
+ },
+ {
+  "k": "l53",
+  "part": "a4",
+  "idx": 53,
+  "start": 288.4,
+  "dur": 8.1,
+  "photos": [
+   1029,
+   1075,
+   1081
+  ],
+  "caption": "PARA\u00cdSO LINDO \u00b7 7 SLIDES \u00b7 BLUE FLAG \u00b7 MANY RESTAURANTS",
+  "start_nominal": 290.133
+ },
+ {
+  "k": "l54",
+  "part": "a4",
+  "idx": 54,
+  "start": 296.5,
+  "dur": 3.167,
+  "photos": [
+   28
+  ],
+  "caption": "BOTH LINKS ARE IN THE DESCRIPTION",
+  "start_nominal": 298.333
+ }
+]

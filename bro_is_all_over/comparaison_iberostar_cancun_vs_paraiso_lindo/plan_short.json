@@ -1,0 +1,75 @@
+[
+ {
+  "k": "s00",
+  "part": "short",
+  "idx": 0,
+  "start": 0,
+  "dur": 3.267,
+  "photos": [
+   42
+  ],
+  "caption": "TWO IBEROSTAR SELECTION RESORTS",
+  "start_nominal": 0.0
+ },
+ {
+  "k": "s01",
+  "part": "short",
+  "idx": 1,
+  "start": 3.267,
+  "dur": 4.533,
+  "photos": [
+   44
+  ],
+  "caption": "A SHOW EVERY NIGHT \u00b7 AN INFINITY POOL",
+  "start_nominal": 3.267
+ },
+ {
+  "k": "s02",
+  "part": "short",
+  "idx": 2,
+  "start": 7.8,
+  "dur": 4.367,
+  "photos": [
+   1068
+  ],
+  "caption": "A WATER PARK WITH 7 SLIDES",
+  "start_nominal": 7.833
+ },
+ {
+  "k": "s03",
+  "part": "short",
+  "idx": 3,
+  "start": 12.167,
+  "dur": 4.0,
+  "photos": [
+   87,
+   1087
+  ],
+  "caption": "GUESTS RATE THEM 8.4 AND 8.8 / 10",
+  "start_nominal": 12.233
+ },
+ {
+  "k": "s04",
+  "part": "short",
+  "idx": 4,
+  "start": 16.167,
+  "dur": 1.533,
+  "photos": [
+   1043
+  ],
+  "caption": "WHICH ONE FITS YOU?",
+  "start_nominal": 16.267
+ },
+ {
+  "k": "s05",
+  "part": "short",
+  "idx": 5,
+  "start": 17.7,
+  "dur": 4.567,
+  "photos": [
+   5
+  ],
+  "caption": "FULL COMPARISON ON MY CHANNEL",
+  "start_nominal": 17.833
+ }
+]
