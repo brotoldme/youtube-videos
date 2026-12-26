@@ -1,0 +1,70 @@
+[
+ {
+  "k": "s00",
+  "part": "short",
+  "idx": 0,
+  "start": 0.0,
+  "dur": 4.767,
+  "photos": [
+   42
+  ],
+  "caption": "FREE WATER PARK \u00b7 6 SLIDES \u00b7 BEACH"
+ },
+ {
+  "k": "s01",
+  "part": "short",
+  "idx": 1,
+  "start": 4.767,
+  "dur": 2.967,
+  "photos": [
+   1
+  ],
+  "caption": "RIU BAMB\u00da \u00b7 PUNTA CANA"
+ },
+ {
+  "k": "s02",
+  "part": "short",
+  "idx": 2,
+  "start": 7.733,
+  "dur": 4.033,
+  "photos": [
+   43,
+   48
+  ],
+  "caption": "KAMIKAZE SLIDE \u00b7 SWIM-UP BAR"
+ },
+ {
+  "k": "s03",
+  "part": "short",
+  "idx": 3,
+  "start": 11.767,
+  "dur": 4.633,
+  "photos": [
+   87,
+   19
+  ],
+  "caption": "BUFFET \u00b7 THEMED RESTAURANTS \u00b7 PARTY NIGHT"
+ },
+ {
+  "k": "s04",
+  "part": "short",
+  "idx": 4,
+  "start": 16.4,
+  "dur": 2.867,
+  "photos": [
+   32
+  ],
+  "caption": "GUESTS GIVE IT 7.8 / 10"
+ },
+ {
+  "k": "s05",
+  "part": "short",
+  "idx": 5,
+  "start": 19.267,
+  "dur": 4.233,
+  "photos": [
+   7
+  ],
+  "caption": "FULL TOUR ON MY CHANNEL"
+ }
+]

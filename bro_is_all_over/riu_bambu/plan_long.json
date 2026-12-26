@@ -1,0 +1,445 @@
+[
+ {
+  "k": "l00",
+  "part": "p1",
+  "idx": 0,
+  "start": 0.0,
+  "dur": 6.833,
+  "photos": [
+   1
+  ],
+  "caption": "6 WATER SLIDES \u00b7 SWIM-UP BARS \u00b7 BEACH"
+ },
+ {
+  "k": "l01",
+  "part": "p1",
+  "idx": 1,
+  "start": 6.833,
+  "dur": 3.633,
+  "photos": [
+   8
+  ],
+  "caption": "RIU BAMB\u00da \u00b7 ARENA GORDA BEACH"
+ },
+ {
+  "k": "l02",
+  "part": "p1",
+  "idx": 2,
+  "start": 10.467,
+  "dur": 6.467,
+  "photos": [
+   30,
+   41
+  ],
+  "caption": "WATER PARK \u00b7 POOLS \u00b7 FOOD \u00b7 NIGHTLIFE \u00b7 ROOMS"
+ },
+ {
+  "k": "l03",
+  "part": "p1",
+  "idx": 3,
+  "start": 16.933,
+  "dur": 3.833,
+  "photos": [
+   32
+  ],
+  "caption": "STAY TO THE END \u00b7 WHAT GUESTS SAY"
+ },
+ {
+  "k": "l04",
+  "part": "p1",
+  "idx": 4,
+  "start": 20.767,
+  "dur": 1.9,
+  "photos": [
+   97
+  ],
+  "caption": "START WITH THE SPLASH"
+ },
+ {
+  "k": "l05",
+  "part": "p1",
+  "idx": 5,
+  "start": 22.667,
+  "dur": 10.333,
+  "photos": [
+   42,
+   43,
+   46
+  ],
+  "caption": "SPLASH WATER WORLD \u00b7 FREE \u00b7 6 SLIDES"
+ },
+ {
+  "k": "l06",
+  "part": "p1",
+  "idx": 6,
+  "start": 33.0,
+  "dur": 2.6,
+  "photos": [
+   94
+  ],
+  "caption": "OPEN 6 DAYS A WEEK"
+ },
+ {
+  "k": "l07",
+  "part": "p1",
+  "idx": 7,
+  "start": 35.6,
+  "dur": 2.5,
+  "photos": [
+   31
+  ],
+  "caption": "BETWEEN RIDES \u00b7 THE POOLS"
+ },
+ {
+  "k": "l08",
+  "part": "p1",
+  "idx": 8,
+  "start": 38.1,
+  "dur": 7.333,
+  "photos": [
+   48,
+   103,
+   109
+  ],
+  "caption": "5 OUTDOOR POOLS \u00b7 2 SWIM-UP BARS \u00b7 HOT TUB"
+ },
+ {
+  "k": "l09",
+  "part": "p1",
+  "idx": 9,
+  "start": 45.433,
+  "dur": 6.6,
+  "photos": [
+   78,
+   7,
+   20
+  ],
+  "caption": "BEACH \u00b7 LOUNGERS \u00b7 TOWELS \u00b7 BOATING \u00b7 SCUBA"
+ },
+ {
+  "k": "l10",
+  "part": "p2",
+  "idx": 10,
+  "start": 52.033,
+  "dur": 2.333,
+  "photos": [
+   56
+  ],
+  "caption": "SLIDES WORK UP AN APPETITE"
+ },
+ {
+  "k": "l11",
+  "part": "p2",
+  "idx": 11,
+  "start": 54.367,
+  "dur": 7.233,
+  "photos": [
+   87,
+   88,
+   89,
+   86
+  ],
+  "caption": "MAIN BUFFET \u00b7 LIVE COOKING \u00b7 BREAKFAST 7\u201310"
+ },
+ {
+  "k": "l12",
+  "part": "p2",
+  "idx": 12,
+  "start": 61.6,
+  "dur": 4.033,
+  "photos": [
+   114,
+   57
+  ],
+  "caption": "THEMED RESTAURANTS"
+ },
+ {
+  "k": "l13",
+  "part": "p2",
+  "idx": 13,
+  "start": 65.633,
+  "dur": 8.9,
+  "photos": [
+   33,
+   90,
+   54,
+   55
+  ],
+  "caption": "SAN ANGELO \u00b7 HIBACHI \u00b7 PALM BEACH \u00b7 OL\u00c9"
+ },
+ {
+  "k": "l14",
+  "part": "p2",
+  "idx": 14,
+  "start": 74.533,
+  "dur": 7.133,
+  "photos": [
+   16,
+   39,
+   10,
+   91
+  ],
+  "caption": "MEALS \u00b7 SNACKS \u00b7 DRINKS INCLUDED"
+ },
+ {
+  "k": "l15",
+  "part": "p3",
+  "idx": 15,
+  "start": 81.667,
+  "dur": 2.7,
+  "photos": [
+   60
+  ],
+  "caption": "AFTER DINNER, THE PARTY BEGINS"
+ },
+ {
+  "k": "l16",
+  "part": "p3",
+  "idx": 16,
+  "start": 84.367,
+  "dur": 12.0,
+  "photos": [
+   19,
+   64,
+   111,
+   73,
+   82
+  ],
+  "caption": "RIU PARTY \u00b7 DANCERS \u00b7 STILT WALKERS \u00b7 DJ"
+ },
+ {
+  "k": "l17",
+  "part": "p3",
+  "idx": 17,
+  "start": 96.367,
+  "dur": 3.3,
+  "photos": [
+   2
+  ],
+  "caption": "COME BEDTIME"
+ },
+ {
+  "k": "l18",
+  "part": "p3",
+  "idx": 18,
+  "start": 99.667,
+  "dur": 5.9,
+  "photos": [
+   104,
+   53
+  ],
+  "caption": "ABOUT 1,000 ROOMS \u00b7 1 OR 2 FLOORS"
+ },
+ {
+  "k": "l19",
+  "part": "p3",
+  "idx": 19,
+  "start": 105.567,
+  "dur": 6.067,
+  "photos": [
+   27,
+   38,
+   17
+  ],
+  "caption": "BALCONY \u00b7 MINIBAR \u00b7 LIQUOR DISPENSER \u00b7 SAFE \u00b7 WIFI"
+ },
+ {
+  "k": "l20",
+  "part": "p3",
+  "idx": 20,
+  "start": 111.633,
+  "dur": 5.567,
+  "photos": [
+   28,
+   63,
+   69
+  ],
+  "caption": "DELUXE \u00b7 KING OR 2 DOUBLES \u00b7 FAMILY SOFA BED"
+ },
+ {
+  "k": "l21",
+  "part": "p4",
+  "idx": 21,
+  "start": 117.2,
+  "dur": 1.667,
+  "photos": [
+   50
+  ],
+  "caption": "WANT A SLOWER PACE?"
+ },
+ {
+  "k": "l22",
+  "part": "p4",
+  "idx": 22,
+  "start": 118.867,
+  "dur": 1.467,
+  "photos": [
+   13
+  ],
+  "caption": "TRY THE SPA"
+ },
+ {
+  "k": "l23",
+  "part": "p4",
+  "idx": 23,
+  "start": 120.333,
+  "dur": 11.333,
+  "photos": [
+   18,
+   11
+  ],
+  "caption": "RENOVA SPA \u00b7 3 TREATMENT ROOMS \u00b7 SAUNA \u00b7 STEAM ROOM"
+ },
+ {
+  "k": "l24",
+  "part": "p4",
+  "idx": 24,
+  "start": 131.667,
+  "dur": 2.833,
+  "photos": [
+   23
+  ],
+  "caption": "GYM \u00b7 FITNESS CLASSES"
+ },
+ {
+  "k": "l25",
+  "part": "p4",
+  "idx": 25,
+  "start": 134.5,
+  "dur": 3.1,
+  "photos": [
+   9
+  ],
+  "caption": "VENTURING OUT"
+ },
+ {
+  "k": "l26",
+  "part": "p4",
+  "idx": 26,
+  "start": 137.6,
+  "dur": 6.8,
+  "photos": [
+   22,
+   100,
+   40
+  ],
+  "caption": "PUNTA BLANCA GOLF \u00b7 15 MIN WALK \u00b7 IBEROSTAR GOLF \u00b7 4 MIN"
+ },
+ {
+  "k": "l27",
+  "part": "p4",
+  "idx": 27,
+  "start": 144.4,
+  "dur": 4.267,
+  "photos": [
+   80
+  ],
+  "caption": "AIRPORT \u00b7 ABOUT 30 MIN \u00b7 FREE PARKING"
+ },
+ {
+  "k": "l28",
+  "part": "p5",
+  "idx": 28,
+  "start": 148.667,
+  "dur": 2.1,
+  "photos": [
+   52
+  ],
+  "caption": "WHAT GUESTS SAY"
+ },
+ {
+  "k": "l29",
+  "part": "p5",
+  "idx": 29,
+  "start": 150.767,
+  "dur": 5.667,
+  "photos": [
+   101
+  ],
+  "caption": "7.8 / 10 \u00b7 FROM 2,830 REVIEWS"
+ },
+ {
+  "k": "l30",
+  "part": "p5",
+  "idx": 30,
+  "start": 156.433,
+  "dur": 8.567,
+  "photos": [
+   14,
+   49,
+   72
+  ],
+  "caption": "BEACH \u00b7 POOLS \u00b7 FOOD \u00b7 ACTIVITIES"
+ },
+ {
+  "k": "l31",
+  "part": "p5",
+  "idx": 31,
+  "start": 165.0,
+  "dur": 1.633,
+  "photos": [
+   6
+  ],
+  "caption": "KEEP THESE IN MIND"
+ },
+ {
+  "k": "l32",
+  "part": "p5",
+  "idx": 32,
+  "start": 166.633,
+  "dur": 5.0,
+  "photos": [
+   74
+  ],
+  "caption": "CHECK-IN 3 PM \u00b7 CHECK-OUT NOON"
+ },
+ {
+  "k": "l33",
+  "part": "p5",
+  "idx": 33,
+  "start": 171.633,
+  "dur": 2.7,
+  "photos": [
+   12
+  ],
+  "caption": "MINIMUM CHECK-IN AGE 18"
+ },
+ {
+  "k": "l34",
+  "part": "p5",
+  "idx": 34,
+  "start": 174.333,
+  "dur": 9.0,
+  "photos": [
+   44,
+   113
+  ],
+  "caption": "SLIDES MIN. HEIGHT ABOUT 4 FT \u00b7 NO ELEVATORS"
+ },
+ {
+  "k": "l35",
+  "part": "p5",
+  "idx": 35,
+  "start": 183.333,
+  "dur": 3.3,
+  "photos": [
+   115,
+   71
+  ],
+  "caption": "ARRIVE EARLY AT THE STEAKHOUSE"
+ },
+ {
+  "k": "l36",
+  "part": "p5",
+  "idx": 36,
+  "start": 186.633,
+  "dur": 9.033,
+  "photos": [
+   51,
+   98,
+   95,
+   96
+  ],
+  "caption": "WATER PARK \u00b7 BEACH \u00b7 LINK BELOW"
+ }
+]
