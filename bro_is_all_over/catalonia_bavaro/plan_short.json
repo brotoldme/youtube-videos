@@ -1,0 +1,59 @@
+[
+ {
+  "k": "s00",
+  "part": "short",
+  "idx": 0,
+  "start": 0.0,
+  "dur": 5.1,
+  "photos": [
+   52
+  ],
+  "caption": "GOLF 3 MIN WALK \u00b7 PRIVATE BEACH"
+ },
+ {
+  "k": "s01",
+  "part": "short",
+  "idx": 1,
+  "start": 5.1,
+  "dur": 2.267,
+  "photos": [
+   18
+  ],
+  "caption": "CATALONIA B\u00c1VARO"
+ },
+ {
+  "k": "s02",
+  "part": "short",
+  "idx": 2,
+  "start": 7.367,
+  "dur": 8.133,
+  "photos": [
+   55,
+   46,
+   12
+  ],
+  "caption": "PLAY \u00b7 RELAX \u00b7 DINE"
+ },
+ {
+  "k": "s03",
+  "part": "short",
+  "idx": 3,
+  "start": 15.5,
+  "dur": 2.867,
+  "photos": [
+   19
+  ],
+  "caption": "GUESTS GIVE IT 7.8 / 10"
+ },
+ {
+  "k": "s04",
+  "part": "short",
+  "idx": 4,
+  "start": 18.367,
+  "dur": 4.267,
+  "photos": [
+   0
+  ],
+  "caption": "FULL TOUR ON MY CHANNEL"
+ }
+]
