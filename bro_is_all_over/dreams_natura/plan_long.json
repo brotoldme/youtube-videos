@@ -1,0 +1,394 @@
+[
+ {
+  "k": "l00",
+  "part": "p1",
+  "idx": 0,
+  "start": 0.0,
+  "dur": 4.633,
+  "photos": [
+   5
+  ],
+  "caption": "FREE WATER PARK \u00b7 LAZY RIVER"
+ },
+ {
+  "k": "l01",
+  "part": "p1",
+  "idx": 1,
+  "start": 4.633,
+  "dur": 5.7,
+  "photos": [
+   8
+  ],
+  "caption": "DREAMS NATURA RESORT & SPA \u00b7 PUERTO MORELOS"
+ },
+ {
+  "k": "l02",
+  "part": "p1",
+  "idx": 2,
+  "start": 10.333,
+  "dur": 6.567,
+  "photos": [
+   3,
+   50
+  ],
+  "caption": "WATER PARK \u00b7 POOLS \u00b7 FOOD \u00b7 SPA \u00b7 ROOMS \u00b7 AREA"
+ },
+ {
+  "k": "l03",
+  "part": "p1",
+  "idx": 3,
+  "start": 16.9,
+  "dur": 3.733,
+  "photos": [
+   24
+  ],
+  "caption": "STAY TO THE END \u00b7 WHAT GUESTS SAY"
+ },
+ {
+  "k": "l04",
+  "part": "p1",
+  "idx": 4,
+  "start": 20.633,
+  "dur": 2.3,
+  "photos": [
+   36
+  ],
+  "caption": "FIRST STOP, THE WATER PARK"
+ },
+ {
+  "k": "l05",
+  "part": "p1",
+  "idx": 5,
+  "start": 22.933,
+  "dur": 6.0,
+  "photos": [
+   33,
+   68
+  ],
+  "caption": "FREE FOR GUESTS \u00b7 LAZY RIVER \u00b7 WATER SLIDES"
+ },
+ {
+  "k": "l06",
+  "part": "p2",
+  "idx": 6,
+  "start": 28.933,
+  "dur": 2.2,
+  "photos": [
+   23
+  ],
+  "caption": "THEN COOL OFF AT THE POOLS"
+ },
+ {
+  "k": "l07",
+  "part": "p2",
+  "idx": 7,
+  "start": 31.133,
+  "dur": 5.9,
+  "photos": [
+   34,
+   52
+  ],
+  "caption": "4 OUTDOOR POOLS \u00b7 2 HOT TUBS \u00b7 SWIM-UP BAR \u00b7 POOLSIDE BAR"
+ },
+ {
+  "k": "l08",
+  "part": "p2",
+  "idx": 8,
+  "start": 37.033,
+  "dur": 3.067,
+  "photos": [
+   37
+  ],
+  "caption": "CABANAS \u00b7 EXTRA CHARGE"
+ },
+ {
+  "k": "l09",
+  "part": "p2",
+  "idx": 9,
+  "start": 40.1,
+  "dur": 7.667,
+  "photos": [
+   49,
+   22,
+   48
+  ],
+  "caption": "WHITE SAND BEACH \u00b7 KAYAKING \u00b7 ZIPLINING \u00b7 YOGA \u00b7 VOLLEYBALL"
+ },
+ {
+  "k": "l10",
+  "part": "p2",
+  "idx": 10,
+  "start": 47.767,
+  "dur": 2.233,
+  "photos": [
+   25
+  ],
+  "caption": "HUNGRY AFTER ALL THAT SPLASHING?"
+ },
+ {
+  "k": "l11",
+  "part": "p2",
+  "idx": 11,
+  "start": 50.0,
+  "dur": 2.6,
+  "photos": [
+   35
+  ],
+  "caption": "THE RESORT HAS 5 RESTAURANTS"
+ },
+ {
+  "k": "l12",
+  "part": "p2",
+  "idx": 12,
+  "start": 52.6,
+  "dur": 8.033,
+  "photos": [
+   63,
+   64,
+   65,
+   39
+  ],
+  "caption": "WORLD CAFE \u00b7 BUFFET \u00b7 FRENCH \u00b7 SNACK BAR \u00b7 DELI"
+ },
+ {
+  "k": "l13",
+  "part": "p2",
+  "idx": 13,
+  "start": 60.633,
+  "dur": 5.533,
+  "photos": [
+   66,
+   67
+  ],
+  "caption": "MEALS \u00b7 SNACKS \u00b7 DRINKS INCLUDED \u00b7 24 H ROOM SERVICE"
+ },
+ {
+  "k": "l14",
+  "part": "p3",
+  "idx": 14,
+  "start": 66.167,
+  "dur": 7.767,
+  "photos": [
+   6,
+   7,
+   17,
+   12
+  ],
+  "caption": "THEME PARTIES \u00b7 WINE TASTING \u00b7 BARTENDING \u00b7 ARCADE \u00b7 BILLIARDS"
+ },
+ {
+  "k": "l15",
+  "part": "p3",
+  "idx": 15,
+  "start": 73.933,
+  "dur": 2.9,
+  "photos": [
+   1
+  ],
+  "caption": "BACK IN THE ROOM"
+ },
+ {
+  "k": "l16",
+  "part": "p3",
+  "idx": 16,
+  "start": 76.833,
+  "dur": 3.633,
+  "photos": [
+   18
+  ],
+  "caption": "553 ROOMS"
+ },
+ {
+  "k": "l17",
+  "part": "p3",
+  "idx": 17,
+  "start": 80.467,
+  "dur": 12.2,
+  "photos": [
+   16,
+   29,
+   26
+  ],
+  "caption": "JUNIOR SUITES \u00b7 ABOUT 560 SQ FT \u00b7 SMART TV \u00b7 MINIBAR \u00b7 WIFI"
+ },
+ {
+  "k": "l18",
+  "part": "p3",
+  "idx": 18,
+  "start": 92.667,
+  "dur": 7.167,
+  "photos": [
+   41,
+   43
+  ],
+  "caption": "SWIM-OUT SUITES \u00b7 MASTER SUITES \u00b7 ABOUT 934 SQ FT"
+ },
+ {
+  "k": "l19",
+  "part": "p4",
+  "idx": 19,
+  "start": 99.833,
+  "dur": 3.267,
+  "photos": [
+   0
+  ],
+  "caption": "FOR PURE RELAXATION \u00b7 THE SPA"
+ },
+ {
+  "k": "l20",
+  "part": "p4",
+  "idx": 20,
+  "start": 103.1,
+  "dur": 13.3,
+  "photos": [
+   11,
+   10,
+   4
+  ],
+  "caption": "CENOTE-STYLE SPA \u00b7 8 TREATMENT ROOMS \u00b7 STEAM ROOM \u00b7 SAUNA"
+ },
+ {
+  "k": "l21",
+  "part": "p4",
+  "idx": 21,
+  "start": 116.4,
+  "dur": 2.867,
+  "photos": [
+   14
+  ],
+  "caption": "GYM \u00b7 FITNESS CLASSES"
+ },
+ {
+  "k": "l22",
+  "part": "p4",
+  "idx": 22,
+  "start": 119.267,
+  "dur": 2.133,
+  "photos": [
+   30
+  ],
+  "caption": "BEYOND THE RESORT"
+ },
+ {
+  "k": "l23",
+  "part": "p4",
+  "idx": 23,
+  "start": 121.4,
+  "dur": 9.133,
+  "photos": [
+   44,
+   32
+  ],
+  "caption": "REEF NATIONAL PARK \u00b7 GOLF 15 MIN \u00b7 AIRPORT 25 MIN"
+ },
+ {
+  "k": "l24",
+  "part": "p4",
+  "idx": 24,
+  "start": 130.533,
+  "dur": 3.4,
+  "photos": [
+   42
+  ],
+  "caption": "FREE PARKING \u00b7 SELF OR VALET"
+ },
+ {
+  "k": "l25",
+  "part": "p5",
+  "idx": 25,
+  "start": 133.933,
+  "dur": 1.833,
+  "photos": [
+   54
+  ],
+  "caption": "WHAT DO GUESTS SAY?"
+ },
+ {
+  "k": "l26",
+  "part": "p5",
+  "idx": 26,
+  "start": 135.767,
+  "dur": 6.0,
+  "photos": [
+   40
+  ],
+  "caption": "8.4 / 10 \u00b7 FROM 1,533 REVIEWS"
+ },
+ {
+  "k": "l27",
+  "part": "p5",
+  "idx": 27,
+  "start": 141.767,
+  "dur": 6.8,
+  "photos": [
+   28
+  ],
+  "caption": "SERVICE \u00b7 POOLS \u00b7 SPA"
+ },
+ {
+  "k": "l28",
+  "part": "p5",
+  "idx": 28,
+  "start": 148.567,
+  "dur": 2.133,
+  "photos": [
+   19
+  ],
+  "caption": "LAST, A FEW TIPS"
+ },
+ {
+  "k": "l29",
+  "part": "p5",
+  "idx": 29,
+  "start": 150.7,
+  "dur": 5.0,
+  "photos": [
+   31
+  ],
+  "caption": "CHECK-IN 3 PM \u00b7 CHECK-OUT NOON"
+ },
+ {
+  "k": "l30",
+  "part": "p5",
+  "idx": 30,
+  "start": 155.7,
+  "dur": 2.633,
+  "photos": [
+   15
+  ],
+  "caption": "MINIMUM CHECK-IN AGE 18"
+ },
+ {
+  "k": "l31",
+  "part": "p5",
+  "idx": 31,
+  "start": 158.333,
+  "dur": 4.933,
+  "photos": [
+   45
+  ],
+  "caption": "WATER PARK ACCESS \u00b7 CONFIRM WITH YOUR ROOM RATE"
+ },
+ {
+  "k": "l32",
+  "part": "p5",
+  "idx": 32,
+  "start": 163.267,
+  "dur": 6.767,
+  "photos": [
+   2
+  ],
+  "caption": "SEAWEED AT TIMES \u00b7 THE POOLS ARE A GREAT ALTERNATIVE"
+ },
+ {
+  "k": "l33",
+  "part": "p5",
+  "idx": 33,
+  "start": 170.033,
+  "dur": 9.767,
+  "photos": [
+   27
+  ],
+  "caption": "FREE WATER PARK \u00b7 SPA \u00b7 BEACH \u00b7 LINK BELOW"
+ }
+]

@@ -1,0 +1,59 @@
+[
+ {
+  "k": "s00",
+  "part": "short",
+  "idx": 0,
+  "start": 0.0,
+  "dur": 6.533,
+  "photos": [
+   33
+  ],
+  "caption": "6 RESTAURANTS \u00b7 RIVIERA MAYA"
+ },
+ {
+  "k": "s01",
+  "part": "short",
+  "idx": 1,
+  "start": 6.533,
+  "dur": 4.267,
+  "photos": [
+   3
+  ],
+  "caption": "BLUEBAY GRAND ESMERALDA"
+ },
+ {
+  "k": "s02",
+  "part": "short",
+  "idx": 2,
+  "start": 10.8,
+  "dur": 4.3,
+  "photos": [
+   34,
+   13
+  ],
+  "caption": "POOLS \u00b7 WHITE SAND BEACH"
+ },
+ {
+  "k": "s03",
+  "part": "short",
+  "idx": 3,
+  "start": 15.1,
+  "dur": 5.333,
+  "photos": [
+   37,
+   53
+  ],
+  "caption": "MEALS \u00b7 SNACKS \u00b7 DRINKS INCLUDED"
+ },
+ {
+  "k": "s04",
+  "part": "short",
+  "idx": 4,
+  "start": 20.433,
+  "dur": 4.2,
+  "photos": [
+   0
+  ],
+  "caption": "FULL TOUR ON MY CHANNEL"
+ }
+]
