@@ -1,0 +1,60 @@
+[
+ {
+  "k": "s00",
+  "part": "short",
+  "idx": 0,
+  "start": 0.0,
+  "dur": 3.167,
+  "photos": [
+   85
+  ],
+  "caption": "A FREE WATER PARK"
+ },
+ {
+  "k": "s01",
+  "part": "short",
+  "idx": 1,
+  "start": 3.167,
+  "dur": 6.033,
+  "photos": [
+   32
+  ],
+  "caption": "ROYALTON SPLASH \u00b7 B\u00c1VARO \u00b7 PUNTA CANA"
+ },
+ {
+  "k": "s02",
+  "part": "short",
+  "idx": 2,
+  "start": 9.2,
+  "dur": 5.567,
+  "photos": [
+   81,
+   1,
+   19,
+   51
+  ],
+  "caption": "SLIDES \u00b7 POOLS \u00b7 BEACH \u00b7 SPA"
+ },
+ {
+  "k": "s03",
+  "part": "short",
+  "idx": 3,
+  "start": 14.767,
+  "dur": 2.867,
+  "photos": [
+   88
+  ],
+  "caption": "GUESTS GIVE IT 7.4 / 10"
+ },
+ {
+  "k": "s04",
+  "part": "short",
+  "idx": 4,
+  "start": 17.633,
+  "dur": 4.933,
+  "photos": [
+   46
+  ],
+  "caption": "FULL TOUR ON MY CHANNEL"
+ }
+]
