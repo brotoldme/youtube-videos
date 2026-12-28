@@ -1,0 +1,59 @@
+[
+ {
+  "k": "s00",
+  "part": "short",
+  "idx": 0,
+  "start": 0.0,
+  "dur": 3.967,
+  "photos": [
+   7
+  ],
+  "caption": "MASSAGES ON THE BEACH"
+ },
+ {
+  "k": "s01",
+  "part": "short",
+  "idx": 1,
+  "start": 3.967,
+  "dur": 4.433,
+  "photos": [
+   4
+  ],
+  "caption": "DREAMS TULUM \u00b7 RIVIERA MAYA"
+ },
+ {
+  "k": "s02",
+  "part": "short",
+  "idx": 2,
+  "start": 8.4,
+  "dur": 6.267,
+  "photos": [
+   33,
+   25,
+   1
+  ],
+  "caption": "SWIM-OUT ROOMS \u00b7 BEACH \u00b7 SPA \u00b7 NIGHTCLUB"
+ },
+ {
+  "k": "s03",
+  "part": "short",
+  "idx": 3,
+  "start": 14.667,
+  "dur": 2.867,
+  "photos": [
+   68
+  ],
+  "caption": "GUESTS GIVE IT 7.8 / 10"
+ },
+ {
+  "k": "s04",
+  "part": "short",
+  "idx": 4,
+  "start": 17.533,
+  "dur": 4.867,
+  "photos": [
+   67
+  ],
+  "caption": "FULL TOUR ON MY CHANNEL"
+ }
+]
