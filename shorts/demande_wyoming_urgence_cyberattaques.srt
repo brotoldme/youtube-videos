@@ -1,0 +1,35 @@
+1
+00:00:00,000 --> 00:00:03,100
+Hackers just pushed Wyoming
+into a state of emergency.
+
+2
+00:00:03,460 --> 00:00:06,920
+Four cyberattacks hit state systems
+and vendors in December.
+
+3
+00:00:07,300 --> 00:00:09,050
+The latest one came on Christmas Day.
+
+4
+00:00:09,410 --> 00:00:13,050
+Some personal information was stolen,
+and state websites went offline.
+
+5
+00:00:13,390 --> 00:00:16,070
+Officials say A.I. helped
+with the latest attacks.
+
+6
+00:00:16,410 --> 00:00:18,300
+Now, the National Guard is stepping in.
+
+7
+00:00:18,590 --> 00:00:19,500
+So who did it?
+
+8
+00:00:19,840 --> 00:00:21,700
+So far, nobody has been named.
