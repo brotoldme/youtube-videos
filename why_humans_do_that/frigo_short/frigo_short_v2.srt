@@ -1,0 +1,44 @@
+1
+00:00:00,000 --> 00:00:01,240
+You open the fridge.
+
+2
+00:00:01,440 --> 00:00:02,000
+You look.
+
+3
+00:00:02,400 --> 00:00:03,440
+Nothing interests you.
+
+4
+00:00:03,760 --> 00:00:04,480
+You close it.
+
+5
+00:00:04,960 --> 00:00:06,960
+Four minutes later, you open it again.
+
+6
+00:00:07,120 --> 00:00:09,680
+As if someone went grocery shopping while you were gone.
+
+7
+00:00:09,840 --> 00:00:11,520
+You are not even hungry.
+
+8
+00:00:11,600 --> 00:00:13,440
+So what exactly are you looking for?
+
+9
+00:00:13,683 --> 00:00:17,843
+Your brain remembers those lucky days, so it keeps suggesting: go look.
+
+10
+00:00:18,003 --> 00:00:19,003
+Maybe this time.
+
+11
+00:00:19,203 --> 00:00:22,483
+The fridge is the least exciting slot machine in the world.
+
