@@ -1,0 +1,44 @@
+1
+00:00:00,000 --> 00:00:02,200
+Elon Musk says he cut off Anthropic
+
+2
+00:00:02,200 --> 00:00:03,840
+at SpaceX and Tesla.
+
+3
+00:00:03,840 --> 00:00:06,900
+A new report says SpaceX engineers used
+Anthropic's Claude to train Grok,
+
+4
+00:00:06,900 --> 00:00:09,880
+Musk's own AI.
+
+5
+00:00:09,920 --> 00:00:13,640
+The report says Anthropic complained,
+and access was suspended.
+
+6
+00:00:13,680 --> 00:00:14,920
+Musk says no.
+
+7
+00:00:15,000 --> 00:00:18,440
+He says he cut them off,
+over what he calls tainted data.
+
+8
+00:00:18,520 --> 00:00:20,760
+He also says it was fixed within days,
+
+9
+00:00:20,760 --> 00:00:23,720
+and Tesla just signed a long-term deal
+with Anthropic.
+
+10
+00:00:23,920 --> 00:00:25,650
+So who really pulled the plug?
+
