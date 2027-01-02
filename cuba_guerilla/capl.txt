@@ -1,0 +1,365 @@
+--capbound7788
+Content-Type: application/json; charset=UTF-8
+
+{"snippet": {"videoId": "6ZAd3S2JNf4", "language": "en", "name": "English", "isDraft": false}}
+--capbound7788
+Content-Type: application/octet-stream
+
+1
+00:00:01,000 --> 00:00:04,360
+Cuba can't win this war. So what's the plan?
+
+2
+00:00:04,700 --> 00:00:08,860
+Cuba's army cannot win a conventional war against the United States.
+
+3
+00:00:08,860 --> 00:00:11,820
+And Cuba's own military plan admits it.
+
+4
+00:00:11,820 --> 00:00:14,060
+American warplanes just struck Havana,
+
+5
+00:00:14,060 --> 00:00:17,580
+and President Trump refuses to rule out sending ground troops.
+
+6
+00:00:17,580 --> 00:00:20,380
+In his words, all options are open.
+
+7
+00:00:20,380 --> 00:00:22,380
+So what does Cuba really have?
+
+8
+00:00:23,367 --> 00:00:27,607
+On December twenty-eighth, before dawn, bombs fell on Havana.
+
+9
+00:00:27,607 --> 00:00:31,767
+Thirty-two of them hit a naval shipyard and military installations.
+
+10
+00:00:31,767 --> 00:00:35,207
+Washington says it was targeting a drone and missile program.
+
+11
+00:00:35,207 --> 00:00:38,447
+Cuba denies having weapons that threaten anyone.
+
+12
+00:00:38,447 --> 00:00:42,127
+Since then, President Diaz-Canel has appeared in military uniform,
+
+13
+00:00:42,127 --> 00:00:43,967
+soldiers have been seen in the streets,
+
+14
+00:00:43,967 --> 00:00:45,927
+and the island is on a war footing.
+
+15
+00:00:46,800 --> 00:00:49,200
+On paper, the numbers are modest.
+
+16
+00:00:49,200 --> 00:00:52,480
+A British institute, the International Institute for Strategic
+
+17
+00:00:52,480 --> 00:00:56,360
+Studies, counts about forty-nine thousand active troops.
+
+18
+00:00:56,360 --> 00:00:58,480
+Around four hundred Soviet tanks.
+
+19
+00:00:58,480 --> 00:01:01,000
+Around four hundred anti-aircraft guns.
+
+20
+00:01:01,000 --> 00:01:04,800
+Eight MiG fighters, and nobody is sure how many can still fly.
+
+21
+00:01:04,800 --> 00:01:07,080
+And four attack helicopters.
+
+22
+00:01:07,080 --> 00:01:09,320
+Other experts count far more tanks,
+
+23
+00:01:09,320 --> 00:01:11,280
+but no one knows how many still run,
+
+24
+00:01:11,280 --> 00:01:13,280
+or how much fuel there is for them.
+
+25
+00:01:13,280 --> 00:01:16,400
+One Canadian expert on the Cuban army puts it simply:
+
+26
+00:01:16,400 --> 00:01:18,760
+it missed the technological revolution.
+
+27
+00:01:18,760 --> 00:01:22,240
+It has also shrunk, from nearly three hundred thousand soldiers to
+
+28
+00:01:22,240 --> 00:01:26,520
+about sixty thousand. There is one new element: drones.
+
+29
+00:01:26,520 --> 00:01:30,080
+American intelligence estimates Cuba has more than three hundred,
+
+30
+00:01:30,080 --> 00:01:31,973
+mostly from Russia and Iran.
+
+31
+00:01:31,973 --> 00:01:35,760
+Havana denies it, and that figure has not been independently verified.
+
+32
+00:01:36,633 --> 00:01:40,953
+To understand Cuba's plan, go back to December nineteen fifty-six.
+
+33
+00:01:40,953 --> 00:01:44,233
+A small yacht called the Granma lands on the Cuban coast with
+
+34
+00:01:44,233 --> 00:01:48,273
+eighty-two men on board, including Fidel Castro, his brother Raul,
+
+35
+00:01:48,273 --> 00:01:51,513
+and Che Guevara. It is a disaster.
+
+36
+00:01:51,513 --> 00:01:54,913
+The army finds them, and only a handful manage to regroup in the
+
+37
+00:01:54,913 --> 00:01:56,953
+mountains of the Sierra Maestra.
+
+38
+00:01:56,953 --> 00:02:00,153
+There, they strike, vanish, and recruit.
+
+39
+00:02:00,153 --> 00:02:03,273
+In nineteen fifty-eight, the dictator Batista sends about ten
+
+40
+00:02:03,273 --> 00:02:06,526
+thousand soldiers after them. The offensive fails.
+
+41
+00:02:06,526 --> 00:02:10,793
+And on January first, nineteen fifty-nine, Batista flees the country.
+
+42
+00:02:10,793 --> 00:02:13,593
+A few men in the mountains had beaten an army.
+
+43
+00:02:14,433 --> 00:02:17,433
+Cuba turned that memory into a doctrine.
+
+44
+00:02:17,433 --> 00:02:20,113
+According to a former American intelligence analyst,
+
+45
+00:02:20,113 --> 00:02:23,553
+Moscow eventually made something clear to Raul Castro:
+
+46
+00:02:23,553 --> 00:02:26,993
+the Soviet Union would not fight a war to save Cuba.
+
+47
+00:02:26,993 --> 00:02:29,673
+The island would have to defend itself.
+
+48
+00:02:29,673 --> 00:02:31,273
+So in May nineteen eighty,
+
+49
+00:02:31,273 --> 00:02:34,193
+Cuba created the Territorial Troops Militia:
+
+50
+00:02:34,193 --> 00:02:36,993
+civilian volunteers under military command.
+
+51
+00:02:36,993 --> 00:02:39,713
+The doctrine is called the War of All the People,
+
+52
+00:02:39,713 --> 00:02:42,473
+and today it is written into the constitution.
+
+53
+00:02:42,473 --> 00:02:46,313
+It was inspired partly by Vietnam. The idea is simple.
+
+54
+00:02:46,313 --> 00:02:48,513
+There is no front line. Soldiers,
+
+55
+00:02:48,513 --> 00:02:51,926
+reservists and civilians all resist, everywhere,
+
+56
+00:02:51,926 --> 00:02:53,313
+for as long as it takes.
+
+57
+00:02:54,167 --> 00:02:56,727
+Military service is compulsory.
+
+58
+00:02:56,727 --> 00:02:58,207
+With reserves and militias,
+
+59
+00:02:58,207 --> 00:03:01,527
+Cuba says it can mobilize up to a million people.
+
+60
+00:03:01,527 --> 00:03:05,007
+On regular Defense Days, civilians practice shooting and laying
+
+61
+00:03:05,007 --> 00:03:08,407
+mines. The country is divided into defense councils,
+
+62
+00:03:08,407 --> 00:03:11,447
+more than fourteen hundred of them at the neighborhood level.
+
+63
+00:03:11,447 --> 00:03:13,087
+If one is cut off from Havana,
+
+64
+00:03:13,087 --> 00:03:15,687
+it is meant to keep fighting on its own.
+
+65
+00:03:15,687 --> 00:03:17,647
+Then there is what you cannot see:
+
+66
+00:03:17,647 --> 00:03:20,367
+a vast network of tunnels and shelters.
+
+67
+00:03:20,367 --> 00:03:23,967
+A retired American general who visited in nineteen ninety-five was
+
+68
+00:03:23,967 --> 00:03:26,127
+reportedly struck by its scale.
+
+69
+00:03:26,127 --> 00:03:29,847
+And a Cuban ambassador recently described resistance from caves,
+
+70
+00:03:29,847 --> 00:03:32,407
+mountains, basements, and under buildings.
+
+71
+00:03:33,267 --> 00:03:35,747
+But this plan has serious problems.
+
+72
+00:03:35,747 --> 00:03:39,187
+A million people on paper is not a million fighters.
+
+73
+00:03:39,187 --> 00:03:42,867
+The Pentagon has noted that not all of them are trained or equipped.
+
+74
+00:03:42,867 --> 00:03:46,360
+Guerrilla warfare also works mainly against troops on the ground,
+
+75
+00:03:46,360 --> 00:03:49,387
+and the latest strikes showed that the United States can hit Cuba
+
+76
+00:03:49,387 --> 00:03:51,454
+without landing a single soldier.
+
+77
+00:03:51,454 --> 00:03:55,107
+The island is exhausted, with blackouts lasting more than thirty
+
+78
+00:03:55,107 --> 00:03:58,974
+hours, shortages of food and medicine, and a shrinking economy.
+
+79
+00:03:58,974 --> 00:04:02,267
+And modern drones can spot hidden fighters far better than anyone
+
+80
+00:04:02,267 --> 00:04:04,147
+could in the days of the Sierra Maestra.
+
+81
+00:04:05,033 --> 00:04:08,953
+Still, that same Canadian expert warns against underestimating the
+
+82
+00:04:08,953 --> 00:04:12,473
+Cubans. If the reserves really mobilize, he says,
+
+83
+00:04:12,473 --> 00:04:16,713
+an occupation could be very hard. And that is the real goal.
+
+84
+00:04:16,713 --> 00:04:18,153
+Not to win the first battle,
+
+85
+00:04:18,153 --> 00:04:22,313
+but to make everything after it so costly that no one wants to land.
+
+86
+00:04:22,313 --> 00:04:24,993
+For now, no ground invasion has been announced,
+
+87
+00:04:24,993 --> 00:04:28,233
+and a Cuban vice minister has spoken of possible dialogue.
+
+88
+00:04:29,467 --> 00:04:32,187
+Do you think this plan can deter an invasion?
+
+89
+00:04:34,247 --> 00:04:35,367
+Thanks for watching.
+
+
+--capbound7788--

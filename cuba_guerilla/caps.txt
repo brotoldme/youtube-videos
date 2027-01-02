@@ -1,0 +1,37 @@
+--capbound7788
+Content-Type: application/json; charset=UTF-8
+
+{"snippet": {"videoId": "1YvUfTTiI1w", "language": "en", "name": "English", "isDraft": false}}
+--capbound7788
+Content-Type: application/octet-stream
+
+1
+00:00:00,000 --> 00:00:03,680
+Cuba knows it cannot beat the United States in a normal war.
+
+2
+00:00:03,680 --> 00:00:08,160
+So it has another plan. It's called the War of All the People.
+
+3
+00:00:08,160 --> 00:00:12,600
+No front line. Soldiers, reservists and civilians, up to a million,
+
+4
+00:00:12,600 --> 00:00:16,200
+on paper. Tunnels. Mountains. Basements.
+
+5
+00:00:16,200 --> 00:00:19,600
+It all started with a handful of rebels hiding in the Sierra Maestra
+
+6
+00:00:19,600 --> 00:00:23,440
+in nineteen fifty-six. Two years later, they had won.
+
+7
+00:00:23,440 --> 00:00:24,480
+Could it work again?
+
+
+--capbound7788--
